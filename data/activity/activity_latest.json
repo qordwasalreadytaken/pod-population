@@ -1,19 +1,19 @@
 {
-    "timestamp": "2026-11-28T23:31:00+00:00",
+    "timestamp": "2026-11-28T23:46:00+00:00",
     "difficulty": {
         "2": 3,
-        "0": 1,
-        "1": 1
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "1": 2,
-        "0": 3
+        "1": 1,
+        "0": 4
     },
     "difficulty_mode": {
         "2|1": 1,
-        "0|1": 1,
         "2|0": 2,
-        "1|0": 1
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
@@ -21,7 +21,7 @@
             "count": 2
         },
         {
-            "name": "Leveling",
+            "name": "Trade",
             "count": 1
         },
         {
@@ -29,7 +29,7 @@
             "count": 1
         },
         {
-            "name": "Trade",
+            "name": "Leveling",
             "count": 1
         }
     ],
@@ -39,19 +39,19 @@
             "count": 1
         },
         {
-            "name": "just starting 2",
-            "count": 1
-        },
-        {
-            "name": "asd",
-            "count": 1
-        },
-        {
             "name": "n iasallr jew",
             "count": 1
         },
         {
+            "name": "asdd",
+            "count": 1
+        },
+        {
             "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "normal mode",
             "count": 1
         }
     ],
@@ -72,24 +72,24 @@
         }
     ],
     "classified_games": {
-        "Leveling": [
+        "Trade": [
             {
-                "name": "just starting 2",
-                "matched": "start",
+                "name": "n iasallr jew",
+                "matched": "n",
                 "count": 1
             }
         ],
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
+                "name": "asdd",
                 "matched": "asd",
                 "count": 1
             }
         ],
-        "Trade": [
+        "Leveling": [
             {
-                "name": "n iasallr jew",
-                "matched": "n",
+                "name": "normal mode",
+                "matched": "norm",
                 "count": 1
             }
         ]
@@ -97,6 +97,6 @@
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 8.4
+        "average_name_length": 7.8
     }
 }
