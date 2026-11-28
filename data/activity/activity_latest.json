@@ -1,31 +1,29 @@
 {
-    "timestamp": "2026-11-28T20:46:00+00:00",
+    "timestamp": "2026-11-28T21:02:00+00:00",
     "difficulty": {
         "2": 6,
-        "1": 2,
+        "1": 1,
         "0": 1
     },
     "mode": {
-        "1": 1,
         "0": 8
     },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 5,
-        "1|0": 2,
+        "2|0": 6,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 4
-        },
-        {
             "name": "Misc. Public MF Runs",
-            "count": 3
+            "count": 5
         },
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Other",
             "count": 1
         },
         {
@@ -35,7 +33,11 @@
     ],
     "top_games": [
         {
-            "name": "mass",
+            "name": "gord",
+            "count": 2
+        },
+        {
+            "name": "41234123",
             "count": 1
         },
         {
@@ -47,23 +49,11 @@
             "count": 1
         },
         {
-            "name": "4324",
-            "count": 1
-        },
-        {
             "name": "n iasallr jew",
             "count": 1
         },
         {
             "name": "t",
-            "count": 1
-        },
-        {
-            "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "gord",
             "count": 1
         },
         {
@@ -73,36 +63,25 @@
     ],
     "unknown_games": [
         {
-            "normalized": "mass",
-            "count": 2,
-            "examples": [
-                "mass"
-            ]
-        },
-        {
-            "normalized": "#",
-            "count": 2,
-            "examples": [
-                "4324"
-            ]
-        },
-        {
             "normalized": "t",
             "count": 2,
             "examples": [
                 "t"
             ]
-        },
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 2
+            },
+            {
+                "name": "41234123",
+                "matched": "123",
+                "count": 1
+            },
             {
                 "name": "asda",
                 "matched": "asd",
@@ -111,11 +90,6 @@
             {
                 "name": "asd",
                 "matched": "asd",
-                "count": 1
-            },
-            {
-                "name": "gord",
-                "matched": "gord",
                 "count": 1
             }
         ],
@@ -135,8 +109,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 9,
-        "public_games": 9,
-        "average_name_length": 4.89
+        "unique_names": 7,
+        "public_games": 8,
+        "average_name_length": 5.43
     }
 }
