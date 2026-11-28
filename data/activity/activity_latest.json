@@ -1,29 +1,31 @@
 {
-    "timestamp": "2026-11-28T20:31:00+00:00",
+    "timestamp": "2026-11-28T20:46:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 6,
         "1": 2,
         "0": 1
     },
     "mode": {
-        "0": 6
+        "1": 1,
+        "0": 8
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|1": 1,
+        "2|0": 5,
         "1|0": 2,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
+            "count": 4
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 3
         },
         {
             "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
@@ -32,6 +34,18 @@
         }
     ],
     "top_games": [
+        {
+            "name": "mass",
+            "count": 1
+        },
+        {
+            "name": "asda",
+            "count": 1
+        },
+        {
+            "name": "asd",
+            "count": 1
+        },
         {
             "name": "4324",
             "count": 1
@@ -59,6 +73,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "mass",
+            "count": 2,
+            "examples": [
+                "mass"
+            ]
+        },
+        {
             "normalized": "#",
             "count": 2,
             "examples": [
@@ -81,17 +102,27 @@
         }
     ],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asda",
+                "matched": "asd",
+                "count": 1
+            },
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 1
+            },
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n iasallr jew",
                 "matched": "n",
-                "count": 1
-            }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
                 "count": 1
             }
         ],
@@ -104,8 +135,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 5.5
+        "unique_names": 9,
+        "public_games": 9,
+        "average_name_length": 4.89
     }
 }
