@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-11-28T19:16:00+00:00",
+    "timestamp": "2026-11-28T19:32:00+00:00",
     "difficulty": {
         "2": 3,
-        "1": 2
+        "1": 1
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 3,
-        "1|0": 2
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         },
         {
             "name": "Trade",
@@ -22,6 +22,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "4324",
+            "count": 1
+        },
         {
             "name": "n iasallr jew",
             "count": 1
@@ -31,38 +35,23 @@
             "count": 1
         },
         {
-            "name": "sgh",
-            "count": 1
-        },
-        {
-            "name": "3412",
-            "count": 1
-        },
-        {
             "name": "qwerea",
             "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "4324"
+            ]
+        },
+        {
             "normalized": "t",
             "count": 2,
             "examples": [
                 "t"
-            ]
-        },
-        {
-            "normalized": "sgh",
-            "count": 2,
-            "examples": [
-                "sgh"
-            ]
-        },
-        {
-            "normalized": "#",
-            "count": 2,
-            "examples": [
-                "3412"
             ]
         },
         {
@@ -83,8 +72,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 5.4
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 6.0
     }
 }
