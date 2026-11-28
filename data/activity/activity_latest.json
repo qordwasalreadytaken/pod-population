@@ -1,23 +1,23 @@
 {
-    "timestamp": "2026-11-28T23:03:00+00:00",
+    "timestamp": "2026-11-28T23:16:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 3
+        "2": 2,
+        "0": 2
     },
     "mode": {
         "1": 2,
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
         "0|1": 1,
-        "2|0": 2,
-        "0|0": 2
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Leveling",
@@ -30,10 +30,6 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
-            "count": 2
-        },
-        {
             "name": "atlas",
             "count": 1
         },
@@ -42,22 +38,15 @@
             "count": 1
         },
         {
-            "name": "adsd",
+            "name": "n iasallr jew",
             "count": 1
         },
         {
-            "name": "n iasallr jew",
+            "name": "qwerea",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "qwerea",
-            "count": 4,
-            "examples": [
-                "qwerea"
-            ]
-        },
         {
             "normalized": "atlas",
             "count": 2,
@@ -66,10 +55,10 @@
             ]
         },
         {
-            "normalized": "adsd",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "adsd"
+                "qwerea"
             ]
         }
     ],
@@ -90,8 +79,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 6,
-        "average_name_length": 8.6
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 9.75
     }
 }
