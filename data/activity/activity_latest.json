@@ -1,9 +1,7 @@
 {
-    "timestamp": "2026-11-29T16:46:00+00:00",
+    "timestamp": "2026-11-29T17:02:00+00:00",
     "difficulty": {
-        "0": 2,
-        "2": 1,
-        "1": 1
+        "0": 4
     },
     "mode": {
         "1": 1,
@@ -11,21 +9,15 @@
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "0|0": 3
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Leveling",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
@@ -35,7 +27,7 @@
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "weee 02",
             "count": 1
         },
         {
@@ -48,6 +40,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "weee #",
+            "count": 2,
+            "examples": [
+                "weee 02"
+            ]
+        },
         {
             "normalized": "qwerea",
             "count": 2,
@@ -70,18 +69,11 @@
                 "matched": "start",
                 "count": 1
             }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 5.75
+        "average_name_length": 6.75
     }
 }
