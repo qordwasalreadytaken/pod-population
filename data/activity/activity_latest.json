@@ -1,21 +1,25 @@
 {
-    "timestamp": "2026-11-29T10:16:00+00:00",
+    "timestamp": "2026-11-29T10:31:00+00:00",
     "difficulty": {
         "0": 2,
-        "2": 2,
+        "2": 5,
         "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 4
+        "0": 7
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 2,
+        "2|0": 5,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
+        {
+            "name": "Other",
+            "count": 4
+        },
         {
             "name": "Leveling",
             "count": 2
@@ -23,13 +27,13 @@
         {
             "name": "Trade",
             "count": 2
-        },
-        {
-            "name": "Other",
-            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "t",
+            "count": 3
+        },
         {
             "name": "startin nec 1",
             "count": 1
@@ -52,6 +56,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "t",
+            "count": 6,
+            "examples": [
+                "t"
+            ]
+        },
         {
             "normalized": "qwerea",
             "count": 2,
@@ -87,8 +98,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 11.8
+        "unique_names": 6,
+        "public_games": 8,
+        "average_name_length": 10.0
     }
 }
