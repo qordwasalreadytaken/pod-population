@@ -1,9 +1,9 @@
 {
-    "timestamp": "2026-11-29T10:31:00+00:00",
+    "timestamp": "2026-11-29T10:46:00+00:00",
     "difficulty": {
         "0": 2,
-        "2": 5,
-        "1": 1
+        "2": 4,
+        "1": 2
     },
     "mode": {
         "1": 1,
@@ -11,8 +11,8 @@
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 5,
-        "1|0": 1,
+        "2|0": 4,
+        "1|0": 2,
         "0|0": 1
     },
     "activities": [
@@ -32,7 +32,11 @@
     "top_games": [
         {
             "name": "t",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "qwerea",
+            "count": 2
         },
         {
             "name": "startin nec 1",
@@ -47,10 +51,6 @@
             "count": 1
         },
         {
-            "name": "qwerea",
-            "count": 1
-        },
-        {
             "name": "normala mode",
             "count": 1
         }
@@ -58,14 +58,14 @@
     "unknown_games": [
         {
             "normalized": "t",
-            "count": 6,
+            "count": 4,
             "examples": [
                 "t"
             ]
         },
         {
             "normalized": "qwerea",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "qwerea"
             ]
