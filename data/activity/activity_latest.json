@@ -1,28 +1,27 @@
 {
-    "timestamp": "2026-11-29T11:16:00+00:00",
+    "timestamp": "2026-11-29T11:32:00+00:00",
     "difficulty": {
-        "0": 2,
-        "2": 2,
+        "0": 1,
+        "2": 1,
         "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 2,
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1,
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Leveling",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Trade",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Other",
@@ -35,19 +34,11 @@
             "count": 1
         },
         {
-            "name": "n mastery lifer",
-            "count": 1
-        },
-        {
             "name": "n iasallr jew",
             "count": 1
         },
         {
             "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "normala mode",
             "count": 1
         }
     ],
@@ -66,19 +57,9 @@
                 "name": "startin nec 1",
                 "matched": "start",
                 "count": 1
-            },
-            {
-                "name": "normala mode",
-                "matched": "norm",
-                "count": 1
             }
         ],
         "Trade": [
-            {
-                "name": "n mastery lifer",
-                "matched": "n",
-                "count": 1
-            },
             {
                 "name": "n iasallr jew",
                 "matched": "n",
@@ -87,8 +68,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 11.8
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 10.67
     }
 }
