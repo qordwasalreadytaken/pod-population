@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-29T22:46:00+00:00",
+    "timestamp": "2026-11-29T23:03:00+00:00",
     "difficulty": {
         "2": 4,
         "1": 1
@@ -16,7 +16,7 @@
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Uber",
@@ -25,13 +25,13 @@
         {
             "name": "Other",
             "count": 1
-        },
-        {
-            "name": "Trade",
-            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "gord",
+            "count": 2
+        },
         {
             "name": "uber",
             "count": 1
@@ -42,14 +42,6 @@
         },
         {
             "name": "asd",
-            "count": 1
-        },
-        {
-            "name": "n 4os arkvalor",
-            "count": 1
-        },
-        {
-            "name": "gord",
             "count": 1
         }
     ],
@@ -72,27 +64,20 @@
         ],
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            },
-            {
                 "name": "gord",
                 "matched": "gord",
-                "count": 1
-            }
-        ],
-        "Trade": [
+                "count": 2
+            },
             {
-                "name": "n 4os arkvalor",
-                "matched": "n",
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
+        "unique_names": 4,
         "public_games": 5,
-        "average_name_length": 6.8
+        "average_name_length": 5.0
     }
 }
