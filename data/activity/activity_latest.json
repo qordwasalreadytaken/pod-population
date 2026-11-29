@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-29T02:33:00+00:00",
+    "timestamp": "2026-11-29T02:46:00+00:00",
     "difficulty": {
         "0": 3
     },
@@ -17,13 +17,13 @@
             "count": 2
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "3 soc crystalsw",
+            "name": "n 3soc crysword",
             "count": 1
         },
         {
@@ -35,16 +35,15 @@
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "# soc crystalsw",
-            "count": 2,
-            "examples": [
-                "3 soc crystalsw"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "n 3soc crysword",
+                "matched": "n",
+                "count": 1
+            }
+        ],
         "Leveling": [
             {
                 "name": "normal mode",
