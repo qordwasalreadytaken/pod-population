@@ -1,15 +1,21 @@
 {
-    "timestamp": "2026-11-29T02:05:00+00:00",
+    "timestamp": "2026-11-29T02:33:00+00:00",
     "difficulty": {
-        "2": 1
+        "0": 3
     },
     "mode": {
-        "1": 1
+        "1": 1,
+        "0": 2
     },
     "difficulty_mode": {
-        "2|1": 1
+        "0|1": 1,
+        "0|0": 2
     },
     "activities": [
+        {
+            "name": "Leveling",
+            "count": 2
+        },
         {
             "name": "Other",
             "count": 1
@@ -17,23 +23,44 @@
     ],
     "top_games": [
         {
-            "name": "atlas",
+            "name": "3 soc crystalsw",
+            "count": 1
+        },
+        {
+            "name": "normal mode",
+            "count": 1
+        },
+        {
+            "name": "act",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "atlas",
+            "normalized": "# soc crystalsw",
             "count": 2,
             "examples": [
-                "atlas"
+                "3 soc crystalsw"
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Leveling": [
+            {
+                "name": "normal mode",
+                "matched": "norm",
+                "count": 1
+            },
+            {
+                "name": "act",
+                "matched": "act",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 5.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 9.67
     }
 }
