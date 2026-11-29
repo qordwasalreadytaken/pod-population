@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-11-29T16:17:00+00:00",
+    "timestamp": "2026-11-29T16:31:00+00:00",
     "difficulty": {
         "0": 2,
-        "2": 2,
-        "1": 2
+        "2": 1,
+        "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 2,
-        "1|0": 2,
+        "2|0": 1,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Leveling",
@@ -39,15 +39,7 @@
             "count": 1
         },
         {
-            "name": "rvg",
-            "count": 1
-        },
-        {
             "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "shweta",
             "count": 1
         },
         {
@@ -57,24 +49,10 @@
     ],
     "unknown_games": [
         {
-            "normalized": "rvg",
-            "count": 2,
-            "examples": [
-                "rvg"
-            ]
-        },
-        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
                 "qwerea"
-            ]
-        },
-        {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
             ]
         },
         {
@@ -102,8 +80,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 5.33
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 5.75
     }
 }
