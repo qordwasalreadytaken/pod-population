@@ -1,14 +1,16 @@
 {
-    "timestamp": "2026-11-29T17:16:00+00:00",
+    "timestamp": "2026-11-29T17:31:00+00:00",
     "difficulty": {
-        "0": 4
+        "0": 4,
+        "2": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
         "0|1": 1,
+        "2|0": 1,
         "0|0": 3
     },
     "activities": [
@@ -19,6 +21,10 @@
         {
             "name": "Leveling",
             "count": 1
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
@@ -27,11 +33,15 @@
             "count": 1
         },
         {
-            "name": "weee 02",
+            "name": "n java skiller",
             "count": 1
         },
         {
             "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "weee 02",
             "count": 1
         },
         {
@@ -41,17 +51,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "weee #",
-            "count": 2,
-            "examples": [
-                "weee 02"
-            ]
-        },
-        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
                 "qwerea"
+            ]
+        },
+        {
+            "normalized": "weee #",
+            "count": 2,
+            "examples": [
+                "weee 02"
             ]
         },
         {
@@ -69,11 +79,18 @@
                 "matched": "start",
                 "count": 1
             }
+        ],
+        "Trade": [
+            {
+                "name": "n java skiller",
+                "matched": "n",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 6.75
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 8.2
     }
 }
