@@ -1,27 +1,50 @@
 {
-    "timestamp": "2026-11-30T15:03:00+00:00",
+    "timestamp": "2026-11-30T15:17:00+00:00",
     "difficulty": {
-        "0": 1
+        "0": 2,
+        "2": 1
     },
     "mode": {
-        "0": 1
+        "1": 1,
+        "0": 2
     },
     "difficulty_mode": {
+        "0|1": 1,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
+            "count": 2
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "gg",
+            "count": 1
+        },
+        {
+            "name": "412341",
+            "count": 1
+        },
         {
             "name": "3",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "gg",
+            "count": 2,
+            "examples": [
+                "gg"
+            ]
+        },
         {
             "normalized": "#",
             "count": 2,
@@ -30,10 +53,18 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "412341",
+                "matched": "123",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 1.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 3.0
     }
 }
