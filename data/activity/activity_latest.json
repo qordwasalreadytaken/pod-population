@@ -1,14 +1,14 @@
 {
-    "timestamp": "2026-11-30T08:05:00+00:00",
+    "timestamp": "2026-11-30T08:24:00+00:00",
     "difficulty": {
-        "2": 1,
+        "1": 1,
         "0": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
@@ -19,27 +19,27 @@
     ],
     "top_games": [
         {
-            "name": "need 5-5 facets",
+            "name": "shweta",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "need 5-5 facetz",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "need #-# facets",
+            "normalized": "shweta",
             "count": 2,
             "examples": [
-                "need 5-5 facets"
+                "shweta"
             ]
         },
         {
-            "normalized": "qwerea",
+            "normalized": "need #-# facetz",
             "count": 2,
             "examples": [
-                "qwerea"
+                "need 5-5 facetz"
             ]
         }
     ],
