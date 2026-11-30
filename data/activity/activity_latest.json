@@ -1,22 +1,23 @@
 {
-    "timestamp": "2026-11-30T18:46:00+00:00",
+    "timestamp": "2026-11-30T19:02:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 3,
+        "0": 2
     },
     "mode": {
         "1": 2,
-        "0": 1
+        "0": 3
     },
     "difficulty_mode": {
         "2|1": 1,
         "0|1": 1,
-        "2|0": 1
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         },
         {
             "name": "Trade",
@@ -33,7 +34,15 @@
             "count": 1
         },
         {
+            "name": "qwerea",
+            "count": 1
+        },
+        {
             "name": "n 20dex 6pdr rf",
+            "count": 1
+        },
+        {
+            "name": "koko",
             "count": 1
         }
     ],
@@ -51,6 +60,20 @@
             "examples": [
                 "gg"
             ]
+        },
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
+        },
+        {
+            "normalized": "koko",
+            "count": 2,
+            "examples": [
+                "koko"
+            ]
         }
     ],
     "classified_games": {
@@ -63,8 +86,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 6.0
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 5.6
     }
 }
