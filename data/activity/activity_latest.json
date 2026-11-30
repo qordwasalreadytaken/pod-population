@@ -1,37 +1,33 @@
 {
-    "timestamp": "2026-11-30T00:09:00+00:00",
+    "timestamp": "2026-11-30T00:41:00+00:00",
     "difficulty": {
-        "2": 4
+        "2": 2
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 1
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 3
+        "2|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 3
+            "name": "Uber",
+            "count": 1
         },
         {
-            "name": "Uber",
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "gord",
-            "count": 2
-        },
-        {
             "name": "uber",
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "gord",
             "count": 1
         }
     ],
@@ -48,18 +44,13 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 2
-            },
-            {
-                "name": "asd",
-                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 4,
-        "average_name_length": 3.67
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 4.0
     }
 }
