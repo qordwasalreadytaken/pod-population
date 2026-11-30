@@ -1,22 +1,26 @@
 {
-    "timestamp": "2026-11-30T22:19:00+00:00",
+    "timestamp": "2026-11-30T22:31:00+00:00",
     "difficulty": {
-        "2": 6
+        "2": 5
     },
     "mode": {
-        "0": 6
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 6
+        "2|0": 5
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Baal",
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Trade",
@@ -25,11 +29,11 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
+            "name": "diablobaal-1",
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "qwerea",
             "count": 1
         },
         {
@@ -38,10 +42,6 @@
         },
         {
             "name": "n 4os arkvalor",
-            "count": 1
-        },
-        {
-            "name": "need token ess",
             "count": 1
         },
         {
@@ -58,13 +58,6 @@
             ]
         },
         {
-            "normalized": "need token ess",
-            "count": 2,
-            "examples": [
-                "need token ess"
-            ]
-        },
-        {
             "normalized": "canhoca #",
             "count": 2,
             "examples": [
@@ -73,12 +66,14 @@
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
+        "Baal": [
             {
-                "name": "asd",
-                "matched": "asd",
+                "name": "diablobaal-1",
+                "matched": "baal",
                 "count": 1
-            },
+            }
+        ],
+        "Misc. Public MF Runs": [
             {
                 "name": "131231",
                 "matched": "123",
@@ -94,8 +89,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 8.67
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 9.4
     }
 }
