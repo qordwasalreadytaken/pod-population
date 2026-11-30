@@ -1,21 +1,15 @@
 {
-    "timestamp": "2026-11-30T02:46:00+00:00",
+    "timestamp": "2026-11-30T03:05:00+00:00",
     "difficulty": {
-        "1": 3
+        "1": 1
     },
     "mode": {
-        "1": 2,
         "0": 1
     },
     "difficulty_mode": {
-        "1|1": 2,
         "1|0": 1
     },
     "activities": [
-        {
-            "name": "Other",
-            "count": 2
-        },
         {
             "name": "Leveling",
             "count": 1
@@ -23,23 +17,11 @@
     ],
     "top_games": [
         {
-            "name": "qordsucks",
-            "count": 2
-        },
-        {
             "name": "act 1",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "qordsucks",
-            "count": 4,
-            "examples": [
-                "qordsucks"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Leveling": [
             {
@@ -50,8 +32,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 3,
-        "average_name_length": 7.0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 5.0
     }
 }
