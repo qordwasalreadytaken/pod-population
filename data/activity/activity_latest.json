@@ -1,52 +1,52 @@
 {
-    "timestamp": "2026-11-30T08:24:00+00:00",
+    "timestamp": "2026-11-30T08:35:00+00:00",
     "difficulty": {
-        "1": 1,
-        "0": 1
+        "2": 1,
+        "1": 2
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1,
+        "1|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "shweta",
-            "count": 1
+            "count": 2
         },
         {
-            "name": "need 5-5 facetz",
+            "name": "need 5-5 facets",
             "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "shweta",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "shweta"
             ]
         },
         {
-            "normalized": "need #-# facetz",
+            "normalized": "need #-# facets",
             "count": 2,
             "examples": [
-                "need 5-5 facetz"
+                "need 5-5 facets"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
         "unique_names": 2,
-        "public_games": 2,
+        "public_games": 3,
         "average_name_length": 10.5
     }
 }
