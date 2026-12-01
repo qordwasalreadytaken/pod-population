@@ -1,35 +1,21 @@
 {
-    "timestamp": "2026-12-01T23:32:00+00:00",
+    "timestamp": "2026-12-01T23:46:00+00:00",
     "difficulty": {
-        "2": 3,
         "1": 1
     },
     "mode": {
-        "0": 4
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 3,
         "1|0": 1
     },
     "activities": [
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 3
-        },
         {
             "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "asd",
-            "count": 2
-        },
-        {
-            "name": "134123",
-            "count": 1
-        },
         {
             "name": "qwerea",
             "count": 1
@@ -44,23 +30,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 2
-            },
-            {
-                "name": "134123",
-                "matched": "123",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 4,
-        "average_name_length": 5.0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 6.0
     }
 }
