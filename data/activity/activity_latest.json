@@ -1,35 +1,31 @@
 {
-    "timestamp": "2026-11-30T23:46:00+00:00",
+    "timestamp": "2026-12-01T00:11:00+00:00",
     "difficulty": {
         "2": 2,
-        "1": 2,
+        "1": 1,
         "0": 1
     },
     "mode": {
         "1": 1,
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
         "2|1": 1,
         "2|0": 1,
-        "1|0": 2,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 3
+            "name": "Other",
+            "count": 2
         },
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 2
         }
     ],
     "top_games": [
-        {
-            "name": "asd",
-            "count": 2
-        },
         {
             "name": "bella",
             "count": 1
@@ -39,7 +35,11 @@
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "asd",
+            "count": 1
+        },
+        {
+            "name": "1",
             "count": 1
         }
     ],
@@ -52,30 +52,30 @@
             ]
         },
         {
-            "normalized": "qwerea",
+            "normalized": "#",
             "count": 2,
             "examples": [
-                "qwerea"
+                "1"
             ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
-                "matched": "asd",
-                "count": 2
-            },
-            {
                 "name": "4123412",
                 "matched": "123",
+                "count": 1
+            },
+            {
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 5,
-        "average_name_length": 5.25
+        "public_games": 4,
+        "average_name_length": 4.0
     }
 }
