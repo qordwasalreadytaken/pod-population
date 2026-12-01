@@ -1,29 +1,45 @@
 {
-    "timestamp": "2026-12-01T07:46:00+00:00",
+    "timestamp": "2026-12-01T08:06:00+00:00",
     "difficulty": {
-        "1": 1,
-        "0": 2
+        "1": 2,
+        "0": 4
     },
     "mode": {
-        "0": 3
+        "0": 6
     },
     "difficulty_mode": {
-        "1|0": 1,
-        "0|0": 2
+        "1|0": 2,
+        "0|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 4
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "fsafsd",
+            "count": 1
+        },
         {
             "name": "shweta",
             "count": 1
         },
         {
-            "name": "qwerty",
+            "name": "ffasdf",
+            "count": 1
+        },
+        {
+            "name": "1234",
+            "count": 1
+        },
+        {
+            "name": "qwerea",
             "count": 1
         },
         {
@@ -33,6 +49,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "fsafsd",
+            "count": 2,
+            "examples": [
+                "fsafsd"
+            ]
+        },
+        {
             "normalized": "shweta",
             "count": 2,
             "examples": [
@@ -40,10 +63,10 @@
             ]
         },
         {
-            "normalized": "qwerty",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "qwerty"
+                "qwerea"
             ]
         },
         {
@@ -54,10 +77,23 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "ffasdf",
+                "matched": "asd",
+                "count": 1
+            },
+            {
+                "name": "1234",
+                "matched": "123",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
+        "unique_names": 6,
+        "public_games": 6,
         "average_name_length": 5.33
     }
 }
