@@ -1,33 +1,29 @@
 {
-    "timestamp": "2026-12-01T18:05:00+00:00",
+    "timestamp": "2026-12-01T18:26:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 1,
+        "0": 2
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
-        },
-        {
             "name": "Other",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
         {
-            "name": "41234g",
+            "name": "13241324",
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "moca",
             "count": 1
         },
         {
@@ -37,6 +33,20 @@
     ],
     "unknown_games": [
         {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "13241324"
+            ]
+        },
+        {
+            "normalized": "moca",
+            "count": 2,
+            "examples": [
+                "moca"
+            ]
+        },
+        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
@@ -44,23 +54,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "41234g",
-                "matched": "123",
-                "count": 1
-            },
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 5.0
+        "average_name_length": 6.0
     }
 }
