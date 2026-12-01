@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-01T12:55:00+00:00",
+    "timestamp": "2026-12-01T13:05:00+00:00",
     "difficulty": {
         "2": 1,
-        "1": 2,
-        "0": 2
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "1|0": 2,
-        "0|0": 2
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -29,30 +29,15 @@
             "count": 1
         },
         {
-            "name": "124",
-            "count": 1
-        },
-        {
             "name": "jiji",
             "count": 1
         },
         {
-            "name": "loca",
-            "count": 1
-        },
-        {
-            "name": "as",
+            "name": "1",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "#",
-            "count": 2,
-            "examples": [
-                "124"
-            ]
-        },
         {
             "normalized": "jiji",
             "count": 2,
@@ -61,17 +46,10 @@
             ]
         },
         {
-            "normalized": "loca",
+            "normalized": "#",
             "count": 2,
             "examples": [
-                "loca"
-            ]
-        },
-        {
-            "normalized": "as",
-            "count": 2,
-            "examples": [
-                "as"
+                "1"
             ]
         }
     ],
@@ -85,8 +63,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 3.2
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 2.67
     }
 }
