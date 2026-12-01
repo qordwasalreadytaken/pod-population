@@ -1,32 +1,31 @@
 {
-    "timestamp": "2026-12-01T01:56:00+00:00",
+    "timestamp": "2026-12-01T02:14:00+00:00",
     "difficulty": {
         "2": 3,
         "1": 2
     },
     "mode": {
-        "1": 2,
-        "0": 3
+        "1": 3,
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
-        "1|1": 1,
-        "2|0": 2,
-        "1|0": 1
+        "1|1": 2,
+        "2|0": 2
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 3
         },
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "asd",
+            "name": "qordsohandsome",
             "count": 2
         },
         {
@@ -34,40 +33,40 @@
             "count": 1
         },
         {
-            "name": "qordsohandsome",
+            "name": "1234123",
             "count": 1
         },
         {
-            "name": "4123412",
+            "name": "asd",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "qordsohandsome",
+            "count": 4,
+            "examples": [
+                "qordsohandsome"
+            ]
+        },
         {
             "normalized": "bella",
             "count": 2,
             "examples": [
                 "bella"
             ]
-        },
-        {
-            "normalized": "qordsohandsome",
-            "count": 2,
-            "examples": [
-                "qordsohandsome"
-            ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
-                "matched": "asd",
-                "count": 2
+                "name": "1234123",
+                "matched": "123",
+                "count": 1
             },
             {
-                "name": "4123412",
-                "matched": "123",
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
