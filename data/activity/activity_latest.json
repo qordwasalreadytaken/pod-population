@@ -1,39 +1,45 @@
 {
-    "timestamp": "2026-12-01T11:47:00+00:00",
+    "timestamp": "2026-12-01T12:06:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 3,
         "1": 1,
-        "0": 2
+        "0": 3
     },
     "mode": {
-        "0": 4
+        "1": 1,
+        "0": 6
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|1": 1,
+        "2|0": 2,
         "1|0": 1,
-        "0|0": 2
+        "0|0": 3
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
-        },
-        {
-            "name": "Leveling",
-            "count": 1
-        },
-        {
             "name": "Other",
-            "count": 1
+            "count": 4
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "asd",
+            "count": 2
+        },
+        {
+            "name": "54",
             "count": 1
         },
         {
-            "name": "act 1",
+            "name": "jiji",
+            "count": 1
+        },
+        {
+            "name": "loca",
             "count": 1
         },
         {
@@ -47,6 +53,27 @@
     ],
     "unknown_games": [
         {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "54"
+            ]
+        },
+        {
+            "normalized": "jiji",
+            "count": 2,
+            "examples": [
+                "jiji"
+            ]
+        },
+        {
+            "normalized": "loca",
+            "count": 2,
+            "examples": [
+                "loca"
+            ]
+        },
+        {
             "normalized": "as",
             "count": 2,
             "examples": [
@@ -59,25 +86,18 @@
             {
                 "name": "asd",
                 "matched": "asd",
-                "count": 1
+                "count": 2
             },
             {
                 "name": "1235",
                 "matched": "123",
                 "count": 1
             }
-        ],
-        "Leveling": [
-            {
-                "name": "act 1",
-                "matched": "act",
-                "count": 1
-            }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 3.5
+        "unique_names": 6,
+        "public_games": 7,
+        "average_name_length": 3.17
     }
 }
