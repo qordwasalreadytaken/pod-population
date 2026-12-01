@@ -1,37 +1,29 @@
 {
-    "timestamp": "2026-12-01T08:06:00+00:00",
+    "timestamp": "2026-12-01T08:28:00+00:00",
     "difficulty": {
-        "1": 2,
-        "0": 4
+        "1": 1,
+        "0": 2
     },
     "mode": {
-        "0": 6
+        "0": 3
     },
     "difficulty_mode": {
-        "1|0": 2,
-        "0|0": 4
+        "1|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "fsafsd",
-            "count": 1
-        },
-        {
             "name": "shweta",
-            "count": 1
-        },
-        {
-            "name": "ffasdf",
             "count": 1
         },
         {
@@ -41,20 +33,9 @@
         {
             "name": "qwerea",
             "count": 1
-        },
-        {
-            "name": "loca",
-            "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "fsafsd",
-            "count": 2,
-            "examples": [
-                "fsafsd"
-            ]
-        },
         {
             "normalized": "shweta",
             "count": 2,
@@ -68,22 +49,10 @@
             "examples": [
                 "qwerea"
             ]
-        },
-        {
-            "normalized": "loca",
-            "count": 2,
-            "examples": [
-                "loca"
-            ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
-            {
-                "name": "ffasdf",
-                "matched": "asd",
-                "count": 1
-            },
             {
                 "name": "1234",
                 "matched": "123",
@@ -92,8 +61,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
+        "unique_names": 3,
+        "public_games": 3,
         "average_name_length": 5.33
     }
 }
