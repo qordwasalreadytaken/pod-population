@@ -1,26 +1,22 @@
 {
-    "timestamp": "2026-12-02T09:50:00+00:00",
+    "timestamp": "2026-12-02T10:04:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1,
-        "0": 2
+        "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
         "1|0": 1,
-        "0|0": 2
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 3
-        },
-        {
-            "name": "Leveling",
-            "count": 1
         }
     ],
     "top_games": [
@@ -29,11 +25,7 @@
             "count": 1
         },
         {
-            "name": "act 2 night",
-            "count": 1
-        },
-        {
-            "name": "qwerea",
+            "name": "shweta",
             "count": 1
         },
         {
@@ -50,10 +42,10 @@
             ]
         },
         {
-            "normalized": "qwerea",
+            "normalized": "shweta",
             "count": 2,
             "examples": [
-                "qwerea"
+                "shweta"
             ]
         },
         {
@@ -64,18 +56,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Leveling": [
-            {
-                "name": "act 2 night",
-                "matched": "act",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 4.75
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 2.67
     }
 }
