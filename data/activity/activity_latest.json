@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-02T20:04:00+00:00",
+    "timestamp": "2026-12-02T20:23:00+00:00",
     "difficulty": {
-        "2": 5,
+        "2": 3,
         "0": 1
     },
     "mode": {
-        "0": 6
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 5,
+        "2|0": 3,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -27,15 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "gustav",
-            "count": 2
-        },
-        {
-            "name": "asd",
+            "name": "qwerea",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "asd",
             "count": 1
         },
         {
@@ -48,13 +44,6 @@
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "gustav",
-            "count": 4,
-            "examples": [
-                "gustav"
-            ]
-        },
         {
             "normalized": "qwerea",
             "count": 2,
@@ -87,8 +76,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 6,
-        "average_name_length": 7.2
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 7.5
     }
 }
