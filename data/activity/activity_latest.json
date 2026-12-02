@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-02T09:04:00+00:00",
+    "timestamp": "2026-12-02T09:25:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 1,
         "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2,
+        "2|0": 1,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Leveling",
@@ -26,7 +26,7 @@
     "top_games": [
         {
             "name": "t",
-            "count": 2
+            "count": 1
         },
         {
             "name": "andy",
@@ -40,7 +40,7 @@
     "unknown_games": [
         {
             "normalized": "t",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "t"
             ]
@@ -64,7 +64,7 @@
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
+        "public_games": 3,
         "average_name_length": 2.0
     }
 }
