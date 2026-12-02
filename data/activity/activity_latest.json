@@ -1,21 +1,17 @@
 {
-    "timestamp": "2026-12-02T18:05:00+00:00",
+    "timestamp": "2026-12-02T18:28:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
@@ -26,10 +22,6 @@
     "top_games": [
         {
             "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "434123",
             "count": 1
         },
         {
@@ -47,13 +39,6 @@
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "434123",
-                "matched": "123",
-                "count": 1
-            }
-        ],
         "Trade": [
             {
                 "name": "need nec torch",
@@ -63,8 +48,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.67
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 10.0
     }
 }
