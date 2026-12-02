@@ -1,13 +1,15 @@
 {
-    "timestamp": "2026-12-02T19:47:00+00:00",
+    "timestamp": "2026-12-02T20:04:00+00:00",
     "difficulty": {
-        "2": 6
+        "2": 5,
+        "0": 1
     },
     "mode": {
         "0": 6
     },
     "difficulty_mode": {
-        "2|0": 6
+        "2|0": 5,
+        "0|0": 1
     },
     "activities": [
         {
@@ -26,7 +28,7 @@
     "top_games": [
         {
             "name": "gustav",
-            "count": 3
+            "count": 2
         },
         {
             "name": "asd",
@@ -39,12 +41,16 @@
         {
             "name": "need nec torch",
             "count": 1
+        },
+        {
+            "name": "saatana",
+            "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "gustav",
-            "count": 6,
+            "count": 4,
             "examples": [
                 "gustav"
             ]
@@ -54,6 +60,13 @@
             "count": 2,
             "examples": [
                 "qwerea"
+            ]
+        },
+        {
+            "normalized": "saatana",
+            "count": 2,
+            "examples": [
+                "saatana"
             ]
         }
     ],
@@ -74,8 +87,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
+        "unique_names": 5,
         "public_games": 6,
-        "average_name_length": 7.25
+        "average_name_length": 7.2
     }
 }
