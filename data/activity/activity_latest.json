@@ -1,46 +1,43 @@
 {
-    "timestamp": "2026-12-02T23:21:00+00:00",
+    "timestamp": "2026-12-02T23:35:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 1
+        "2": 2
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "0|0": 1
+        "2|0": 2
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n 4os arkvalor",
+            "name": "asd",
             "count": 1
         },
         {
-            "name": "dsa",
+            "name": "n 4os arkvalor",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "dsa",
-            "count": 2,
-            "examples": [
-                "dsa"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n 4os arkvalor",
