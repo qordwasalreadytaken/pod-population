@@ -1,31 +1,33 @@
 {
-    "timestamp": "2026-12-02T10:37:00+00:00",
+    "timestamp": "2026-12-02T10:48:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "t",
+            "name": "need nec torch",
             "count": 1
         },
         {
-            "name": "shweta",
+            "name": "t",
             "count": 1
         },
         {
@@ -42,13 +44,6 @@
             ]
         },
         {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
-            ]
-        },
-        {
             "normalized": "#",
             "count": 2,
             "examples": [
@@ -56,10 +51,18 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "need nec torch",
+                "matched": "torch",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 2.67
+        "average_name_length": 5.33
     }
 }
