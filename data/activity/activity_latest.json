@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03T17:35:00+00:00",
+    "timestamp": "2026-12-03T17:48:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1
@@ -13,45 +13,40 @@
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
-        },
-        {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "need nec torch",
+            "name": "need wisp",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "going to hell",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
+            "normalized": "need wisp",
             "count": 2,
             "examples": [
-                "qwerea"
+                "need wisp"
+            ]
+        },
+        {
+            "normalized": "going to hell",
+            "count": 2,
+            "examples": [
+                "going to hell"
             ]
         }
     ],
-    "classified_games": {
-        "Trade": [
-            {
-                "name": "need nec torch",
-                "matched": "torch",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 10.0
+        "average_name_length": 11.0
     }
 }
