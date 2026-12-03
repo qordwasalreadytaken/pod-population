@@ -1,35 +1,29 @@
 {
-    "timestamp": "2026-12-03T22:03:00+00:00",
+    "timestamp": "2026-12-03T22:21:00+00:00",
     "difficulty": {
         "2": 3,
-        "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 3,
-        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 3
-        },
-        {
             "name": "Trade",
-            "count": 1
+            "count": 2
         },
         {
-            "name": "Leveling",
-            "count": 1
+            "name": "Other",
+            "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "jmj",
+            "name": "n friends",
             "count": 1
         },
         {
@@ -41,22 +35,11 @@
             "count": 1
         },
         {
-            "name": "act 5 night",
-            "count": 1
-        },
-        {
             "name": "qwerea",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "jmj",
-            "count": 2,
-            "examples": [
-                "jmj"
-            ]
-        },
         {
             "normalized": "gustav",
             "count": 2,
@@ -75,22 +58,20 @@
     "classified_games": {
         "Trade": [
             {
-                "name": "n 4os arkvalor",
+                "name": "n friends",
                 "matched": "n",
                 "count": 1
-            }
-        ],
-        "Leveling": [
+            },
             {
-                "name": "act 5 night",
-                "matched": "act",
+                "name": "n 4os arkvalor",
+                "matched": "n",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 8.0
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 8.75
     }
 }
