@@ -1146,7 +1146,7 @@
         },
         {
             "name": "need n torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 7
         },
         {
@@ -2325,6 +2325,11 @@
             "count": 2
         },
         {
+            "name": "n token 5",
+            "matched": "n",
+            "count": 2
+        },
+        {
             "name": "n paladin gear",
             "matched": "n",
             "count": 1
@@ -3338,11 +3343,6 @@
             "name": "n token 2",
             "matched": "n",
             "count": 1
-        },
-        {
-            "name": "n token 5",
-            "matched": "n",
-            "count": 1
         }
     ],
     "Leveling": [
@@ -3403,7 +3403,7 @@
         },
         {
             "name": "normal act",
-            "matched": "act",
+            "matched": "norm",
             "count": 18
         },
         {
@@ -3413,7 +3413,7 @@
         },
         {
             "name": "normal act 3",
-            "matched": "act",
+            "matched": "norm",
             "count": 17
         },
         {
@@ -3493,7 +3493,7 @@
         },
         {
             "name": "normal act 2",
-            "matched": "act",
+            "matched": "norm",
             "count": 11
         },
         {
@@ -3583,7 +3583,7 @@
         },
         {
             "name": "norm levelin",
-            "matched": "leveli",
+            "matched": "norm",
             "count": 6
         },
         {
@@ -3618,7 +3618,7 @@
         },
         {
             "name": "act 2 - normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 6
         },
         {
@@ -3683,7 +3683,7 @@
         },
         {
             "name": "acte andy",
-            "matched": "andy",
+            "matched": "act",
             "count": 5
         },
         {
@@ -3788,7 +3788,7 @@
         },
         {
             "name": "normal act 5",
-            "matched": "act",
+            "matched": "norm",
             "count": 4
         },
         {
@@ -3918,7 +3918,7 @@
         },
         {
             "name": "ancients norm",
-            "matched": "anci",
+            "matched": "norm",
             "count": 2
         },
         {
@@ -3948,7 +3948,7 @@
         },
         {
             "name": "acte 5 exp",
-            "matched": "exp",
+            "matched": "act",
             "count": 2
         },
         {
@@ -4098,7 +4098,7 @@
         },
         {
             "name": "normal act 4",
-            "matched": "act",
+            "matched": "norm",
             "count": 2
         },
         {
@@ -4193,7 +4193,7 @@
         },
         {
             "name": "normal tombin",
-            "matched": "tomb",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -4658,12 +4658,12 @@
         {
             "name": "asd",
             "matched": "asd",
-            "count": 2896
+            "count": 2897
         },
         {
             "name": "gord",
             "matched": "gord",
-            "count": 1064
+            "count": 1065
         },
         {
             "name": "n eld runes",
@@ -4951,6 +4951,11 @@
             "count": 9
         },
         {
+            "name": "34123",
+            "matched": "123",
+            "count": 9
+        },
+        {
             "name": "runes runners",
             "matched": "run",
             "count": 9
@@ -5003,11 +5008,6 @@
         {
             "name": "n ist runes",
             "matched": "run",
-            "count": 8
-        },
-        {
-            "name": "34123",
-            "matched": "123",
             "count": 8
         },
         {
@@ -7299,7 +7299,7 @@
         },
         {
             "name": "arcane chaos 3",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 2
         },
         {
@@ -7499,7 +7499,7 @@
         },
         {
             "name": "arcane chaos 2",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 1
         },
         {
@@ -7596,7 +7596,7 @@
         },
         {
             "name": "sunday mapping",
-            "matched": "mapping",
+            "matched": "map",
             "count": 7
         },
         {
@@ -7691,7 +7691,7 @@
         },
         {
             "name": "mapping 1",
-            "matched": "mapping",
+            "matched": "map",
             "count": 4
         },
         {
@@ -7846,7 +7846,7 @@
         },
         {
             "name": "chill mapping",
-            "matched": "mapping",
+            "matched": "map",
             "count": 2
         },
         {
@@ -7896,7 +7896,7 @@
         },
         {
             "name": "mapping 2",
-            "matched": "mapping",
+            "matched": "map",
             "count": 1
         },
         {
@@ -7906,7 +7906,7 @@
         },
         {
             "name": "mapping",
-            "matched": "mapping",
+            "matched": "map",
             "count": 1
         },
         {
@@ -7993,17 +7993,17 @@
         },
         {
             "name": "ubers",
-            "matched": "ubers",
+            "matched": "uber",
             "count": 1
         },
         {
             "name": "help ubers",
-            "matched": "ubers",
+            "matched": "uber",
             "count": 1
         },
         {
             "name": "o uberservice 1",
-            "matched": "ubers",
+            "matched": "uber",
             "count": 1
         }
     ]
