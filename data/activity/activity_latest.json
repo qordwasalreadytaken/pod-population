@@ -1,36 +1,36 @@
 {
-    "timestamp": "2026-12-03T11:48:00+00:00",
+    "timestamp": "2026-12-03T12:06:00+00:00",
     "difficulty": {
-        "2": 1
+        "0": 1
     },
     "mode": {
         "0": 1
     },
     "difficulty_mode": {
-        "2|0": 1
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "asd",
+            "name": "c1x",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "c#x",
+            "count": 2,
+            "examples": [
+                "c1x"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
