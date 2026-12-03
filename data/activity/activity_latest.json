@@ -1,30 +1,26 @@
 {
-    "timestamp": "2026-12-03T21:34:00+00:00",
+    "timestamp": "2026-12-03T21:46:00+00:00",
     "difficulty": {
-        "2": 7,
+        "2": 3,
         "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 9
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 7,
+        "2|0": 3,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 4
-        },
-        {
             "name": "Other",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Trade",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Leveling",
@@ -33,15 +29,11 @@
     ],
     "top_games": [
         {
-            "name": "n meph essence",
-            "count": 4
-        },
-        {
-            "name": "gustav",
+            "name": "jmj",
             "count": 1
         },
         {
-            "name": "n token 13",
+            "name": "gustav",
             "count": 1
         },
         {
@@ -53,11 +45,18 @@
             "count": 1
         },
         {
-            "name": "112",
+            "name": "qwerea",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "jmj",
+            "count": 2,
+            "examples": [
+                "jmj"
+            ]
+        },
         {
             "normalized": "gustav",
             "count": 2,
@@ -66,27 +65,15 @@
             ]
         },
         {
-            "normalized": "#",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "112"
+                "qwerea"
             ]
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "n meph essence",
-                "matched": "meph",
-                "count": 4
-            }
-        ],
         "Trade": [
-            {
-                "name": "n token 13",
-                "matched": "n",
-                "count": 1
-            },
             {
                 "name": "n 4os arkvalor",
                 "matched": "n",
@@ -102,8 +89,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 9,
-        "average_name_length": 9.67
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 8.0
     }
 }
