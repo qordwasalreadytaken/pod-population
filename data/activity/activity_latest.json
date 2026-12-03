@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03T19:32:00+00:00",
+    "timestamp": "2026-12-03T19:47:00+00:00",
     "difficulty": {
         "2": 4
     },
@@ -11,15 +11,19 @@
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 2
         },
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "gustav keys 1",
+            "count": 1
+        },
         {
             "name": "asd",
             "count": 1
@@ -31,25 +35,21 @@
         {
             "name": "gord",
             "count": 1
-        },
-        {
-            "name": "need wisp",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "gustav keys #",
+            "count": 2,
+            "examples": [
+                "gustav keys 1"
+            ]
+        },
         {
             "normalized": "mm",
             "count": 2,
             "examples": [
                 "mm"
-            ]
-        },
-        {
-            "normalized": "need wisp",
-            "count": 2,
-            "examples": [
-                "need wisp"
             ]
         }
     ],
@@ -70,6 +70,6 @@
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 4.5
+        "average_name_length": 5.5
     }
 }
