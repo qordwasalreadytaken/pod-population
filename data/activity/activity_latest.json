@@ -1,30 +1,23 @@
 {
-    "timestamp": "2026-12-04T18:33:00+00:00",
+    "timestamp": "2026-12-04T18:46:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 1
+        "2": 1
     },
     "mode": {
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "difficulty_mode": {
-        "2|1": 1,
-        "0|0": 1
+        "2|1": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "h",
-            "count": 1
-        },
-        {
-            "name": "wow dead af",
             "count": 1
         }
     ],
@@ -35,19 +28,12 @@
             "examples": [
                 "h"
             ]
-        },
-        {
-            "normalized": "wow dead af",
-            "count": 2,
-            "examples": [
-                "wow dead af"
-            ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 6.0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 1.0
     }
 }
