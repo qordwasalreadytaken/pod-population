@@ -1,33 +1,33 @@
 {
-    "timestamp": "2026-12-04T06:05:00+00:00",
+    "timestamp": "2026-12-04T06:26:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 3
     },
     "mode": {
         "1": 1,
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 1
+        "2|0": 2
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 1
+            "name": "Leveling",
+            "count": 2
         },
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "h",
-            "count": 1
+            "name": "andy",
+            "count": 2
         },
         {
-            "name": "n gg ma skiller",
+            "name": "h",
             "count": 1
         }
     ],
@@ -41,17 +41,17 @@
         }
     ],
     "classified_games": {
-        "Trade": [
+        "Leveling": [
             {
-                "name": "n gg ma skiller",
-                "matched": "n",
-                "count": 1
+                "name": "andy",
+                "matched": "andy",
+                "count": 2
             }
         ]
     },
     "interesting": {
         "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 8.0
+        "public_games": 3,
+        "average_name_length": 2.5
     }
 }
