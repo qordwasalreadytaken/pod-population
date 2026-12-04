@@ -1,33 +1,39 @@
 {
-    "timestamp": "2026-12-04T23:03:00+00:00",
+    "timestamp": "2026-12-04T23:16:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1
+        "2": 6
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2,
-        "1|0": 1
+        "2|0": 5
     },
     "activities": [
         {
             "name": "Other",
+            "count": 3
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 2
         },
         {
             "name": "Trade",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "asd",
+            "count": 2
+        },
+        {
+            "name": "qwerea",
+            "count": 2
+        },
         {
             "name": "hell endga(s)m",
             "count": 1
@@ -35,51 +41,43 @@
         {
             "name": "n 4os arkvalor",
             "count": 1
-        },
-        {
-            "name": "asd",
-            "count": 1
-        },
-        {
-            "name": "qwerea",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "qwerea",
+            "count": 4,
+            "examples": [
+                "qwerea"
+            ]
+        },
         {
             "normalized": "hell endga(s)m",
             "count": 2,
             "examples": [
                 "hell endga(s)m"
             ]
-        },
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
         }
     ],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 2
+            }
+        ],
         "Trade": [
             {
                 "name": "n 4os arkvalor",
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 4,
+        "public_games": 6,
         "average_name_length": 9.25
     }
 }
