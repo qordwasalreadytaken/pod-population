@@ -1,17 +1,21 @@
 {
-    "timestamp": "2026-12-05T05:46:00+00:00",
+    "timestamp": "2026-12-05T06:05:00+00:00",
     "difficulty": {
         "2": 1,
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
+        {
+            "name": "Trade",
+            "count": 1
+        },
         {
             "name": "Leveling",
             "count": 1
@@ -23,7 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "act 3",
+            "name": "need sorc torch",
+            "count": 1
+        },
+        {
+            "name": "act 6",
             "count": 1
         },
         {
@@ -41,17 +49,24 @@
         }
     ],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "need sorc torch",
+                "matched": "torch",
+                "count": 1
+            }
+        ],
         "Leveling": [
             {
-                "name": "act 3",
+                "name": "act 6",
                 "matched": "act",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 5.5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 8.67
     }
 }
