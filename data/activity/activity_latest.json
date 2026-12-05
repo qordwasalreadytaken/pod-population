@@ -1,18 +1,23 @@
 {
-    "timestamp": "2026-12-05T20:03:00+00:00",
+    "timestamp": "2026-12-05T20:16:00+00:00",
     "difficulty": {
-        "0": 1,
+        "0": 2,
         "2": 4
     },
     "mode": {
         "1": 1,
-        "0": 4
+        "0": 5
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 4
+        "2|0": 4,
+        "0|0": 1
     },
     "activities": [
+        {
+            "name": "Leveling",
+            "count": 2
+        },
         {
             "name": "Trade",
             "count": 2
@@ -20,10 +25,6 @@
         {
             "name": "Misc. Public MF Runs",
             "count": 2
-        },
-        {
-            "name": "Leveling",
-            "count": 1
         }
     ],
     "top_games": [
@@ -46,6 +47,10 @@
         {
             "name": "n 4os arkvalor",
             "count": 1
+        },
+        {
+            "name": "leveling-1",
+            "count": 1
         }
     ],
     "unknown_games": [],
@@ -54,6 +59,11 @@
             {
                 "name": "a normal",
                 "matched": "norm",
+                "count": 1
+            },
+            {
+                "name": "leveling-1",
+                "matched": "leveli",
                 "count": 1
             }
         ],
@@ -83,8 +93,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 9.0
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 9.17
     }
 }
