@@ -1,20 +1,24 @@
 {
-    "timestamp": "2026-12-05T18:03:00+00:00",
+    "timestamp": "2026-12-05T18:18:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 2
+        "2": 3,
+        "0": 1
     },
     "mode": {
         "0": 4
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 2
+        "2|0": 3,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         },
         {
             "name": "Trade",
@@ -23,15 +27,15 @@
     ],
     "top_games": [
         {
+            "name": "mmk",
+            "count": 1
+        },
+        {
             "name": "n 4os arkvalor",
             "count": 1
         },
         {
             "name": "free porn",
-            "count": 1
-        },
-        {
-            "name": "shweta",
             "count": 1
         },
         {
@@ -48,13 +52,6 @@
             ]
         },
         {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
-            ]
-        },
-        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
@@ -63,6 +60,13 @@
         }
     ],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "mmk",
+                "matched": "mmk",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n 4os arkvalor",
@@ -74,6 +78,6 @@
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 8.75
+        "average_name_length": 8.0
     }
 }
