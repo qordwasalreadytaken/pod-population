@@ -1,33 +1,34 @@
 {
-    "timestamp": "2026-12-05T18:31:00+00:00",
+    "timestamp": "2026-12-05T18:46:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 1
+        "0": 1,
+        "2": 3
     },
     "mode": {
-        "0": 4
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 1
+        "0|1": 1,
+        "2|0": 3
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 2
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Leveling",
             "count": 1
         },
         {
-            "name": "Trade",
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "mmk",
+            "name": "a normal",
             "count": 1
         },
         {
@@ -35,35 +36,20 @@
             "count": 1
         },
         {
-            "name": "free porn",
+            "name": "n 5-4 5-5 facet",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "mmk",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "free porn",
-            "count": 2,
-            "examples": [
-                "free porn"
-            ]
-        },
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
-        "Misc. Public MF Runs": [
+        "Leveling": [
             {
-                "name": "mmk",
-                "matched": "mmk",
+                "name": "a normal",
+                "matched": "norm",
                 "count": 1
             }
         ],
@@ -72,12 +58,24 @@
                 "name": "n 4os arkvalor",
                 "matched": "n",
                 "count": 1
+            },
+            {
+                "name": "n 5-4 5-5 facet",
+                "matched": "n",
+                "count": 1
+            }
+        ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "mmk",
+                "matched": "mmk",
+                "count": 1
             }
         ]
     },
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 8.0
+        "average_name_length": 10.0
     }
 }
