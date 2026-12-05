@@ -1,23 +1,37 @@
 {
-    "timestamp": "2026-12-05T14:03:00+00:00",
+    "timestamp": "2026-12-05T14:16:00+00:00",
     "difficulty": {
-        "2": 1
-    },
-    "mode": {
+        "2": 3,
         "0": 1
     },
+    "mode": {
+        "0": 4
+    },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 3,
+        "0|0": 1
     },
     "activities": [
         {
+            "name": "Misc. Public MF Runs",
+            "count": 2
+        },
+        {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
+            "name": "asd",
+            "count": 2
+        },
+        {
             "name": "need pnb fhr gc",
+            "count": 1
+        },
+        {
+            "name": "qwerea",
             "count": 1
         }
     ],
@@ -28,12 +42,27 @@
             "examples": [
                 "need pnb fhr gc"
             ]
+        },
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 2
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 15.0
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 8.0
     }
 }
