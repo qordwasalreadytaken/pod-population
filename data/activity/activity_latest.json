@@ -1,17 +1,19 @@
 {
-    "timestamp": "2026-12-05T20:16:00+00:00",
+    "timestamp": "2026-12-05T20:31:00+00:00",
     "difficulty": {
-        "0": 2,
-        "2": 4
+        "0": 3,
+        "2": 4,
+        "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 5
+        "0": 7
     },
     "difficulty_mode": {
         "0|1": 1,
         "2|0": 4,
-        "0|0": 1
+        "1|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
@@ -25,6 +27,14 @@
         {
             "name": "Misc. Public MF Runs",
             "count": 2
+        },
+        {
+            "name": "Cows",
+            "count": 1
+        },
+        {
+            "name": "Other",
+            "count": 1
         }
     ],
     "top_games": [
@@ -49,11 +59,27 @@
             "count": 1
         },
         {
+            "name": "act cows",
+            "count": 1
+        },
+        {
+            "name": "leveing-9999980",
+            "count": 1
+        },
+        {
             "name": "leveling-1",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "leveing-#",
+            "count": 2,
+            "examples": [
+                "leveing-9999980"
+            ]
+        }
+    ],
     "classified_games": {
         "Leveling": [
             {
@@ -90,11 +116,18 @@
                 "matched": "123",
                 "count": 1
             }
+        ],
+        "Cows": [
+            {
+                "name": "act cows",
+                "matched": "cows",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 9.17
+        "unique_names": 8,
+        "public_games": 8,
+        "average_name_length": 9.75
     }
 }
