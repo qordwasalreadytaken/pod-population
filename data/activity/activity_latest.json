@@ -1,15 +1,13 @@
 {
-    "timestamp": "2026-12-05T21:02:00+00:00",
+    "timestamp": "2026-12-05T21:16:00+00:00",
     "difficulty": {
-        "0": 3,
-        "2": 4
+        "2": 4,
+        "0": 2
     },
     "mode": {
-        "1": 1,
         "0": 6
     },
     "difficulty_mode": {
-        "0|1": 1,
         "2|0": 4,
         "0|0": 2
     },
@@ -25,17 +23,9 @@
         {
             "name": "Other",
             "count": 2
-        },
-        {
-            "name": "Leveling",
-            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "a normal",
-            "count": 1
-        },
         {
             "name": "asd",
             "count": 1
@@ -78,13 +68,6 @@
         }
     ],
     "classified_games": {
-        "Leveling": [
-            {
-                "name": "a normal",
-                "matched": "norm",
-                "count": 1
-            }
-        ],
         "Misc. Public MF Runs": [
             {
                 "name": "asd",
@@ -111,8 +94,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 7,
-        "public_games": 7,
-        "average_name_length": 7.86
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 7.83
     }
 }
