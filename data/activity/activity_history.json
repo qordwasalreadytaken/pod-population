@@ -701,7 +701,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -772,7 +772,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -8995,7 +8995,7 @@
             "Leveling": [
                 {
                     "name": "ancients norm",
-                    "matched": "norm",
+                    "matched": "anci",
                     "count": 1
                 },
                 {
@@ -12824,7 +12824,7 @@
             "Leveling": [
                 {
                     "name": "ancients norm",
-                    "matched": "norm",
+                    "matched": "anci",
                     "count": 1
                 }
             ]
@@ -17824,7 +17824,7 @@
             "Leveling": [
                 {
                     "name": "normal tombin",
-                    "matched": "tomb",
+                    "matched": "norm",
                     "count": 1
                 },
                 {
@@ -33947,7 +33947,7 @@
             "Uber": [
                 {
                     "name": "ubers",
-                    "matched": "uber",
+                    "matched": "ubers",
                     "count": 1
                 }
             ],
@@ -36454,7 +36454,7 @@
             "Misc. Public MF Runs": [
                 {
                     "name": "mf runs",
-                    "matched": "run",
+                    "matched": "mf",
                     "count": 1
                 }
             ]
@@ -63618,7 +63618,7 @@
             "Misc. Public MF Runs": [
                 {
                     "name": "14123awdasdfqwr",
-                    "matched": "123",
+                    "matched": "asd",
                     "count": 1
                 },
                 {
@@ -141193,7 +141193,7 @@
             "Uber": [
                 {
                     "name": "help ubers",
-                    "matched": "uber",
+                    "matched": "ubers",
                     "count": 1
                 }
             ]
@@ -144178,7 +144178,7 @@
             "Trade": [
                 {
                     "name": "n oocs wuw",
-                    "matched": "n",
+                    "matched": "wuw",
                     "count": 1
                 }
             ]
@@ -177847,7 +177847,7 @@
             "Uber": [
                 {
                     "name": "o uberservice 1",
-                    "matched": "uber",
+                    "matched": "ubers",
                     "count": 1
                 }
             ],
@@ -424706,12 +424706,12 @@
             "Leveling": [
                 {
                     "name": "act norms",
-                    "matched": "norm",
+                    "matched": "act",
                     "count": 1
                 },
                 {
                     "name": "act normies",
-                    "matched": "norm",
+                    "matched": "act",
                     "count": 1
                 }
             ]
@@ -424783,7 +424783,7 @@
             "Leveling": [
                 {
                     "name": "act norms",
-                    "matched": "norm",
+                    "matched": "act",
                     "count": 1
                 }
             ]
@@ -562062,12 +562062,12 @@
             "Chaos": [
                 {
                     "name": "arcane chaos 3",
-                    "matched": "arcane",
+                    "matched": "chaos",
                     "count": 1
                 },
                 {
                     "name": "arcane chaos 2",
-                    "matched": "arcane",
+                    "matched": "chaos",
                     "count": 1
                 }
             ],
@@ -562121,7 +562121,7 @@
             "Chaos": [
                 {
                     "name": "arcane chaos 3",
-                    "matched": "arcane",
+                    "matched": "chaos",
                     "count": 1
                 }
             ],
@@ -567571,7 +567571,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -567627,7 +567627,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -567666,7 +567666,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -567705,7 +567705,7 @@
             "Leveling": [
                 {
                     "name": "norm levelin",
-                    "matched": "norm",
+                    "matched": "leveli",
                     "count": 1
                 }
             ]
@@ -665166,6 +665166,63 @@
     },
     {
         "timestamp": "2026-12-05T02:32:00+00:00",
+        "difficulty": {
+            "0": 1,
+            "2": 1
+        },
+        "mode": {
+            "1": 1,
+            "0": 1
+        },
+        "difficulty_mode": {
+            "0|1": 1,
+            "2|0": 1
+        },
+        "activities": [
+            {
+                "name": "Leveling",
+                "count": 1
+            },
+            {
+                "name": "Trade",
+                "count": 1
+            }
+        ],
+        "top_games": [
+            {
+                "name": "a normall",
+                "count": 1
+            },
+            {
+                "name": "n sorc torch",
+                "count": 1
+            }
+        ],
+        "unknown_games": [],
+        "classified_games": {
+            "Leveling": [
+                {
+                    "name": "a normall",
+                    "matched": "norm",
+                    "count": 1
+                }
+            ],
+            "Trade": [
+                {
+                    "name": "n sorc torch",
+                    "matched": "n",
+                    "count": 1
+                }
+            ]
+        },
+        "interesting": {
+            "unique_names": 2,
+            "public_games": 2,
+            "average_name_length": 10.5
+        }
+    },
+    {
+        "timestamp": "2026-12-05T02:46:00+00:00",
         "difficulty": {
             "0": 1,
             "2": 1
