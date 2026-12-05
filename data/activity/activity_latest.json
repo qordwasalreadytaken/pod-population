@@ -1,17 +1,23 @@
 {
-    "timestamp": "2026-12-05T04:03:00+00:00",
+    "timestamp": "2026-12-05T04:18:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 4
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|1": 1,
+        "2|0": 3
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
+            "count": 2
+        },
+        {
+            "name": "Other",
             "count": 1
         },
         {
@@ -22,6 +28,10 @@
     "top_games": [
         {
             "name": "asd",
+            "count": 2
+        },
+        {
+            "name": "hell endga(s)m",
             "count": 1
         },
         {
@@ -29,26 +39,34 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "hell endga(s)m",
+            "count": 2,
+            "examples": [
+                "hell endga(s)m"
+            ]
+        }
+    ],
     "classified_games": {
         "Misc. Public MF Runs": [
             {
                 "name": "asd",
                 "matched": "asd",
-                "count": 1
+                "count": 2
             }
         ],
         "Trade": [
             {
                 "name": "n sorc torch",
-                "matched": "torch",
+                "matched": "n",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 7.5
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 9.67
     }
 }
