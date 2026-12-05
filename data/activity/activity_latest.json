@@ -1,16 +1,17 @@
 {
-    "timestamp": "2026-12-05T03:03:00+00:00",
+    "timestamp": "2026-12-05T03:18:00+00:00",
     "difficulty": {
-        "0": 1,
+        "0": 2,
         "2": 1
     },
     "mode": {
         "1": 1,
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 1
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
@@ -20,23 +21,39 @@
         {
             "name": "Trade",
             "count": 1
+        },
+        {
+            "name": "Other",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "a normall",
+            "name": "a normal",
             "count": 1
         },
         {
             "name": "n sorc torch",
             "count": 1
+        },
+        {
+            "name": "shweta",
+            "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "shweta",
+            "count": 2,
+            "examples": [
+                "shweta"
+            ]
+        }
+    ],
     "classified_games": {
         "Leveling": [
             {
-                "name": "a normall",
+                "name": "a normal",
                 "matched": "norm",
                 "count": 1
             }
@@ -50,8 +67,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 10.5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 8.67
     }
 }
