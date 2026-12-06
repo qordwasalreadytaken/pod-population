@@ -1,55 +1,37 @@
 {
-    "timestamp": "2026-12-06T09:46:00+00:00",
+    "timestamp": "2026-12-06T10:03:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 1
+        "2": 2
     },
     "mode": {
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 3
-        },
-        {
-            "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "n allresfhr gc",
-            "count": 2
+            "count": 1
         },
         {
             "name": "need sorc torch",
             "count": 1
-        },
-        {
-            "name": "umbrah",
-            "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "umbrah",
-            "count": 2,
-            "examples": [
-                "umbrah"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Trade": [
             {
                 "name": "n allresfhr gc",
                 "matched": "n",
-                "count": 2
+                "count": 1
             },
             {
                 "name": "need sorc torch",
@@ -59,8 +41,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 4,
-        "average_name_length": 11.67
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 14.5
     }
 }
