@@ -1,29 +1,35 @@
 {
-    "timestamp": "2026-12-06T11:31:00+00:00",
+    "timestamp": "2026-12-06T11:46:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1
+        "2": 5,
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 7
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "1|0": 1
+        "2|0": 5,
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 2
+            "name": "Other",
+            "count": 4
         },
         {
-            "name": "Other",
-            "count": 2
+            "name": "Trade",
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "n allresfhr gc",
+            "count": 2
+        },
+        {
+            "name": "fgfh",
             "count": 1
         },
         {
@@ -37,9 +43,20 @@
         {
             "name": "1",
             "count": 1
+        },
+        {
+            "name": "qwerea",
+            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "fgfh",
+            "count": 2,
+            "examples": [
+                "fgfh"
+            ]
+        },
         {
             "normalized": "alies breed",
             "count": 2,
@@ -53,6 +70,13 @@
             "examples": [
                 "1"
             ]
+        },
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
         }
     ],
     "classified_games": {
@@ -60,7 +84,7 @@
             {
                 "name": "n allresfhr gc",
                 "matched": "n",
-                "count": 1
+                "count": 2
             },
             {
                 "name": "need sorc torch",
@@ -70,8 +94,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 10.25
+        "unique_names": 6,
+        "public_games": 7,
+        "average_name_length": 8.5
     }
 }
