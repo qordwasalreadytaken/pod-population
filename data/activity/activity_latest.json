@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-06T17:02:00+00:00",
+    "timestamp": "2026-12-06T17:16:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 3,
         "1": 1
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 3,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -24,7 +24,7 @@
     "top_games": [
         {
             "name": "n170ed impaler",
-            "count": 2
+            "count": 1
         },
         {
             "name": "gord",
@@ -42,7 +42,7 @@
     "unknown_games": [
         {
             "normalized": "n#ed impaler",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "n170ed impaler"
             ]
@@ -71,7 +71,7 @@
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 5,
+        "public_games": 4,
         "average_name_length": 6.75
     }
 }
