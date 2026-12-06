@@ -1,15 +1,21 @@
 {
-    "timestamp": "2026-12-06T15:46:00+00:00",
+    "timestamp": "2026-12-06T16:03:00+00:00",
     "difficulty": {
-        "1": 1
-    },
-    "mode": {
+        "2": 3,
         "0": 1
     },
+    "mode": {
+        "0": 4
+    },
     "difficulty_mode": {
-        "1|0": 1
+        "2|0": 3,
+        "0|0": 1
     },
     "activities": [
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 3
+        },
         {
             "name": "Other",
             "count": 1
@@ -17,23 +23,35 @@
     ],
     "top_games": [
         {
-            "name": "3",
+            "name": "gord",
+            "count": 3
+        },
+        {
+            "name": "shweta",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "#",
+            "normalized": "shweta",
             "count": 2,
             "examples": [
-                "3"
+                "shweta"
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 3
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 1.0
+        "unique_names": 2,
+        "public_games": 4,
+        "average_name_length": 5.0
     }
 }
