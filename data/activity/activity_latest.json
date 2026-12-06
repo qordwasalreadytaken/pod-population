@@ -1,101 +1,70 @@
 {
-    "timestamp": "2026-12-06T12:04:00+00:00",
+    "timestamp": "2026-12-06T12:20:00+00:00",
     "difficulty": {
-        "2": 5,
+        "2": 1,
         "1": 1,
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 7
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 5,
+        "2|0": 1,
         "1|0": 1,
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         },
         {
-            "name": "Trade",
-            "count": 3
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n allresfhr gc",
+            "name": "qwerea",
             "count": 2
         },
         {
-            "name": "fgfh",
+            "name": "asd",
             "count": 1
         },
         {
-            "name": "alies breed",
-            "count": 1
-        },
-        {
-            "name": "need sorc torch",
-            "count": 1
-        },
-        {
-            "name": "1",
-            "count": 1
-        },
-        {
-            "name": "qwerea",
+            "name": "2",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "fgfh",
-            "count": 2,
+            "normalized": "qwerea",
+            "count": 4,
             "examples": [
-                "fgfh"
-            ]
-        },
-        {
-            "normalized": "alies breed",
-            "count": 2,
-            "examples": [
-                "alies breed"
+                "qwerea"
             ]
         },
         {
             "normalized": "#",
             "count": 2,
             "examples": [
-                "1"
-            ]
-        },
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
+                "2"
             ]
         }
     ],
     "classified_games": {
-        "Trade": [
+        "Misc. Public MF Runs": [
             {
-                "name": "n allresfhr gc",
-                "matched": "n",
-                "count": 2
-            },
-            {
-                "name": "need sorc torch",
-                "matched": "torch",
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 7,
-        "average_name_length": 8.5
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 3.33
     }
 }
