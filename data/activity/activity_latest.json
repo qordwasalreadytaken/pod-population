@@ -1,51 +1,23 @@
 {
-    "timestamp": "2026-12-06T15:31:00+00:00",
+    "timestamp": "2026-12-06T15:46:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "mode": {
-        "0": 5
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
-        },
-        {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Leveling",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "act 3",
-            "count": 1
-        },
-        {
-            "name": "asd",
-            "count": 1
-        },
-        {
-            "name": "2",
-            "count": 1
-        },
-        {
-            "name": "dddddsz",
+            "name": "3",
             "count": 1
         }
     ],
@@ -54,41 +26,14 @@
             "normalized": "#",
             "count": 2,
             "examples": [
-                "2"
-            ]
-        },
-        {
-            "normalized": "dddddsz",
-            "count": 2,
-            "examples": [
-                "dddddsz"
+                "3"
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
-                "count": 1
-            },
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ],
-        "Leveling": [
-            {
-                "name": "act 3",
-                "matched": "act",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 4.0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 1.0
     }
 }
