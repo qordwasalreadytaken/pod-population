@@ -1,26 +1,43 @@
 {
-    "timestamp": "2026-12-06T13:16:00+00:00",
+    "timestamp": "2026-12-06T13:32:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 3,
         "1": 2
     },
     "mode": {
         "1": 1,
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
         "2|1": 1,
+        "2|0": 2,
         "1|0": 2
     },
     "activities": [
         {
             "name": "Other",
             "count": 3
+        },
+        {
+            "name": "Maps",
+            "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "endgame",
+            "count": 1
+        },
+        {
+            "name": "cripmap",
+            "count": 1
+        },
+        {
+            "name": "asd",
             "count": 1
         },
         {
@@ -55,10 +72,25 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Maps": [
+            {
+                "name": "cripmap",
+                "matched": "map",
+                "count": 1
+            }
+        ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 4.67
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 4.8
     }
 }
