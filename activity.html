@@ -1,356 +1,91 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-
-<meta charset="utf-8">
-
-<title>PoD Activity Watch</title>
-
-<link rel="stylesheet" href="css/pod.css">
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-  <style>
-    body {
-      font-family: sans-serif;
-      font-size: 14px;
-      margin: 20px;
-      background: #0f0f0f;
-      color: #eee;
-    }
-
-    .td {
-        width: auto;
-    }
-
-    #rightNowSummary, #snapshotSummary, .grid {
-        margin: 12px 0 18px;
-        text-align: left;
-        background: #1a1a1a;
-        padding: 15px;
-        border-radius: 8px;
-        margin-bottom: 20px;
-        line-height: 1.6;
-        max-width: 70%;
-    }
-
-    .snapshot-line {
-        margin: 4px 0;
-        line-height: 1.5;
-    }
-
-    .count-table, .games, .stats {
-        border-collapse: collapse;
-        margin-left: 40px;
-    }
-
-    .count-table td {
-        padding: 4px 0;
-        width: 150px;
-    }
-
-    .mini-bar {
-        width: 100%;
-        height: 8px;
-        background: #333;
-        border-radius: 4px;
-        overflow: hidden;
-    }
-
-    .mini-bar-fill {
-        height: 100%;
-        transition: width .4s ease;
-    }
-
-    .dist-grid {
-        display: grid;
-        gap: 8px;
-        margin-top: 8px;
-    }
-
-    .dist-row {
-        display: grid;
-        grid-template-columns: 120px 1fr;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .dist-label {
-        color: #ddd;
-        font-weight: 600;
-    }
-
-    .dist-bars {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-    }
-
-    .dist-segment {
-        background: #242424;
-        border-radius: 6px;
-        padding: 6px 8px;
-    }
-
-    .dist-segment-label {
-        font-size: 12px;
-        color: #aaa;
-        margin-bottom: 4px;
-    }
-
-    .dist-segment-value {
-        font-size: 13px;
-        color: #eee;
-    }
-
-    .dist-note {
-        margin-top: 8px;
-        color: #999;
-        font-size: 12px;
-    }
-
-    .muted {
-        color: #999;
-        font-size: .9em;
-    }
-
-    #stats, #games {
-        border-collapse: collapse;
-        margin-left: 40px;
-    }
-
-    .range-bar {
-        display: flex;
-        gap: 10px;
-        margin: 15px 0;
-    }
-
-    .range-btn {
-        padding: 8px 16px;
-        background: #333;
-        color: white;
-        border: 1px solid #555;
-        border-radius: 6px;
-        cursor: pointer;
-    }
-
-    .range-btn:hover {
-        background: #444;
-    }
-
-    .range-btn.active {
-        background: #0078d4;
-    }
-
-
-    .chart-wrap {
-        background: #1a1a1a;
-        padding: 10px;
-        border-radius: 8px;
-        margin-top: 8px;
-    }
-
-    .chart-card {
-        cursor: zoom-in;
-        transition: transform .15s ease, box-shadow .15s ease;
-    }
-
-    .chart-card:hover {
-        transform: scale(1.01);
-        box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
-    }
-
-    .chart-hint {
-        margin-top: 8px;
-        color: #999;
-        font-size: 12px;
-    }
-
-    #difficultyModeTimelineChart {
-        width: 100%;
-        height: 340px;
-    }
-
-    .modal {
-        position: fixed;
-        inset: 0;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background: rgba(0, 0, 0, 0);
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .25s ease, background .25s ease;
-        z-index: 1000;
-    }
-
-    .modal.show {
-        opacity: 1;
-        pointer-events: auto;
-        background: rgba(0, 0, 0, .85);
-    }
-
-    .modal-content {
-        position: relative;
-        width: 90vw;
-        height: 90vh;
-        background: #222;
-        border-radius: 12px;
-        padding: 20px;
-        display: flex;
-        flex-direction: column;
-    }
-
-    .modal-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 10px;
-    }
-
-    #difficultyModeModalTitle {
-        margin: 0;
-        color: #fff;
-        font-size: 1.4rem;
-        font-weight: 600;
-    }
-
-    #closeDifficultyModeModal {
-        font-size: 28px;
-        border: none;
-        background: none;
-        color: #fff;
-        cursor: pointer;
-        line-height: 1;
-    }
-
-    .modal-stats {
-        margin-bottom: 10px;
-        padding: 8px 12px;
-        background: #2b2b2b;
-        border-radius: 6px;
-        color: #ccc;
-        font-size: .95rem;
-    }
-
-    .modal-chart-container {
-        flex: 1;
-        min-height: 0;
-    }
-
-    #difficultyModeTimelineModalChart {
-        width: 100%;
-        height: 100%;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PoD Activity Watch</title>
+  <link rel="icon" href="icons/pod.ico">
+  <link rel="stylesheet" href="population.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
-
 <body>
-
-<h1>PoD Activity Watch</h1> 
-<h3>This is derived from data for KNOWN public games, not ALL public games. Snapshots are scheduled to run every 15 minutes but the scheduler has been found to be unreliable.</h3>
-
-<div id="rightNowSummary" class="summary-box"></div>
-
-<h3>Snapshot History</h3>
-<p id="timestamp"></p>
-<!--<small>Data previous to July 19th was not good data. Data Corrected button filters out the earlier bad data, but I'm leaving it available for now and will remove it once we've hit 30 days of known-good data collection.</small>-->
-
-<div class="range-bar">
-    <button class="range-btn" data-days="all">All</button>
-    <button class="range-btn" data-days="30">Last 30 Days</button>
-<!--<button class="range-btn" data-days="corrected">Data Corrected</button>-->
-    <button class="range-btn active" data-days="7">Last 7 Days</button>
-    <button class="range-btn" data-days="1">Last 24 Hours</button>
-</div>
-
-<p id="rangeStatus" class="muted"></p>
-
-<div id="snapshotSummary" class="summary-box"></div>
-
-<div class="grid">
-
-<div class="panel">
-
-<h2>Difficulty</h2>
-
-<div id="difficulty"></div>
-
-</div>
-
-<div class="panel">
-
-<h2>Mode</h2>
-
-<div id="mode"></div>
-
-</div>
-
-<div class="panel">
-
-<h2>Difficulty by Mode (Range)</h2>
-
-<div id="difficultyMode"></div>
-
-</div>
-
-<div class="panel">
-
-<h2>Difficulty + Mode Over Time</h2>
-
-<div id="difficultyModeChartCard" class="chart-wrap chart-card">
-    <canvas id="difficultyModeTimelineChart"></canvas>
-</div>
-<div class="chart-hint">
-    Tip: click the legend labels to hide/show lines. Click the chart to expand.
-</div>
-
-</div>
-
-<div class="panel">
-    <h2>Game Activities (Range)</h2>
-    This is a "best guess" of the activities of public games based on the game names.
-    <div id="activities"></div>
-</div>
-</div>
-
-<div class="grid">
-<div class="panel">
-
-<h2>Top Public Game Names (Range)</h2>
-
-<table id="games"></table>
-
-</div>
-
-<div class="panel">
-
-<h2>Range Stats</h2>
-
-<div id="stats"></div>
-
-</div>
-
-<div id="difficultyModeModal" class="modal">
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="icons/pod-logo.png" alt="Path of Diablo">
+      <div class="title-panel">
+        <p class="eyebrow">Community statistics</p>
+        <h1>PoD Activity Watch</h1>
+        <p>Explore activity in Path of Diablo's public games.</p>
+      </div>
+    </header>
+    <div class="between-section" aria-hidden="true"></div>
+    <main class="main">
+      <nav class="page-nav" aria-label="Dashboard pages">
+        <a href="index.html">Population</a>
+        <a href="activity.html" aria-current="page">Activity</a>
+      </nav>
+      <div class="intro">
+        <h2>Activity overview</h2>
+        <p>This is derived from data for KNOWN public games, not ALL public games. Snapshots are scheduled to run every 15 minutes but the scheduler has been found to be unreliable.</p>
+      </div>
+      <div id="rightNowSummary" class="summary"></div>
+      <h2 class="section-break"><span>Snapshot History</span></h2>
+      <p id="timestamp" class="muted"></p>
+      <div class="range-bar" aria-label="Snapshot history range">
+        <button class="range-btn" data-days="all">All</button>
+        <button class="range-btn" data-days="30">Last 30 Days</button>
+        <button class="range-btn active" data-days="7">Last 7 Days</button>
+        <button class="range-btn" data-days="1">Last 24 Hours</button>
+      </div>
+      <p id="rangeStatus" class="muted"></p>
+      <div id="snapshotSummary" class="summary"></div>
+      <div class="activity-grid">
+        <section class="panel">
+          <h2>Difficulty</h2>
+          <div id="difficulty"></div>
+        </section>
+        <section class="panel">
+          <h2>Mode</h2>
+          <div id="mode"></div>
+        </section>
+        <section class="panel">
+          <h2>Difficulty by Mode (Range)</h2>
+          <div id="difficultyMode"></div>
+        </section>
+        <section class="panel">
+          <h2>Difficulty + Mode Over Time</h2>
+          <div id="difficultyModeChartCard" class="chart-wrap chart-card">
+            <canvas id="difficultyModeTimelineChart"></canvas>
+          </div>
+          <div class="chart-hint">Tip: click the legend labels to hide/show lines. Click the chart to expand.</div>
+        </section>
+        <section class="panel">
+          <h2>Game Activities (Range)</h2>
+          <p>This is a "best guess" of the activities of public games based on the game names.</p>
+          <div id="activities"></div>
+        </section>
+        <section class="panel">
+          <h2>Top Public Game Names (Range)</h2>
+          <table id="games"></table>
+        </section>
+        <section class="panel">
+          <h2>Range Stats</h2>
+          <div id="stats"></div>
+        </section>
+      </div>
+      <footer>Path of Diablo &middot; Activity Watch</footer>
+    </main>
+  </div>
+  <div id="difficultyModeModal" class="modal">
     <div class="modal-content">
-        <div class="modal-header">
-            <h2 id="difficultyModeModalTitle">Difficulty + Mode Over Time</h2>
-            <button id="closeDifficultyModeModal">&times;</button>
-        </div>
-
-        <div id="difficultyModeModalStats" class="modal-stats"></div>
-
-        <div class="modal-chart-container">
-            <canvas id="difficultyModeTimelineModalChart"></canvas>
-        </div>
+      <div class="modal-header">
+        <h2 id="difficultyModeModalTitle">Difficulty + Mode Over Time</h2>
+        <button id="closeDifficultyModeModal" aria-label="Close chart">&times;</button>
+      </div>
+      <div id="difficultyModeModalStats" class="modal-stats"></div>
+      <div class="modal-chart-container"><canvas id="difficultyModeTimelineModalChart"></canvas></div>
     </div>
-</div>
-
-
-
-<script src="activity.js"></script>
-
+  </div>
+  <script src="activity.js"></script>
 </body>
-
 </html>
