@@ -1,32 +1,34 @@
 {
-    "timestamp": "2026-12-06T12:33:00+00:00",
+    "timestamp": "2026-12-06T12:46:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 2,
-        "0": 1
+        "2": 2,
+        "1": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 2,
-        "0|0": 1
+        "2|0": 2,
+        "1|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 3
+            "name": "Trade",
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "qwerea",
-            "count": 2
+            "name": "n anni",
+            "count": 1
         },
         {
             "name": "asd",
@@ -39,13 +41,6 @@
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
-            "count": 4,
-            "examples": [
-                "qwerea"
-            ]
-        },
-        {
             "normalized": "#",
             "count": 2,
             "examples": [
@@ -54,6 +49,13 @@
         }
     ],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "n anni",
+                "matched": "n",
+                "count": 1
+            }
+        ],
         "Misc. Public MF Runs": [
             {
                 "name": "asd",
@@ -64,7 +66,7 @@
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
+        "public_games": 3,
         "average_name_length": 3.33
     }
 }
