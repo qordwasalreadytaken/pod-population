@@ -1,23 +1,33 @@
 {
-    "timestamp": "2026-12-06T07:46:00+00:00",
+    "timestamp": "2026-12-06T08:03:00+00:00",
     "difficulty": {
-        "2": 1
+        "2": 1,
+        "0": 2
     },
     "mode": {
-        "0": 1
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "t",
+            "count": 1
+        },
+        {
+            "name": "umbrah",
+            "count": 1
+        },
+        {
+            "name": "qwerea",
             "count": 1
         }
     ],
@@ -28,12 +38,26 @@
             "examples": [
                 "t"
             ]
+        },
+        {
+            "normalized": "umbrah",
+            "count": 2,
+            "examples": [
+                "umbrah"
+            ]
+        },
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 1.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 4.33
     }
 }
