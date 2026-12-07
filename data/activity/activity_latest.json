@@ -1,21 +1,15 @@
 {
-    "timestamp": "2026-12-07T05:33:00+00:00",
+    "timestamp": "2026-12-07T05:46:00+00:00",
     "difficulty": {
-        "0": 2
+        "0": 1
     },
     "mode": {
-        "1": 1,
         "0": 1
     },
     "difficulty_mode": {
-        "0|1": 1,
         "0|0": 1
     },
     "activities": [
-        {
-            "name": "Leveling",
-            "count": 1
-        },
         {
             "name": "Other",
             "count": 1
@@ -23,35 +17,23 @@
     ],
     "top_games": [
         {
-            "name": "a walk",
-            "count": 1
-        },
-        {
-            "name": "yeppers",
+            "name": "yeppersest",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "yeppers",
+            "normalized": "yeppersest",
             "count": 2,
             "examples": [
-                "yeppers"
+                "yeppersest"
             ]
         }
     ],
-    "classified_games": {
-        "Leveling": [
-            {
-                "name": "a walk",
-                "matched": "walk",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 6.5
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 10.0
     }
 }
