@@ -1,17 +1,21 @@
 {
-    "timestamp": "2026-12-07T20:32:00+00:00",
+    "timestamp": "2026-12-07T20:46:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
+        {
+            "name": "Trade",
+            "count": 1
+        },
         {
             "name": "Leveling",
             "count": 1
@@ -22,6 +26,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "n keys keysets",
+            "count": 1
+        },
         {
             "name": "act 3-1",
             "count": 1
@@ -41,6 +49,13 @@
         }
     ],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "n keys keysets",
+                "matched": "n",
+                "count": 1
+            }
+        ],
         "Leveling": [
             {
                 "name": "act 3-1",
@@ -50,8 +65,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 6.5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 9.0
     }
 }
