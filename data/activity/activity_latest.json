@@ -1,37 +1,45 @@
 {
-    "timestamp": "2026-12-07T20:46:00+00:00",
+    "timestamp": "2026-12-07T21:02:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 3,
+        "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 3,
+        "0|0": 2
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
+            "count": 3
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
             "name": "Leveling",
             "count": 1
-        },
-        {
-            "name": "Other",
-            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n keys keysets",
+            "name": "asd",
+            "count": 1
+        },
+        {
+            "name": "need keysets",
             "count": 1
         },
         {
             "name": "act 3-1",
+            "count": 1
+        },
+        {
+            "name": "qwesd",
             "count": 1
         },
         {
@@ -41,6 +49,20 @@
     ],
     "unknown_games": [
         {
+            "normalized": "need keysets",
+            "count": 2,
+            "examples": [
+                "need keysets"
+            ]
+        },
+        {
+            "normalized": "qwesd",
+            "count": 2,
+            "examples": [
+                "qwesd"
+            ]
+        },
+        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
@@ -49,10 +71,10 @@
         }
     ],
     "classified_games": {
-        "Trade": [
+        "Misc. Public MF Runs": [
             {
-                "name": "n keys keysets",
-                "matched": "n",
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ],
@@ -65,8 +87,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 9.0
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 6.6
     }
 }
