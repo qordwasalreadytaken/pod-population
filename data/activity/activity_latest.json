@@ -1,27 +1,43 @@
 {
-    "timestamp": "2026-12-07T09:34:00+00:00",
+    "timestamp": "2026-12-07T09:46:00+00:00",
     "difficulty": {
+        "0": 2,
         "2": 2
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2
+        "0|1": 1,
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 3
+        },
+        {
+            "name": "Leveling",
+            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "a walk",
+            "count": 1
+        },
         {
             "name": "n170ed impaler",
             "count": 1
         },
         {
             "name": "t",
+            "count": 1
+        },
+        {
+            "name": "paldinho",
             "count": 1
         }
     ],
@@ -39,12 +55,27 @@
             "examples": [
                 "t"
             ]
+        },
+        {
+            "normalized": "paldinho",
+            "count": 2,
+            "examples": [
+                "paldinho"
+            ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Leveling": [
+            {
+                "name": "a walk",
+                "matched": "walk",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 7.5
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 7.25
     }
 }
