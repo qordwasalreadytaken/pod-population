@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-07T08:04:00+00:00",
+    "timestamp": "2026-12-07T08:24:00+00:00",
     "difficulty": {
         "0": 3,
         "2": 3
@@ -16,14 +16,10 @@
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 5
         },
         {
             "name": "Leveling",
-            "count": 1
-        },
-        {
-            "name": "Trade",
             "count": 1
         }
     ],
@@ -33,15 +29,15 @@
             "count": 1
         },
         {
-            "name": "n keys keysets",
+            "name": "fadfa",
+            "count": 1
+        },
+        {
+            "name": "t",
             "count": 1
         },
         {
             "name": "n170ed impaler",
-            "count": 1
-        },
-        {
-            "name": "eqw",
             "count": 1
         },
         {
@@ -55,17 +51,24 @@
     ],
     "unknown_games": [
         {
+            "normalized": "fadfa",
+            "count": 2,
+            "examples": [
+                "fadfa"
+            ]
+        },
+        {
+            "normalized": "t",
+            "count": 2,
+            "examples": [
+                "t"
+            ]
+        },
+        {
             "normalized": "n#ed impaler",
             "count": 2,
             "examples": [
                 "n170ed impaler"
-            ]
-        },
-        {
-            "normalized": "eqw",
-            "count": 2,
-            "examples": [
-                "eqw"
             ]
         },
         {
@@ -90,18 +93,11 @@
                 "matched": "walk",
                 "count": 1
             }
-        ],
-        "Trade": [
-            {
-                "name": "n keys keysets",
-                "matched": "n",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 6,
         "public_games": 6,
-        "average_name_length": 8.83
+        "average_name_length": 7.0
     }
 }
