@@ -1,22 +1,24 @@
 {
-    "timestamp": "2026-12-07T08:24:00+00:00",
+    "timestamp": "2026-12-07T08:34:00+00:00",
     "difficulty": {
         "0": 3,
-        "2": 3
+        "2": 3,
+        "1": 2
     },
     "mode": {
         "1": 1,
-        "0": 5
+        "0": 7
     },
     "difficulty_mode": {
         "0|1": 1,
         "2|0": 3,
+        "1|0": 2,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 5
+            "count": 7
         },
         {
             "name": "Leveling",
@@ -24,6 +26,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "shweta",
+            "count": 2
+        },
         {
             "name": "a walk",
             "count": 1
@@ -50,6 +56,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "shweta",
+            "count": 4,
+            "examples": [
+                "shweta"
+            ]
+        },
         {
             "normalized": "fadfa",
             "count": 2,
@@ -96,8 +109,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 7.0
+        "unique_names": 7,
+        "public_games": 8,
+        "average_name_length": 6.86
     }
 }
