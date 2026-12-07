@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-07T07:46:00+00:00",
+    "timestamp": "2026-12-07T08:04:00+00:00",
     "difficulty": {
-        "0": 4,
-        "2": 2
+        "0": 3,
+        "2": 3
     },
     "mode": {
         "1": 1,
@@ -10,8 +10,8 @@
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 2,
-        "0|0": 3
+        "2|0": 3,
+        "0|0": 2
     },
     "activities": [
         {
@@ -33,15 +33,15 @@
             "count": 1
         },
         {
+            "name": "n keys keysets",
+            "count": 1
+        },
+        {
             "name": "n170ed impaler",
             "count": 1
         },
         {
             "name": "eqw",
-            "count": 1
-        },
-        {
-            "name": "need sorc torch",
             "count": 1
         },
         {
@@ -93,8 +93,8 @@
         ],
         "Trade": [
             {
-                "name": "need sorc torch",
-                "matched": "torch",
+                "name": "n keys keysets",
+                "matched": "n",
                 "count": 1
             }
         ]
@@ -102,6 +102,6 @@
     "interesting": {
         "unique_names": 6,
         "public_games": 6,
-        "average_name_length": 9.0
+        "average_name_length": 8.83
     }
 }
