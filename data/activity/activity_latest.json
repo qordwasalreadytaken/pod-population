@@ -1,15 +1,19 @@
 {
-    "timestamp": "2026-12-08T09:19:00+00:00",
+    "timestamp": "2026-12-08T09:31:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 3
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 3
     },
     "activities": [
+        {
+            "name": "Other",
+            "count": 1
+        },
         {
             "name": "Leveling",
             "count": 1
@@ -21,6 +25,10 @@
     ],
     "top_games": [
         {
+            "name": "fadfas",
+            "count": 1
+        },
+        {
             "name": "act 5 start",
             "count": 1
         },
@@ -29,7 +37,15 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "fadfas",
+            "count": 2,
+            "examples": [
+                "fadfas"
+            ]
+        }
+    ],
     "classified_games": {
         "Leveling": [
             {
@@ -47,8 +63,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 8.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.33
     }
 }
