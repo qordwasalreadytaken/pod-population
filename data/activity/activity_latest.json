@@ -1,18 +1,17 @@
 {
-    "timestamp": "2026-12-08T21:46:00+00:00",
+    "timestamp": "2026-12-08T22:02:00+00:00",
     "difficulty": {
-        "0": 1,
-        "2": 2,
-        "1": 1
+        "2": 1,
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "1": 1,
         "0": 3
     },
     "difficulty_mode": {
-        "0|1": 1,
-        "2|0": 2,
-        "1|0": 1
+        "2|0": 1,
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
@@ -22,27 +21,19 @@
         {
             "name": "Misc. Public MF Runs",
             "count": 1
-        },
-        {
-            "name": "Maps",
-            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "asd",
-            "count": 1
-        },
-        {
-            "name": "map",
-            "count": 1
-        },
         {
             "name": "niasallres jew",
             "count": 1
         },
         {
             "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "aaa",
             "count": 1
         }
     ],
@@ -65,22 +56,15 @@
     "classified_games": {
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ],
-        "Maps": [
-            {
-                "name": "map",
-                "matched": "map",
+                "name": "aaa",
+                "matched": "aaa",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 6.5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.67
     }
 }
