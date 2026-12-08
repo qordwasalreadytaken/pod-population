@@ -1,21 +1,29 @@
 {
-    "timestamp": "2026-12-08T17:31:00+00:00",
+    "timestamp": "2026-12-08T17:46:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 3,
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 3,
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 5
         }
     ],
     "top_games": [
+        {
+            "name": "shweta",
+            "count": 3
+        },
         {
             "name": "n170ed impaler",
             "count": 1
@@ -26,6 +34,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "shweta",
+            "count": 6,
+            "examples": [
+                "shweta"
+            ]
+        },
         {
             "normalized": "n#ed impaler",
             "count": 2,
@@ -43,8 +58,8 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.0
+        "unique_names": 3,
+        "public_games": 5,
+        "average_name_length": 8.0
     }
 }
