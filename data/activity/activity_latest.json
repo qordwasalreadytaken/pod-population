@@ -1,16 +1,14 @@
 {
-    "timestamp": "2026-12-08T22:02:00+00:00",
+    "timestamp": "2026-12-08T22:16:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
@@ -25,11 +23,11 @@
     ],
     "top_games": [
         {
-            "name": "niasallres jew",
+            "name": "qwerea",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "niasallres jew",
             "count": 1
         },
         {
@@ -39,17 +37,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "niasallres jew",
-            "count": 2,
-            "examples": [
-                "niasallres jew"
-            ]
-        },
-        {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
                 "qwerea"
+            ]
+        },
+        {
+            "normalized": "niasallres jew",
+            "count": 2,
+            "examples": [
+                "niasallres jew"
             ]
         }
     ],
