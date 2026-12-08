@@ -1,13 +1,15 @@
 {
-    "timestamp": "2026-12-08T16:03:00+00:00",
+    "timestamp": "2026-12-08T16:19:00+00:00",
     "difficulty": {
-        "2": 4
+        "2": 3,
+        "1": 1
     },
     "mode": {
         "0": 4
     },
     "difficulty_mode": {
-        "2|0": 4
+        "2|0": 3,
+        "1|0": 1
     },
     "activities": [
         {
@@ -21,31 +23,42 @@
     ],
     "top_games": [
         {
-            "name": "n170ed impaler",
-            "count": 2
+            "name": "t",
+            "count": 1
         },
         {
-            "name": "t",
+            "name": "n170ed impaler",
             "count": 1
         },
         {
             "name": "31231",
             "count": 1
+        },
+        {
+            "name": "qwerea",
+            "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "n#ed impaler",
-            "count": 4,
-            "examples": [
-                "n170ed impaler"
-            ]
-        },
         {
             "normalized": "t",
             "count": 2,
             "examples": [
                 "t"
+            ]
+        },
+        {
+            "normalized": "n#ed impaler",
+            "count": 2,
+            "examples": [
+                "n170ed impaler"
+            ]
+        },
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
             ]
         }
     ],
@@ -59,8 +72,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
+        "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 6.67
+        "average_name_length": 6.5
     }
 }
