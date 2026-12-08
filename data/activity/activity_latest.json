@@ -1,52 +1,35 @@
 {
-    "timestamp": "2026-12-08T16:32:00+00:00",
+    "timestamp": "2026-12-08T16:46:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1
+        "2": 3
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "1|0": 1
+        "2|0": 3
     },
     "activities": [
         {
             "name": "Other",
             "count": 3
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "t",
-            "count": 1
-        },
         {
             "name": "n170ed impaler",
             "count": 1
         },
         {
-            "name": "31231",
+            "name": "erqw",
             "count": 1
         },
         {
-            "name": "qwerea",
+            "name": "t",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "t",
-            "count": 2,
-            "examples": [
-                "t"
-            ]
-        },
         {
             "normalized": "n#ed impaler",
             "count": 2,
@@ -55,25 +38,24 @@
             ]
         },
         {
-            "normalized": "qwerea",
+            "normalized": "erqw",
             "count": 2,
             "examples": [
-                "qwerea"
+                "erqw"
+            ]
+        },
+        {
+            "normalized": "t",
+            "count": 2,
+            "examples": [
+                "t"
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "31231",
-                "matched": "123",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 6.5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.33
     }
 }
