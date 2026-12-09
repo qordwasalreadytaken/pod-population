@@ -1,27 +1,23 @@
 {
-    "timestamp": "2026-12-09T15:03:00+00:00",
+    "timestamp": "2026-12-09T15:20:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 1
     },
     "mode": {
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "n meph essence",
-            "count": 1
-        },
-        {
-            "name": "mf-1",
             "count": 1
         }
     ],
@@ -32,17 +28,12 @@
                 "name": "n meph essence",
                 "matched": "meph",
                 "count": 1
-            },
-            {
-                "name": "mf-1",
-                "matched": "mf",
-                "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 14.0
     }
 }
