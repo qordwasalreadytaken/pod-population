@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-09T22:46:00+00:00",
+    "timestamp": "2026-12-09T23:04:00+00:00",
     "difficulty": {
         "0": 2,
-        "2": 2
+        "2": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 2,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         }
     ],
     "top_games": [
@@ -29,11 +29,7 @@
             "count": 1
         },
         {
-            "name": "4213412",
-            "count": 1
-        },
-        {
-            "name": "need zon gear",
+            "name": "sdffsd",
             "count": 1
         }
     ],
@@ -53,24 +49,17 @@
             ]
         },
         {
-            "normalized": "#",
+            "normalized": "sdffsd",
             "count": 2,
             "examples": [
-                "4213412"
-            ]
-        },
-        {
-            "normalized": "need zon gear",
-            "count": 2,
-            "examples": [
-                "need zon gear"
+                "sdffsd"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 7.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 4.67
     }
 }
