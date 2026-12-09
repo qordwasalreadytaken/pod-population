@@ -1,15 +1,17 @@
 {
-    "timestamp": "2026-12-09T20:18:00+00:00",
+    "timestamp": "2026-12-09T20:33:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 1
+        "2": 2,
+        "0": 2
     },
     "mode": {
-        "0": 4
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 1
+        "2|1": 1,
+        "2|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
@@ -23,30 +25,23 @@
     ],
     "top_games": [
         {
-            "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "ww",
-            "count": 1
-        },
-        {
             "name": "qwerea",
             "count": 1
         },
         {
-            "name": "nd vidala snar",
+            "name": "gord",
+            "count": 1
+        },
+        {
+            "name": "pally grind",
+            "count": 1
+        },
+        {
+            "name": "ne vidala snare",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "ww",
-            "count": 2,
-            "examples": [
-                "ww"
-            ]
-        },
         {
             "normalized": "qwerea",
             "count": 2,
@@ -55,10 +50,17 @@
             ]
         },
         {
-            "normalized": "nd vidala snar",
+            "normalized": "pally grind",
             "count": 2,
             "examples": [
-                "nd vidala snar"
+                "pally grind"
+            ]
+        },
+        {
+            "normalized": "ne vidala snare",
+            "count": 2,
+            "examples": [
+                "ne vidala snare"
             ]
         }
     ],
@@ -74,6 +76,6 @@
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 6.5
+        "average_name_length": 9.0
     }
 }
