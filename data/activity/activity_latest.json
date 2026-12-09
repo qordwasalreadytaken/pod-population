@@ -1,24 +1,20 @@
 {
-    "timestamp": "2026-12-09T07:09:00+00:00",
+    "timestamp": "2026-12-09T07:23:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 2
+        "2": 2,
+        "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 2
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Leveling",
@@ -35,15 +31,7 @@
             "count": 1
         },
         {
-            "name": "31231",
-            "count": 1
-        },
-        {
             "name": "normal levelup",
-            "count": 1
-        },
-        {
-            "name": "qqww",
             "count": 1
         }
     ],
@@ -61,23 +49,9 @@
             "examples": [
                 "qwerea"
             ]
-        },
-        {
-            "normalized": "qqww",
-            "count": 2,
-            "examples": [
-                "qqww"
-            ]
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "31231",
-                "matched": "123",
-                "count": 1
-            }
-        ],
         "Leveling": [
             {
                 "name": "normal levelup",
@@ -87,8 +61,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 7.2
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 9.0
     }
 }
