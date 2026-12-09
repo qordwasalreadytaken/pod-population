@@ -1,22 +1,20 @@
 {
-    "timestamp": "2026-12-09T20:33:00+00:00",
+    "timestamp": "2026-12-09T20:46:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 1,
         "0": 2
     },
     "mode": {
-        "1": 1,
         "0": 3
     },
     "difficulty_mode": {
-        "2|1": 1,
         "2|0": 1,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -24,10 +22,6 @@
         }
     ],
     "top_games": [
-        {
-            "name": "qwerea",
-            "count": 1
-        },
         {
             "name": "gord",
             "count": 1
@@ -37,18 +31,11 @@
             "count": 1
         },
         {
-            "name": "ne vidala snare",
+            "name": "nedvidala snare",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
-        },
         {
             "normalized": "pally grind",
             "count": 2,
@@ -57,10 +44,10 @@
             ]
         },
         {
-            "normalized": "ne vidala snare",
+            "normalized": "nedvidala snare",
             "count": 2,
             "examples": [
-                "ne vidala snare"
+                "nedvidala snare"
             ]
         }
     ],
@@ -74,8 +61,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 9.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 10.0
     }
 }
