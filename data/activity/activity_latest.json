@@ -1,20 +1,24 @@
 {
-    "timestamp": "2026-12-09T09:22:00+00:00",
+    "timestamp": "2026-12-09T09:36:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 4,
         "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|0": 4,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 2
+        },
+        {
+            "name": "Cows",
+            "count": 1
         },
         {
             "name": "Trade",
@@ -26,6 +30,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "how now cow",
+            "count": 1
+        },
         {
             "name": "n iasallr jew",
             "count": 1
@@ -60,6 +68,13 @@
         }
     ],
     "classified_games": {
+        "Cows": [
+            {
+                "name": "how now cow",
+                "matched": "cow",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n iasallr jew",
@@ -76,8 +91,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 10.25
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 10.4
     }
 }
