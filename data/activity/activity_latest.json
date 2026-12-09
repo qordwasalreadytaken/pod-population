@@ -1,20 +1,22 @@
 {
-    "timestamp": "2026-12-09T21:17:00+00:00",
+    "timestamp": "2026-12-09T21:31:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 2
+        "0": 3,
+        "2": 3
     },
     "mode": {
-        "0": 3
+        "1": 1,
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "0|1": 1,
+        "2|0": 3,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 5
         },
         {
             "name": "Misc. Public MF Runs",
@@ -22,6 +24,18 @@
         }
     ],
     "top_games": [
+        {
+            "name": "hc go",
+            "count": 1
+        },
+        {
+            "name": "4213412",
+            "count": 1
+        },
+        {
+            "name": "adf",
+            "count": 1
+        },
         {
             "name": "gord",
             "count": 1
@@ -36,6 +50,27 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "hc go",
+            "count": 2,
+            "examples": [
+                "hc go"
+            ]
+        },
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "4213412"
+            ]
+        },
+        {
+            "normalized": "adf",
+            "count": 2,
+            "examples": [
+                "adf"
+            ]
+        },
         {
             "normalized": "ned vidala ambu",
             "count": 2,
@@ -61,8 +96,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 10.0
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 7.5
     }
 }
