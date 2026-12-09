@@ -1,29 +1,45 @@
 {
-    "timestamp": "2026-12-09T19:46:00+00:00",
+    "timestamp": "2026-12-09T20:03:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 4,
+        "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 6
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 4,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 5
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "spin2win",
+            "name": "sasha 3",
+            "count": 1
+        },
+        {
+            "name": "sasha 2",
+            "count": 1
+        },
+        {
+            "name": "gord",
             "count": 1
         },
         {
             "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "ned vidala snar",
             "count": 1
         },
         {
@@ -33,10 +49,11 @@
     ],
     "unknown_games": [
         {
-            "normalized": "spin#win",
-            "count": 2,
+            "normalized": "sasha #",
+            "count": 4,
             "examples": [
-                "spin2win"
+                "sasha 2",
+                "sasha 3"
             ]
         },
         {
@@ -47,6 +64,13 @@
             ]
         },
         {
+            "normalized": "ned vidala snar",
+            "count": 2,
+            "examples": [
+                "ned vidala snar"
+            ]
+        },
+        {
             "normalized": "sdffsd",
             "count": 2,
             "examples": [
@@ -54,10 +78,18 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 6.67
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 7.5
     }
 }
