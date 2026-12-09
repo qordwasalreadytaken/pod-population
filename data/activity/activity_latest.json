@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09T09:04:00+00:00",
+    "timestamp": "2026-12-09T09:22:00+00:00",
     "difficulty": {
         "2": 3,
         "0": 1
@@ -14,7 +14,11 @@
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Trade",
+            "count": 1
         },
         {
             "name": "Leveling",
@@ -23,8 +27,12 @@
     ],
     "top_games": [
         {
+            "name": "n iasallr jew",
+            "count": 1
+        },
+        {
             "name": "qwerea",
-            "count": 2
+            "count": 1
         },
         {
             "name": "41324132",
@@ -38,7 +46,7 @@
     "unknown_games": [
         {
             "normalized": "qwerea",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "qwerea"
             ]
@@ -52,6 +60,13 @@
         }
     ],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "n iasallr jew",
+                "matched": "n",
+                "count": 1
+            }
+        ],
         "Leveling": [
             {
                 "name": "normal levelup",
@@ -61,8 +76,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
+        "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 9.33
+        "average_name_length": 10.25
     }
 }
