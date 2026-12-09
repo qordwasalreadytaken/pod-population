@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-09T01:17:00+00:00",
+    "timestamp": "2026-12-09T01:33:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1
@@ -13,7 +13,7 @@
     },
     "activities": [
         {
-            "name": "Baal",
+            "name": "Other",
             "count": 1
         },
         {
@@ -23,7 +23,7 @@
     ],
     "top_games": [
         {
-            "name": "baal run",
+            "name": "kill",
             "count": 1
         },
         {
@@ -31,15 +31,16 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "kill",
+            "count": 2,
+            "examples": [
+                "kill"
+            ]
+        }
+    ],
     "classified_games": {
-        "Baal": [
-            {
-                "name": "baal run",
-                "matched": "baal",
-                "count": 1
-            }
-        ],
         "Rush": [
             {
                 "name": "nm rush",
@@ -51,6 +52,6 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 7.5
+        "average_name_length": 5.5
     }
 }
