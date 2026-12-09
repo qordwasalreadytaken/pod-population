@@ -1,26 +1,26 @@
 {
-    "timestamp": "2026-12-09T18:21:00+00:00",
+    "timestamp": "2026-12-09T18:33:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "n170ed impaler",
-            "count": 2
+            "count": 1
         },
         {
             "name": "hammerdin",
@@ -30,7 +30,7 @@
     "unknown_games": [
         {
             "normalized": "n#ed impaler",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "n170ed impaler"
             ]
@@ -46,7 +46,7 @@
     "classified_games": {},
     "interesting": {
         "unique_names": 2,
-        "public_games": 3,
+        "public_games": 2,
         "average_name_length": 11.5
     }
 }
