@@ -1,13 +1,15 @@
 {
-    "timestamp": "2026-12-09T10:46:00+00:00",
+    "timestamp": "2026-12-09T11:03:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2,
+        "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
@@ -19,7 +21,7 @@
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Leveling",
             "count": 1
         }
     ],
@@ -33,19 +35,11 @@
             "count": 1
         },
         {
-            "name": "rwerw",
+            "name": "act 1 go",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "rwerw",
-            "count": 2,
-            "examples": [
-                "rwerw"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Maps": [
             {
@@ -60,11 +54,18 @@
                 "matched": "n",
                 "count": 1
             }
+        ],
+        "Leveling": [
+            {
+                "name": "act 1 go",
+                "matched": "act",
+                "count": 1
+            }
         ]
     },
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 7.33
+        "average_name_length": 8.33
     }
 }
