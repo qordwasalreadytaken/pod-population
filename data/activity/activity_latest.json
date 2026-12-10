@@ -1,19 +1,23 @@
 {
-    "timestamp": "2026-12-10T06:31:00+00:00",
+    "timestamp": "2026-12-10T06:57:00+00:00",
     "difficulty": {
         "2": 1,
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Other",
             "count": 1
         },
         {
@@ -27,11 +31,23 @@
             "count": 1
         },
         {
+            "name": "pizda",
+            "count": 1
+        },
+        {
             "name": "n meph essences",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "pizda",
+            "count": 2,
+            "examples": [
+                "pizda"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -49,8 +65,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 15.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 11.67
     }
 }
