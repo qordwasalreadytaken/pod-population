@@ -1,22 +1,24 @@
 {
-    "timestamp": "2026-12-10T14:35:00+00:00",
+    "timestamp": "2026-12-10T14:46:00+00:00",
     "difficulty": {
-        "1": 2,
+        "2": 1,
+        "1": 3,
         "0": 2
     },
     "mode": {
-        "1": 1,
+        "1": 3,
         "0": 3
     },
     "difficulty_mode": {
-        "1|1": 1,
+        "2|1": 1,
+        "1|1": 2,
         "1|0": 1,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         },
         {
             "name": "Leveling",
@@ -26,7 +28,7 @@
     "top_games": [
         {
             "name": "qwerea",
-            "count": 1
+            "count": 3
         },
         {
             "name": "knight mare",
@@ -44,7 +46,7 @@
     "unknown_games": [
         {
             "normalized": "qwerea",
-            "count": 2,
+            "count": 6,
             "examples": [
                 "qwerea"
             ]
@@ -73,7 +75,7 @@
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 4,
+        "public_games": 6,
         "average_name_length": 9.75
     }
 }
