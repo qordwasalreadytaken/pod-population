@@ -1,23 +1,23 @@
 {
-    "timestamp": "2026-12-10T01:26:00+00:00",
+    "timestamp": "2026-12-10T01:40:00+00:00",
     "difficulty": {
         "0": 1,
-        "2": 1,
+        "2": 2,
         "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 1,
+        "2|0": 2,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Misc. Public MF Runs",
@@ -27,6 +27,10 @@
     "top_games": [
         {
             "name": "hc go",
+            "count": 1
+        },
+        {
+            "name": "relique 1-1",
             "count": 1
         },
         {
@@ -47,6 +51,13 @@
             ]
         },
         {
+            "normalized": "relique #-#",
+            "count": 2,
+            "examples": [
+                "relique 1-1"
+            ]
+        },
+        {
             "normalized": "need zon gear",
             "count": 2,
             "examples": [
@@ -64,8 +75,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.67
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 8.5
     }
 }
