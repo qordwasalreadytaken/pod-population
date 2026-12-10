@@ -1,21 +1,25 @@
 {
-    "timestamp": "2026-12-10T11:47:00+00:00",
+    "timestamp": "2026-12-10T12:06:00+00:00",
     "difficulty": {
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Cows",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "how now cow 12",
+            "count": 1
+        },
         {
             "name": "how now cow 11",
             "count": 1
@@ -25,6 +29,11 @@
     "classified_games": {
         "Cows": [
             {
+                "name": "how now cow 12",
+                "matched": "cow",
+                "count": 1
+            },
+            {
                 "name": "how now cow 11",
                 "matched": "cow",
                 "count": 1
@@ -32,8 +41,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
+        "unique_names": 2,
+        "public_games": 2,
         "average_name_length": 14.0
     }
 }
