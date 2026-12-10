@@ -1,69 +1,75 @@
 {
-    "timestamp": "2026-12-10T09:36:00+00:00",
+    "timestamp": "2026-12-10T09:48:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 2,
         "0": 2
     },
     "mode": {
-        "0": 5
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|1": 1,
+        "2|0": 1,
         "0|0": 2
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 3
-        },
-        {
             "name": "Cows",
             "count": 2
+        },
+        {
+            "name": "Other",
+            "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "shweta",
-            "count": 2
-        },
-        {
-            "name": "312",
+            "name": "qwerea",
             "count": 1
         },
         {
-            "name": "how now cow 3",
+            "name": "4123412",
             "count": 1
         },
         {
-            "name": "how now cow 2",
+            "name": "how now cow 5",
+            "count": 1
+        },
+        {
+            "name": "how now cow 4",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "shweta",
-            "count": 4,
-            "examples": [
-                "shweta"
-            ]
-        },
-        {
-            "normalized": "#",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "312"
+                "qwerea"
             ]
         }
     ],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "4123412",
+                "matched": "123",
+                "count": 1
+            }
+        ],
         "Cows": [
             {
-                "name": "how now cow 3",
+                "name": "how now cow 5",
                 "matched": "cow",
                 "count": 1
             },
             {
-                "name": "how now cow 2",
+                "name": "how now cow 4",
                 "matched": "cow",
                 "count": 1
             }
@@ -71,7 +77,7 @@
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 5,
-        "average_name_length": 8.75
+        "public_games": 4,
+        "average_name_length": 9.75
     }
 }
