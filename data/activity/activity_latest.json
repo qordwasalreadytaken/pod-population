@@ -1,13 +1,13 @@
 {
-    "timestamp": "2026-12-10T20:18:00+00:00",
+    "timestamp": "2026-12-10T20:31:00+00:00",
     "difficulty": {
-        "1": 1
+        "0": 1
     },
     "mode": {
         "0": 1
     },
     "difficulty_mode": {
-        "1|0": 1
+        "0|0": 1
     },
     "activities": [
         {
@@ -17,16 +17,16 @@
     ],
     "top_games": [
         {
-            "name": "hhh",
+            "name": "hhhh",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "hhh",
+            "normalized": "hhhh",
             "count": 2,
             "examples": [
-                "hhh"
+                "hhhh"
             ]
         }
     ],
@@ -34,6 +34,6 @@
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 3.0
+        "average_name_length": 4.0
     }
 }
