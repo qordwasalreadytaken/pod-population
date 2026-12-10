@@ -1,27 +1,23 @@
 {
-    "timestamp": "2026-12-10T01:52:00+00:00",
+    "timestamp": "2026-12-10T02:06:00+00:00",
     "difficulty": {
         "0": 1,
-        "2": 3,
+        "2": 1,
         "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
         "0|1": 1,
-        "2|0": 3,
+        "2|0": 1,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
@@ -31,14 +27,6 @@
         },
         {
             "name": "131",
-            "count": 1
-        },
-        {
-            "name": "relique 1-1",
-            "count": 1
-        },
-        {
-            "name": "12341",
             "count": 1
         },
         {
@@ -62,13 +50,6 @@
             ]
         },
         {
-            "normalized": "relique #-#",
-            "count": 2,
-            "examples": [
-                "relique 1-1"
-            ]
-        },
-        {
             "normalized": "need zon gear",
             "count": 2,
             "examples": [
@@ -76,18 +57,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "12341",
-                "matched": "123",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 7.4
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.0
     }
 }
