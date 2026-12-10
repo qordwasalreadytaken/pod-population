@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-10T19:03:00+00:00",
+    "timestamp": "2026-12-10T19:18:00+00:00",
     "difficulty": {
-        "2": 3
-    },
-    "mode": {
-        "1": 1,
+        "2": 2,
         "0": 2
     },
+    "mode": {
+        "0": 4
+    },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 2
+        "2|0": 2,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -27,24 +27,35 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
-            "count": 1
-        },
-        {
             "name": "need meph ess",
             "count": 1
         },
         {
             "name": "n 170ed impaler",
             "count": 1
+        },
+        {
+            "name": "doom",
+            "count": 1
+        },
+        {
+            "name": "a",
+            "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
+            "normalized": "doom",
             "count": 2,
             "examples": [
-                "qwerea"
+                "doom"
+            ]
+        },
+        {
+            "normalized": "a",
+            "count": 2,
+            "examples": [
+                "a"
             ]
         }
     ],
@@ -65,8 +76,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 11.33
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 8.25
     }
 }
