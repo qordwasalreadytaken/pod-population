@@ -1,43 +1,47 @@
 {
-    "timestamp": "2026-12-11T02:05:00+00:00",
+    "timestamp": "2026-12-11T02:26:00+00:00",
     "difficulty": {
+        "0": 1,
         "2": 1,
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "mode": {
-        "0": 3
+        "1": 1,
+        "0": 2
     },
     "difficulty_mode": {
+        "0|1": 1,
         "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Leveling",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
+        {
+            "name": "qordsohandsome",
+            "count": 1
+        },
         {
             "name": "hell go",
             "count": 1
         },
         {
-            "name": "need zon gear",
-            "count": 1
-        },
-        {
-            "name": "act -",
+            "name": "need faith",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "qordsohandsome",
+            "count": 2,
+            "examples": [
+                "qordsohandsome"
+            ]
+        },
         {
             "normalized": "hell go",
             "count": 2,
@@ -46,25 +50,17 @@
             ]
         },
         {
-            "normalized": "need zon gear",
+            "normalized": "need faith",
             "count": 2,
             "examples": [
-                "need zon gear"
+                "need faith"
             ]
         }
     ],
-    "classified_games": {
-        "Leveling": [
-            {
-                "name": "act -",
-                "matched": "act",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.33
+        "average_name_length": 10.33
     }
 }
