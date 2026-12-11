@@ -1,20 +1,22 @@
 {
-    "timestamp": "2026-12-11T13:03:00+00:00",
+    "timestamp": "2026-12-11T13:21:00+00:00",
     "difficulty": {
-        "2": 5
+        "2": 5,
+        "1": 1
     },
     "mode": {
-        "1": 1,
+        "1": 2,
         "0": 4
     },
     "difficulty_mode": {
         "2|1": 1,
+        "1|1": 1,
         "2|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 5
         },
         {
             "name": "Misc. Public MF Runs",
@@ -23,19 +25,19 @@
     ],
     "top_games": [
         {
+            "name": "n170ed impaler",
+            "count": 2
+        },
+        {
             "name": "qe",
             "count": 1
         },
         {
-            "name": "t",
+            "name": "qwerea",
             "count": 1
         },
         {
             "name": "nodayout",
-            "count": 1
-        },
-        {
-            "name": "n170ed impaler",
             "count": 1
         },
         {
@@ -45,6 +47,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "n#ed impaler",
+            "count": 4,
+            "examples": [
+                "n170ed impaler"
+            ]
+        },
+        {
             "normalized": "qe",
             "count": 2,
             "examples": [
@@ -52,10 +61,10 @@
             ]
         },
         {
-            "normalized": "t",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "t"
+                "qwerea"
             ]
         },
         {
@@ -63,13 +72,6 @@
             "count": 2,
             "examples": [
                 "nodayout"
-            ]
-        },
-        {
-            "normalized": "n#ed impaler",
-            "count": 2,
-            "examples": [
-                "n170ed impaler"
             ]
         }
     ],
@@ -84,7 +86,7 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 7.6
+        "public_games": 6,
+        "average_name_length": 8.6
     }
 }
