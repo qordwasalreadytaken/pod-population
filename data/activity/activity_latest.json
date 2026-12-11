@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-11T22:19:00+00:00",
+    "timestamp": "2026-12-11T22:32:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 2,
         "0": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Leveling",
@@ -30,10 +30,6 @@
         },
         {
             "name": "judgejury",
-            "count": 1
-        },
-        {
-            "name": "oye",
             "count": 1
         },
         {
@@ -55,13 +51,6 @@
             "examples": [
                 "judgejury"
             ]
-        },
-        {
-            "normalized": "oye",
-            "count": 2,
-            "examples": [
-                "oye"
-            ]
         }
     ],
     "classified_games": {
@@ -74,8 +63,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 5.75
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.67
     }
 }
