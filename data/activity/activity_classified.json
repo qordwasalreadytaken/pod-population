@@ -1021,7 +1021,7 @@
         },
         {
             "name": "buy torch necro",
-            "matched": "buy",
+            "matched": "torch",
             "count": 12
         },
         {
@@ -1055,6 +1055,11 @@
             "count": 11
         },
         {
+            "name": "n 170ed impaler",
+            "matched": "n",
+            "count": 11
+        },
+        {
             "name": "need anixtorch",
             "matched": "torch",
             "count": 10
@@ -1076,11 +1081,6 @@
         },
         {
             "name": "n 2cham o 3ohm",
-            "matched": "n",
-            "count": 10
-        },
-        {
-            "name": "n 170ed impaler",
             "matched": "n",
             "count": 10
         },
@@ -2451,7 +2451,7 @@
         },
         {
             "name": "n pala torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 1
         },
         {
@@ -3738,7 +3738,7 @@
         },
         {
             "name": "norm levelin",
-            "matched": "leveli",
+            "matched": "norm",
             "count": 6
         },
         {
@@ -4113,7 +4113,7 @@
         },
         {
             "name": "ancients norm",
-            "matched": "anci",
+            "matched": "norm",
             "count": 2
         },
         {
@@ -7277,7 +7277,7 @@
         },
         {
             "name": "asdff",
-            "matched": "asd",
+            "matched": "asdff",
             "count": 1
         },
         {
@@ -7796,6 +7796,11 @@
             "name": "diablo-99999980",
             "matched": "dia",
             "count": 1
+        },
+        {
+            "name": "cs run 2",
+            "matched": "cs",
+            "count": 1
         }
     ],
     "Maps": [
@@ -8258,17 +8263,17 @@
         },
         {
             "name": "ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "help ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "o uberservice 1",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         }
     ]
