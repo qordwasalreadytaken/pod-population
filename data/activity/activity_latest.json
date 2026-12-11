@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11T00:10:00+00:00",
+    "timestamp": "2026-12-11T00:42:00+00:00",
     "difficulty": {
         "1": 2
     },
@@ -17,27 +17,27 @@
     ],
     "top_games": [
         {
-            "name": "any zon gear?",
+            "name": "d",
             "count": 1
         },
         {
-            "name": "d",
+            "name": "need zon gear",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "any zon gear?",
-            "count": 2,
-            "examples": [
-                "any zon gear?"
-            ]
-        },
-        {
             "normalized": "d",
             "count": 2,
             "examples": [
                 "d"
+            ]
+        },
+        {
+            "normalized": "need zon gear",
+            "count": 2,
+            "examples": [
+                "need zon gear"
             ]
         }
     ],
