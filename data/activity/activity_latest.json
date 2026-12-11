@@ -1,15 +1,16 @@
 {
-    "timestamp": "2026-12-11T17:03:00+00:00",
+    "timestamp": "2026-12-11T17:19:00+00:00",
     "difficulty": {
+        "2": 2,
         "1": 1,
-        "2": 1,
         "0": 1
     },
     "mode": {
-        "1": 1,
+        "1": 2,
         "0": 2
     },
     "difficulty_mode": {
+        "2|1": 1,
         "1|1": 1,
         "2|0": 1,
         "0|0": 1
@@ -17,13 +18,13 @@
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 4
         }
     ],
     "top_games": [
         {
             "name": "qwerea",
-            "count": 1
+            "count": 2
         },
         {
             "name": "level up 2",
@@ -37,7 +38,7 @@
     "unknown_games": [
         {
             "normalized": "qwerea",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "qwerea"
             ]
@@ -60,7 +61,7 @@
     "classified_games": {},
     "interesting": {
         "unique_names": 3,
-        "public_games": 3,
+        "public_games": 4,
         "average_name_length": 7.33
     }
 }
