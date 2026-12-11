@@ -1,31 +1,29 @@
 {
-    "timestamp": "2026-12-11T02:49:00+00:00",
+    "timestamp": "2026-12-11T03:05:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1
+        "2": 3
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2,
-        "1|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         }
     ],
     "top_games": [
         {
-            "name": "need faith",
-            "count": 2
+            "name": "count",
+            "count": 1
         },
         {
-            "name": "count",
+            "name": "need faith",
             "count": 1
         },
         {
@@ -35,17 +33,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "need faith",
-            "count": 4,
-            "examples": [
-                "need faith"
-            ]
-        },
-        {
             "normalized": "count",
             "count": 2,
             "examples": [
                 "count"
+            ]
+        },
+        {
+            "normalized": "need faith",
+            "count": 2,
+            "examples": [
+                "need faith"
             ]
         },
         {
@@ -59,7 +57,7 @@
     "classified_games": {},
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
+        "public_games": 3,
         "average_name_length": 7.33
     }
 }
