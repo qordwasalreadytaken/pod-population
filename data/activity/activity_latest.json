@@ -1,21 +1,20 @@
 {
-    "timestamp": "2026-12-11T20:03:00+00:00",
+    "timestamp": "2026-12-11T20:19:00+00:00",
     "difficulty": {
-        "1": 1,
-        "2": 3
+        "2": 2,
+        "0": 1
     },
     "mode": {
-        "1": 1,
         "0": 3
     },
     "difficulty_mode": {
-        "1|1": 1,
-        "2|0": 3
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Chaos",
@@ -24,57 +23,46 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
+            "name": "sffs",
             "count": 1
         },
         {
-            "name": "gotero",
+            "name": "cs run 4",
             "count": 1
         },
         {
-            "name": "cs run 3",
-            "count": 1
-        },
-        {
-            "name": "sdf",
+            "name": "dolbru",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
+            "normalized": "sffs",
             "count": 2,
             "examples": [
-                "qwerea"
+                "sffs"
             ]
         },
         {
-            "normalized": "gotero",
+            "normalized": "dolbru",
             "count": 2,
             "examples": [
-                "gotero"
-            ]
-        },
-        {
-            "normalized": "sdf",
-            "count": 2,
-            "examples": [
-                "sdf"
+                "dolbru"
             ]
         }
     ],
     "classified_games": {
         "Chaos": [
             {
-                "name": "cs run 3",
+                "name": "cs run 4",
                 "matched": "cs",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 5.75
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.0
     }
 }
