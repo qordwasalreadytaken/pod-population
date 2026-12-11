@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-11T11:03:00+00:00",
+    "timestamp": "2026-12-11T11:19:00+00:00",
     "difficulty": {
         "1": 1,
         "2": 3
@@ -14,29 +14,25 @@
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 2
+            "name": "Misc. Public MF Runs",
+            "count": 3
         },
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
+            "name": "Other",
+            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "need meph ess",
+            "count": 2
+        },
         {
             "name": "qwerea",
             "count": 1
         },
         {
             "name": "asd",
-            "count": 1
-        },
-        {
-            "name": "t",
-            "count": 1
-        },
-        {
-            "name": "need meph ess",
             "count": 1
         }
     ],
@@ -47,32 +43,25 @@
             "examples": [
                 "qwerea"
             ]
-        },
-        {
-            "normalized": "t",
-            "count": 2,
-            "examples": [
-                "t"
-            ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
             {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            },
-            {
                 "name": "need meph ess",
                 "matched": "meph",
+                "count": 2
+            },
+            {
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
+        "unique_names": 3,
         "public_games": 4,
-        "average_name_length": 5.75
+        "average_name_length": 7.33
     }
 }
