@@ -1,29 +1,31 @@
 {
-    "timestamp": "2026-12-11T17:47:00+00:00",
+    "timestamp": "2026-12-11T18:04:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1
+        "2": 2
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1
+        "2|0": 2
     },
     "activities": [
         {
+            "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
             "name": "Other",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "level up 2",
+            "name": "asddas",
             "count": 1
         },
         {
-            "name": "sdf",
+            "name": "level up 2",
             "count": 1
         }
     ],
@@ -34,19 +36,20 @@
             "examples": [
                 "level up 2"
             ]
-        },
-        {
-            "normalized": "sdf",
-            "count": 2,
-            "examples": [
-                "sdf"
-            ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asddas",
+                "matched": "asd",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 6.5
+        "average_name_length": 8.0
     }
 }
