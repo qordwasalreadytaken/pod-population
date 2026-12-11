@@ -1,36 +1,27 @@
 {
-    "timestamp": "2026-12-11T21:03:00+00:00",
+    "timestamp": "2026-12-11T21:18:00+00:00",
     "difficulty": {
-        "1": 1,
         "2": 2,
         "0": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "1|1": 1,
-        "2|0": 2,
+        "2|1": 1,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 3
-        },
-        {
-            "name": "Chaos",
-            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "cs run 5",
             "count": 1
         },
         {
@@ -65,18 +56,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Chaos": [
-            {
-                "name": "cs run 5",
-                "matched": "cs",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 6.0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 5.33
     }
 }
