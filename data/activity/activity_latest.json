@@ -1,29 +1,25 @@
 {
-    "timestamp": "2026-12-11T03:05:00+00:00",
+    "timestamp": "2026-12-11T03:23:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2
     },
     "mode": {
         "1": 1,
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "count",
-            "count": 1
-        },
-        {
-            "name": "need faith",
             "count": 1
         },
         {
@@ -40,13 +36,6 @@
             ]
         },
         {
-            "normalized": "need faith",
-            "count": 2,
-            "examples": [
-                "need faith"
-            ]
-        },
-        {
             "normalized": "hell go",
             "count": 2,
             "examples": [
@@ -56,8 +45,8 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.33
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 6.0
     }
 }
