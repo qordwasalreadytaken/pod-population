@@ -1,27 +1,38 @@
 {
-    "timestamp": "2026-12-10T23:46:00+00:00",
+    "timestamp": "2026-12-11T00:10:00+00:00",
     "difficulty": {
-        "1": 1
+        "1": 2
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "1|0": 1
+        "1|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "any zon gear?",
+            "count": 1
+        },
         {
             "name": "d",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "any zon gear?",
+            "count": 2,
+            "examples": [
+                "any zon gear?"
+            ]
+        },
         {
             "normalized": "d",
             "count": 2,
@@ -32,8 +43,8 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 1.0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 7.0
     }
 }
