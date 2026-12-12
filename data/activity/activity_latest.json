@@ -1,39 +1,39 @@
 {
-    "timestamp": "2026-12-12T04:21:00+00:00",
+    "timestamp": "2026-12-12T04:36:00+00:00",
     "difficulty": {
-        "0": 1
+        "1": 1
     },
     "mode": {
         "0": 1
     },
     "difficulty_mode": {
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "need meph ess's",
+            "name": "sfs",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "need meph ess's",
-                "matched": "meph",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "sfs",
+            "count": 2,
+            "examples": [
+                "sfs"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 15.0
+        "average_name_length": 3.0
     }
 }
