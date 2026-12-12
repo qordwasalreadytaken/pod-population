@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-12T05:46:00+00:00",
+    "timestamp": "2026-12-12T06:05:00+00:00",
     "difficulty": {
         "2": 1
     },
@@ -11,29 +11,29 @@
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "xcvxcv",
+            "name": "n 170ed impaler",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "xcvxcv",
-            "count": 2,
-            "examples": [
-                "xcvxcv"
-            ]
-        }
-    ],
-    "classified_games": {},
+    "unknown_games": [],
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "n 170ed impaler",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 6.0
+        "average_name_length": 15.0
     }
 }
