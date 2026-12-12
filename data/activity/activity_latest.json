@@ -1,27 +1,40 @@
 {
-    "timestamp": "2026-12-12T11:03:00+00:00",
+    "timestamp": "2026-12-12T11:17:00+00:00",
     "difficulty": {
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "n170ed impaler",
+            "count": 1
+        },
         {
             "name": "respeccing",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "n#ed impaler",
+            "count": 2,
+            "examples": [
+                "n170ed impaler"
+            ]
+        },
         {
             "normalized": "respeccing",
             "count": 2,
@@ -32,8 +45,8 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 10.0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 12.0
     }
 }
