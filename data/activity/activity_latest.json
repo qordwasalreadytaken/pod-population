@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-12T21:03:00+00:00",
+    "timestamp": "2026-12-12T21:17:00+00:00",
     "difficulty": {
-        "0": 3,
+        "0": 2,
         "2": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "0|1": 1,
         "2|0": 1,
-        "0|0": 2
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Chaos",
@@ -25,31 +25,31 @@
     ],
     "top_games": [
         {
-            "name": "tanz",
-            "count": 2
-        },
-        {
             "name": "qwerea",
             "count": 1
         },
         {
             "name": "cs 1",
             "count": 1
+        },
+        {
+            "name": "tanz",
+            "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "tanz",
-            "count": 4,
-            "examples": [
-                "tanz"
-            ]
-        },
         {
             "normalized": "qwerea",
             "count": 2,
             "examples": [
                 "qwerea"
+            ]
+        },
+        {
+            "normalized": "tanz",
+            "count": 2,
+            "examples": [
+                "tanz"
             ]
         }
     ],
@@ -64,7 +64,7 @@
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
+        "public_games": 3,
         "average_name_length": 4.67
     }
 }
