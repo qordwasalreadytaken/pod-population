@@ -1,31 +1,35 @@
 {
-    "timestamp": "2026-12-12T02:06:00+00:00",
+    "timestamp": "2026-12-12T02:25:00+00:00",
     "difficulty": {
-        "0": 2,
-        "2": 1
+        "2": 2,
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "1": 1,
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
-        "0|1": 1,
-        "2|0": 1,
+        "2|0": 2,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 4
         }
     ],
     "top_games": [
         {
-            "name": "qordsohandsome",
+            "name": "grind 6",
             "count": 1
         },
         {
-            "name": "grind 2",
+            "name": "grind 3",
+            "count": 1
+        },
+        {
+            "name": "grind 4",
             "count": 1
         },
         {
@@ -35,17 +39,12 @@
     ],
     "unknown_games": [
         {
-            "normalized": "qordsohandsome",
-            "count": 2,
-            "examples": [
-                "qordsohandsome"
-            ]
-        },
-        {
             "normalized": "grind #",
-            "count": 2,
+            "count": 6,
             "examples": [
-                "grind 2"
+                "grind 3",
+                "grind 4",
+                "grind 6"
             ]
         },
         {
@@ -58,8 +57,8 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 9.0
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 6.75
     }
 }
