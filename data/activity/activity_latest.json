@@ -1,43 +1,23 @@
 {
-    "timestamp": "2026-12-13T18:04:00+00:00",
+    "timestamp": "2026-12-13T18:21:00+00:00",
     "difficulty": {
-        "2": 5,
-        "1": 2
+        "2": 2
     },
     "mode": {
-        "1": 1,
-        "0": 6
+        "0": 2
     },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 4,
-        "1|0": 2
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 6
-        },
-        {
-            "name": "Maps",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "n170ed impaler",
-            "count": 2
-        },
-        {
-            "name": "shweta",
-            "count": 2
-        },
-        {
-            "name": "h",
-            "count": 1
-        },
-        {
-            "name": "map 3",
             "count": 1
         },
         {
@@ -48,23 +28,9 @@
     "unknown_games": [
         {
             "normalized": "n#ed impaler",
-            "count": 4,
-            "examples": [
-                "n170ed impaler"
-            ]
-        },
-        {
-            "normalized": "shweta",
-            "count": 4,
-            "examples": [
-                "shweta"
-            ]
-        },
-        {
-            "normalized": "h",
             "count": 2,
             "examples": [
-                "h"
+                "n170ed impaler"
             ]
         },
         {
@@ -75,18 +41,10 @@
             ]
         }
     ],
-    "classified_games": {
-        "Maps": [
-            {
-                "name": "map 3",
-                "matched": "map",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 5,
-        "public_games": 7,
-        "average_name_length": 5.8
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 8.5
     }
 }
