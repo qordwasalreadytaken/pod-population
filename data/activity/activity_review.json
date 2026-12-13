@@ -311,17 +311,17 @@
         ]
     },
     {
+        "normalized": "new",
+        "count": 102,
+        "examples": [
+            "new"
+        ]
+    },
+    {
         "normalized": "beer",
         "count": 100,
         "examples": [
             "beer"
-        ]
-    },
-    {
-        "normalized": "new",
-        "count": 98,
-        "examples": [
-            "new"
         ]
     },
     {
@@ -577,6 +577,18 @@
         ]
     },
     {
+        "normalized": "grind #",
+        "count": 56,
+        "examples": [
+            "grind 1",
+            "grind 2",
+            "grind 3",
+            "grind 4",
+            "grind 6",
+            "grind 7"
+        ]
+    },
+    {
         "normalized": "level grind #",
         "count": 54,
         "examples": [
@@ -587,18 +599,6 @@
             "level grind 5",
             "level grind 6",
             "level grind 7"
-        ]
-    },
-    {
-        "normalized": "grind #",
-        "count": 54,
-        "examples": [
-            "grind 1",
-            "grind 2",
-            "grind 3",
-            "grind 4",
-            "grind 6",
-            "grind 7"
         ]
     },
     {
