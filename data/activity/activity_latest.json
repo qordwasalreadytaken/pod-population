@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-13T18:21:00+00:00",
+    "timestamp": "2026-12-13T18:36:00+00:00",
     "difficulty": {
         "2": 2
     },
@@ -17,27 +17,27 @@
     ],
     "top_games": [
         {
-            "name": "n170ed impaler",
+            "name": "sdfd",
             "count": 1
         },
         {
-            "name": "gde",
+            "name": "n170ed impaler",
             "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "sdfd",
+            "count": 2,
+            "examples": [
+                "sdfd"
+            ]
+        },
+        {
             "normalized": "n#ed impaler",
             "count": 2,
             "examples": [
                 "n170ed impaler"
-            ]
-        },
-        {
-            "normalized": "gde",
-            "count": 2,
-            "examples": [
-                "gde"
             ]
         }
     ],
@@ -45,6 +45,6 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 8.5
+        "average_name_length": 9.0
     }
 }
