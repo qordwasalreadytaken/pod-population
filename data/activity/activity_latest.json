@@ -1,40 +1,37 @@
 {
-    "timestamp": "2026-12-13T00:10:00+00:00",
+    "timestamp": "2026-12-13T00:47:00+00:00",
     "difficulty": {
-        "2": 2
-    },
-    "mode": {
-        "1": 1,
+        "2": 1,
         "0": 1
     },
+    "mode": {
+        "0": 2
+    },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 1
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
+        },
+        {
+            "name": "Leveling",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "eq",
+            "name": "sdff",
             "count": 1
         },
         {
-            "name": "sdff",
+            "name": "act -",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "eq",
-            "count": 2,
-            "examples": [
-                "eq"
-            ]
-        },
         {
             "normalized": "sdff",
             "count": 2,
@@ -43,10 +40,18 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Leveling": [
+            {
+                "name": "act -",
+                "matched": "act",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 3.0
+        "average_name_length": 4.5
     }
 }
