@@ -1,15 +1,15 @@
 {
-    "timestamp": "2026-12-13T22:46:00+00:00",
+    "timestamp": "2026-12-13T23:03:00+00:00",
     "difficulty": {
-        "1": 1,
-        "0": 1
+        "2": 1,
+        "1": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1,
+        "1|0": 1
     },
     "activities": [
         {
@@ -20,33 +20,22 @@
     "top_games": [
         {
             "name": "sdfsdf",
-            "count": 1
-        },
-        {
-            "name": "new in pod",
-            "count": 1
+            "count": 2
         }
     ],
     "unknown_games": [
         {
             "normalized": "sdfsdf",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "sdfsdf"
-            ]
-        },
-        {
-            "normalized": "new in pod",
-            "count": 2,
-            "examples": [
-                "new in pod"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
+        "unique_names": 1,
         "public_games": 2,
-        "average_name_length": 8.0
+        "average_name_length": 6.0
     }
 }
