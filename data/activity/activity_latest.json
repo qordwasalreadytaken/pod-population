@@ -1,39 +1,53 @@
 {
-    "timestamp": "2026-12-13T08:05:00+00:00",
+    "timestamp": "2026-12-13T08:23:00+00:00",
     "difficulty": {
+        "0": 1,
         "2": 1
     },
     "mode": {
+        "1": 1,
         "0": 1
     },
     "difficulty_mode": {
+        "0|1": 1,
         "2|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "grind 2",
+            "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "grind 3",
             "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
+        },
+        {
             "normalized": "grind #",
             "count": 2,
             "examples": [
-                "grind 2"
+                "grind 3"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 7.0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 6.5
     }
 }
