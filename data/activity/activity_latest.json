@@ -1,15 +1,15 @@
 {
-    "timestamp": "2026-12-13T21:17:00+00:00",
+    "timestamp": "2026-12-13T21:31:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 3
+        "2": 3,
+        "0": 2
     },
     "mode": {
         "0": 5
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 3
+        "2|0": 3,
+        "0|0": 2
     },
     "activities": [
         {
@@ -19,15 +19,15 @@
     ],
     "top_games": [
         {
+            "name": "grind 1",
+            "count": 1
+        },
+        {
             "name": "sfds",
             "count": 1
         },
         {
             "name": "hirotui",
-            "count": 1
-        },
-        {
-            "name": "respec",
             "count": 1
         },
         {
@@ -41,6 +41,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "grind #",
+            "count": 2,
+            "examples": [
+                "grind 1"
+            ]
+        },
+        {
             "normalized": "sfds",
             "count": 2,
             "examples": [
@@ -52,13 +59,6 @@
             "count": 2,
             "examples": [
                 "hirotui"
-            ]
-        },
-        {
-            "normalized": "respec",
-            "count": 2,
-            "examples": [
-                "respec"
             ]
         },
         {
@@ -80,6 +80,6 @@
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 6.0
+        "average_name_length": 6.2
     }
 }
