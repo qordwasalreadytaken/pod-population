@@ -1,24 +1,20 @@
 {
-    "timestamp": "2026-12-13T21:03:00+00:00",
+    "timestamp": "2026-12-13T21:17:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 2
+        "2": 2,
+        "0": 3
     },
     "mode": {
         "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 2
+        "2|0": 2,
+        "0|0": 3
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
-        },
-        {
-            "name": "Maps",
-            "count": 1
+            "count": 5
         }
     ],
     "top_games": [
@@ -27,19 +23,19 @@
             "count": 1
         },
         {
-            "name": "map",
-            "count": 1
-        },
-        {
             "name": "hirotui",
             "count": 1
         },
         {
-            "name": "new in pod",
+            "name": "respec",
             "count": 1
         },
         {
             "name": "tex",
+            "count": 1
+        },
+        {
+            "name": "new in pod",
             "count": 1
         }
     ],
@@ -59,10 +55,10 @@
             ]
         },
         {
-            "normalized": "new in pod",
+            "normalized": "respec",
             "count": 2,
             "examples": [
-                "new in pod"
+                "respec"
             ]
         },
         {
@@ -71,20 +67,19 @@
             "examples": [
                 "tex"
             ]
+        },
+        {
+            "normalized": "new in pod",
+            "count": 2,
+            "examples": [
+                "new in pod"
+            ]
         }
     ],
-    "classified_games": {
-        "Maps": [
-            {
-                "name": "map",
-                "matched": "map",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 5.4
+        "average_name_length": 6.0
     }
 }
