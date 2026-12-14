@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-14T01:29:00+00:00",
+    "timestamp": "2026-12-14T01:45:00+00:00",
     "difficulty": {
         "1": 1
     },
@@ -17,16 +17,16 @@
     ],
     "top_games": [
         {
-            "name": "sdfsdf",
+            "name": "i need help",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "sdfsdf",
+            "normalized": "i need help",
             "count": 2,
             "examples": [
-                "sdfsdf"
+                "i need help"
             ]
         }
     ],
@@ -34,6 +34,6 @@
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 6.0
+        "average_name_length": 11.0
     }
 }
