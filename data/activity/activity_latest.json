@@ -1,24 +1,22 @@
 {
-    "timestamp": "2026-12-14T20:03:00+00:00",
+    "timestamp": "2026-12-14T20:19:00+00:00",
     "difficulty": {
-        "2": 4,
-        "1": 1
+        "2": 5
     },
     "mode": {
         "0": 5
     },
     "difficulty_mode": {
-        "2|0": 4,
-        "1|0": 1
+        "2|0": 5
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
+            "name": "Other",
+            "count": 3
         },
         {
-            "name": "Other",
-            "count": 2
+            "name": "Misc. Public MF Runs",
+            "count": 1
         },
         {
             "name": "Trade",
@@ -27,8 +25,16 @@
     ],
     "top_games": [
         {
+            "name": "level_9",
+            "count": 1
+        },
+        {
+            "name": "n170ed impaler",
+            "count": 1
+        },
+        {
             "name": "gord",
-            "count": 2
+            "count": 1
         },
         {
             "name": "n frw offens gc",
@@ -37,25 +43,28 @@
         {
             "name": "sada",
             "count": 1
-        },
-        {
-            "name": "level_7",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "level_#",
+            "count": 2,
+            "examples": [
+                "level_9"
+            ]
+        },
+        {
+            "normalized": "n#ed impaler",
+            "count": 2,
+            "examples": [
+                "n170ed impaler"
+            ]
+        },
         {
             "normalized": "sada",
             "count": 2,
             "examples": [
                 "sada"
-            ]
-        },
-        {
-            "normalized": "level_#",
-            "count": 2,
-            "examples": [
-                "level_7"
             ]
         }
     ],
@@ -64,7 +73,7 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 2
+                "count": 1
             }
         ],
         "Trade": [
@@ -76,8 +85,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
+        "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 7.5
+        "average_name_length": 8.8
     }
 }
