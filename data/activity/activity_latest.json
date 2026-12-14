@@ -1,22 +1,24 @@
 {
-    "timestamp": "2026-12-14T19:32:00+00:00",
+    "timestamp": "2026-12-14T20:03:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 4,
+        "1": 1
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 4,
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Trade",
@@ -26,23 +28,34 @@
     "top_games": [
         {
             "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "das",
-            "count": 1
+            "count": 2
         },
         {
             "name": "n frw offens gc",
+            "count": 1
+        },
+        {
+            "name": "sada",
+            "count": 1
+        },
+        {
+            "name": "level_7",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "das",
+            "normalized": "sada",
             "count": 2,
             "examples": [
-                "das"
+                "sada"
+            ]
+        },
+        {
+            "normalized": "level_#",
+            "count": 2,
+            "examples": [
+                "level_7"
             ]
         }
     ],
@@ -51,7 +64,7 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 1
+                "count": 2
             }
         ],
         "Trade": [
@@ -63,8 +76,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.33
+        "unique_names": 4,
+        "public_games": 5,
+        "average_name_length": 7.5
     }
 }
