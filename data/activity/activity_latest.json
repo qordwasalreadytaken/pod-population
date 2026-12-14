@@ -1,18 +1,18 @@
 {
-    "timestamp": "2026-12-14T20:32:00+00:00",
+    "timestamp": "2026-12-14T20:46:00+00:00",
     "difficulty": {
-        "2": 5
+        "2": 8
     },
     "mode": {
-        "0": 5
+        "0": 8
     },
     "difficulty_mode": {
-        "2|0": 5
+        "2|0": 8
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 6
         },
         {
             "name": "Misc. Public MF Runs",
@@ -25,6 +25,26 @@
     ],
     "top_games": [
         {
+            "name": "level_12",
+            "count": 1
+        },
+        {
+            "name": "level_11",
+            "count": 1
+        },
+        {
+            "name": "level_10",
+            "count": 1
+        },
+        {
+            "name": "gord",
+            "count": 1
+        },
+        {
+            "name": "svsdv",
+            "count": 1
+        },
+        {
             "name": "level_9",
             "count": 1
         },
@@ -33,24 +53,26 @@
             "count": 1
         },
         {
-            "name": "gord",
-            "count": 1
-        },
-        {
             "name": "n frw offens gc",
-            "count": 1
-        },
-        {
-            "name": "sada",
             "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "level_#",
+            "count": 8,
+            "examples": [
+                "level_10",
+                "level_11",
+                "level_12",
+                "level_9"
+            ]
+        },
+        {
+            "normalized": "svsdv",
             "count": 2,
             "examples": [
-                "level_9"
+                "svsdv"
             ]
         },
         {
@@ -58,13 +80,6 @@
             "count": 2,
             "examples": [
                 "n170ed impaler"
-            ]
-        },
-        {
-            "normalized": "sada",
-            "count": 2,
-            "examples": [
-                "sada"
             ]
         }
     ],
@@ -85,8 +100,8 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 8.8
+        "unique_names": 8,
+        "public_games": 8,
+        "average_name_length": 8.62
     }
 }
