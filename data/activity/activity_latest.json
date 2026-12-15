@@ -1,42 +1,42 @@
 {
-    "timestamp": "2026-12-15T16:23:00+00:00",
+    "timestamp": "2026-12-15T16:36:00+00:00",
     "difficulty": {
-        "2": 2
-    },
-    "mode": {
-        "1": 1,
+        "2": 1,
         "0": 1
     },
+    "mode": {
+        "0": 2
+    },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 1
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         },
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "qwerea",
+            "name": "n frw offensive",
             "count": 1
         },
         {
-            "name": "n frw offensive",
+            "name": "dadsd",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
+            "normalized": "dadsd",
             "count": 2,
             "examples": [
-                "qwerea"
+                "dadsd"
             ]
         }
     ],
@@ -52,6 +52,6 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 10.5
+        "average_name_length": 10.0
     }
 }
