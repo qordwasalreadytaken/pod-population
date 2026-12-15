@@ -1,36 +1,26 @@
 {
-    "timestamp": "2026-12-15T23:03:00+00:00",
+    "timestamp": "2026-12-15T23:19:00+00:00",
     "difficulty": {
         "2": 4,
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "mode": {
-        "0": 6
+        "0": 5
     },
     "difficulty_mode": {
         "2|0": 4,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 5
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "dsds",
-            "count": 2
-        },
-        {
-            "name": "gord",
-            "count": 1
+            "count": 3
         },
         {
             "name": "n170ed impaler",
@@ -39,16 +29,12 @@
         {
             "name": "ion",
             "count": 1
-        },
-        {
-            "name": "newn in pod",
-            "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "dsds",
-            "count": 4,
+            "count": 6,
             "examples": [
                 "dsds"
             ]
@@ -66,27 +52,12 @@
             "examples": [
                 "ion"
             ]
-        },
-        {
-            "normalized": "newn in pod",
-            "count": 2,
-            "examples": [
-                "newn in pod"
-            ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 5,
-        "public_games": 6,
-        "average_name_length": 7.2
+        "unique_names": 3,
+        "public_games": 5,
+        "average_name_length": 7.0
     }
 }
