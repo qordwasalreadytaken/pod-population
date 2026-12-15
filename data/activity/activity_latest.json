@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-15T04:37:00+00:00",
+    "timestamp": "2026-12-15T04:49:00+00:00",
     "difficulty": {
         "2": 1
     },
@@ -11,29 +11,29 @@
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "need pala torch",
+            "name": "assaa",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Trade": [
-            {
-                "name": "need pala torch",
-                "matched": "torch",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "assaa",
+            "count": 2,
+            "examples": [
+                "assaa"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 15.0
+        "average_name_length": 5.0
     }
 }
