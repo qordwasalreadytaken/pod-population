@@ -1,22 +1,20 @@
 {
-    "timestamp": "2026-12-15T12:54:00+00:00",
+    "timestamp": "2026-12-15T13:03:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 2
     },
     "mode": {
         "1": 1,
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 1,
-        "0|0": 1
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         }
     ],
     "top_games": [
@@ -26,10 +24,6 @@
         },
         {
             "name": "n170ed impaler",
-            "count": 1
-        },
-        {
-            "name": "saadaad",
             "count": 1
         }
     ],
@@ -47,19 +41,12 @@
             "examples": [
                 "n170ed impaler"
             ]
-        },
-        {
-            "normalized": "saadaad",
-            "count": 2,
-            "examples": [
-                "saadaad"
-            ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 9.0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 10.0
     }
 }
