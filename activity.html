@@ -39,6 +39,20 @@
       </div>
       <p id="rangeStatus" class="muted"></p>
       <div id="snapshotSummary" class="summary"></div>
+      <div class="basis-panel">
+        <div class="basis-header">
+          <div>
+            <h2>Choose your perspective</h2>
+            <p>See what people are making, or what was visible over time.</p>
+          </div>
+          <div class="basis-buttons" role="group" aria-label="Range breakdown basis">
+            <button type="button" class="basis-btn active" data-basis="unique" aria-pressed="true">Estimated games</button>
+            <button type="button" class="basis-btn" data-basis="observations" aria-pressed="false">Snapshot observations</button>
+          </div>
+        </div>
+        <p id="basisDescription" class="basis-description" aria-live="polite"></p>
+        <p class="muted basis-note">Estimated games count each exact, non-empty name once across consecutive captured snapshots. A name returning after an absence counts again; unnamed games are excluded. Difficulty, mode and activity are taken from the first sighting in the selected range. Gaps and reused names can affect the estimate.</p>
+      </div>
       <div class="activity-grid">
         <section class="panel">
           <h2>Difficulty</h2>
@@ -54,6 +68,7 @@
         </section>
         <section class="panel">
           <h2>Difficulty + Mode Over Time</h2>
+          <p class="muted">Snapshot observations at each point in time, regardless of the selected perspective.</p>
           <div id="difficultyModeChartCard" class="chart-wrap chart-card">
             <canvas id="difficultyModeTimelineChart"></canvas>
           </div>
@@ -66,6 +81,7 @@
         </section>
         <section class="panel">
           <h2>Top Public Game Names (Range)</h2>
+          <p class="muted">Ranked by snapshot observations, regardless of the selected perspective.</p>
           <table id="games"></table>
         </section>
         <section class="panel">

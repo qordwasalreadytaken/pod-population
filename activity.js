@@ -4,6 +4,7 @@ let difficultyModeTimelineChart = null;
 let difficultyModeTimelineExpandedChart = null;
 let difficultyModeInteractionsWired = false;
 let currentRange = "7";
+let currentBasis = "unique";
 
 if (typeof Chart !== "undefined") {
     Chart.defaults.font.size = 14;
@@ -40,10 +41,25 @@ async function load() {
     allSnapshots = Array.isArray(data) ? data : [];
 
     wireRangeButtons();
+    wireBasisButtons();
     wireDifficultyModeTimelineInteractions();
     refreshCurrentSnapshots();
     redraw();
 
+}
+
+function wireBasisButtons() {
+    document.querySelectorAll(".basis-btn").forEach(btn => {
+        btn.onclick = () => {
+            currentBasis = btn.dataset.basis;
+            document.querySelectorAll(".basis-btn").forEach(button => {
+                const active = button === btn;
+                button.classList.toggle("active", active);
+                button.setAttribute("aria-pressed", String(active));
+            });
+            redraw();
+        };
+    });
 }
 
 
@@ -224,10 +240,26 @@ function aggregateInteresting(snapshots) {
     const avgNameLengthPerSnapshot =
         snapshots.map(s => s.interesting?.average_name_length ?? 0);
 
+    const hasUniqueGameCounts = snapshots.length > 0 &&
+        snapshots.every(s =>
+            Number.isInteger(s.interesting?.unique_game_names) &&
+            s.interesting.unique_game_names >= 0 &&
+            Number.isInteger(s.interesting?.unique_game_starts) &&
+            s.interesting.unique_game_starts >= 0
+        );
+
+    const uniqueGames = hasUniqueGameCounts
+        ? snapshots[0].interesting.unique_game_names +
+            snapshots.slice(1).reduce(
+                (sum, s) => sum + s.interesting.unique_game_starts, 0
+            )
+        : null;
+
     return {
         snapshot_count: snapshots.length,
         total_public_games_observed:
             publicGamesPerSnapshot.reduce((sum, n) => sum + n, 0),
+        unique_games: uniqueGames,
         avg_public_games_per_snapshot: Number(
             average(publicGamesPerSnapshot).toFixed(2)
         ),
@@ -241,9 +273,55 @@ function aggregateInteresting(snapshots) {
 
 }
 
+function aggregateBreakdowns(snapshots, basis) {
+    if (basis === "observations") {
+        const difficulty = mergeObjectCounts(snapshots, "difficulty");
+        if (difficulty["3"] !== undefined) {
+            difficulty["2"] = (difficulty["2"] ?? 0) + difficulty["3"];
+            delete difficulty["3"];
+        }
+        return {
+            difficulty,
+            mode: mergeObjectCounts(snapshots, "mode"),
+            difficultyMode: mergeObjectCounts(snapshots, "difficulty_mode"),
+            activities: mergeArrayCounts(snapshots, "activities"),
+        };
+    }
+
+    const breakdowns = snapshots.map((snapshot, index) =>
+        index === 0
+            ? snapshot.unique_game_breakdown
+            : snapshot.unique_game_start_breakdown
+    );
+    if (breakdowns.some(b =>
+        !b || !b.difficulty_mode || !b.activities
+    )) {
+        return null;
+    }
+
+    const difficultyMode = mergeObjectCounts(breakdowns, "difficulty_mode");
+    const difficulty = {};
+    const mode = {};
+    Object.entries(difficultyMode).forEach(([key, count]) => {
+        const [difficultyKey, modeKey] = key.split("|");
+        difficulty[difficultyKey] = (difficulty[difficultyKey] ?? 0) + count;
+        mode[modeKey] = (mode[modeKey] ?? 0) + count;
+    });
+    const activityCounts = mergeObjectCounts(breakdowns, "activities");
+    const activities = Object.entries(activityCounts)
+        .map(([name, count]) => ({ name, count }))
+        .sort((a, b) => b.count - a.count);
+    return { difficulty, mode, difficultyMode, activities };
+}
+
 function redraw() {
 
     const timestamp = document.getElementById("timestamp");
+
+    document.getElementById("basisDescription").textContent =
+        currentBasis === "unique"
+            ? "Estimated games: each estimated game contributes once to the range breakdowns."
+            : "Snapshot observations: each appearance contributes once, so longer-visible games have more influence.";
 
     if (!currentSnapshots.length) {
         timestamp.textContent = "No data found for selected range.";
@@ -271,22 +349,25 @@ function redraw() {
     document.getElementById("rangeStatus").textContent =
         `Showing ${currentSnapshots.length} snapshots from ${new Date(first.timestamp).toLocaleDateString()} to ${new Date(latest.timestamp).toLocaleDateString()}.`;
 
-    const difficulty = mergeObjectCounts(currentSnapshots, "difficulty");
-    const mode = mergeObjectCounts(currentSnapshots, "mode");
-    const difficultyMode = mergeObjectCounts(
-        currentSnapshots,
-        "difficulty_mode"
-    );
-    const activities = mergeArrayCounts(currentSnapshots, "activities");
+    const breakdowns = aggregateBreakdowns(currentSnapshots, currentBasis);
     const games = mergeArrayCounts(currentSnapshots, "top_games");
     const interesting = aggregateInteresting(currentSnapshots);
 
     renderRightNowSummary(latest);
-    renderSnapshotSummary(currentSnapshots, activities, difficulty, mode);
-    renderActivities(activities);
-    renderCounts("difficulty", difficulty);
-    renderCounts("mode", mode);
-    renderDifficultyMode(difficultyMode);
+    if (breakdowns) {
+        const { activities, difficulty, mode, difficultyMode } = breakdowns;
+        renderSnapshotSummary(currentSnapshots, activities, difficulty, mode, interesting, currentBasis);
+        renderActivities(activities);
+        renderCounts("difficulty", difficulty);
+        renderCounts("mode", mode);
+        renderDifficultyMode(difficultyMode, currentBasis);
+    } else {
+        const message = "Estimated game breakdowns are unavailable for this range. Select snapshot observations or regenerate the activity data.";
+        document.getElementById("snapshotSummary").textContent = message;
+        ["activities", "difficulty", "mode", "difficultyMode"].forEach(id => {
+            document.getElementById(id).textContent = message;
+        });
+    }
     renderDifficultyModeTimeline(currentSnapshots);
     renderGames(games.slice(0, 10));
     renderStats(interesting);
@@ -616,7 +697,7 @@ function closeDifficultyModeModal() {
 
 }
 
-function renderDifficultyMode(values) {
+function renderDifficultyMode(values, basis) {
 
     const normalizeDifficulty = code => {
         const key = String(code);
@@ -667,8 +748,7 @@ function renderDifficultyMode(values) {
     if (!totalKnown) {
         document.getElementById("difficultyMode").innerHTML = `
             <div class="muted">
-                Difficulty+mode combo data is not available yet.
-                Run <b>generate-activity.py</b> to populate it.
+                No known difficulty and mode combinations in the selected range.
             </div>
         `;
         return;
@@ -735,26 +815,20 @@ function renderDifficultyMode(values) {
     html += `
         </div>
         <div class="dist-note">
-            Percentages are across all known difficulty+mode games in the selected range.
+            Percentages are across ${basis === "unique" ? "estimated games" : "snapshot observations"} with known difficulty and mode.
         </div>
     `;
 
     document.getElementById("difficultyMode").innerHTML = html;
 }
 
-function renderSnapshotSummary(snapshots, activities, difficulty, mode) {
+function renderSnapshotSummary(snapshots, activities, difficulty, mode, interesting, basis = "unique") {
 
     if (!snapshots.length)
         return;
 
-    const totalGames =
+    const totalActivities =
         activities.reduce((s, a) => s + Number(a.count || 0), 0);
-
-    if (!totalGames) {
-        document.getElementById("snapshotSummary").innerHTML =
-            "No public games in selected range.";
-        return;
-    }
 
     const topActivity =
         [...activities].sort((a, b) => b.count - a.count)[0];
@@ -770,14 +844,20 @@ function renderSnapshotSummary(snapshots, activities, difficulty, mode) {
     const difficultyNames = {
         0: "Normal",
         1: "Nightmare",
-        2: "Hell"
+        2: "Hell",
+        3: "Hell",
+        null: "Unknown"
     };
 
     const modeNames = {
         0: "Softcore",
-        1: "Hardcore"
+        1: "Hardcore",
+        null: "Unknown"
     };
 
+    const totalDifficulty = Object.values(difficulty).reduce((sum, count) => sum + count, 0);
+    const totalMode = Object.values(mode).reduce((sum, count) => sum + count, 0);
+    const unit = basis === "unique" ? "estimated games" : "snapshot observations";
     const spanHours =
         (
             new Date(snapshots.at(-1).timestamp) -
@@ -786,22 +866,16 @@ function renderSnapshotSummary(snapshots, activities, difficulty, mode) {
 
     document.getElementById("snapshotSummary").innerHTML = `
         <div class="snapshot-line">
-            <b>${topActivity.name}</b> is the most common game activity
-            (${(topActivity.count / totalGames * 100).toFixed(0)}%)
-            &nbsp;&nbsp;•&nbsp;&nbsp;
-            <b>${difficultyNames[topDifficulty[0]]}</b>
-            accounts for
-            ${(topDifficulty[1] / totalGames * 100).toFixed(0)}%
-            of games.
+            <b>${basis === "unique" ? "Estimated games" : "Snapshot observations"}</b>:
+            ${topActivity ? `<b>${topActivity.name}</b> is the most common activity (${(topActivity.count / totalActivities * 100).toFixed(0)}%).` : "No classifiable activities in this range."}
+            ${topDifficulty ? `&nbsp;&nbsp;•&nbsp;&nbsp; <b>${difficultyNames[topDifficulty[0]] ?? "Unknown"}</b> accounts for ${(topDifficulty[1] / totalDifficulty * 100).toFixed(0)}% of ${unit}.` : ""}
         </div>
 
         <div class="snapshot-line">
-            <b>${modeNames[topMode[0]]}</b>
-            accounts for
-            ${(topMode[1] / totalGames * 100).toFixed(0)}%
-            of games.
+            ${topMode ? `<b>${modeNames[topMode[0]] ?? "Unknown"}</b> accounts for ${(topMode[1] / totalMode * 100).toFixed(0)}% of ${unit}. &nbsp;&nbsp;•&nbsp;&nbsp;` : ""}
+            <b>${interesting.total_public_games_observed}</b> public games observed.
             &nbsp;&nbsp;•&nbsp;&nbsp;
-            <b>${totalGames}</b> public games observed.
+            <b>${interesting.unique_games ?? "Unavailable"}</b> estimated unique games.
             &nbsp;&nbsp;•&nbsp;&nbsp;
             <b>${spanHours.toFixed(1)}h</b> covered.
         </div>
@@ -1016,6 +1090,8 @@ function renderStats(stats) {
           <p><b>${stats.snapshot_count}</b> snapshots in selected range</p>
 
           <p><b>${stats.total_public_games_observed}</b> total public games observed</p>
+
+          <p><b>${stats.unique_games ?? "Unavailable"}</b> estimated unique games</p>
 
           <p>Average public games per snapshot:
               <b>${stats.avg_public_games_per_snapshot}</b></p>

@@ -249,6 +249,27 @@ def iter_snapshots():
     return snapshots
 
 
+def summarize_unique_games(games):
+    difficulty_mode = Counter()
+    activities = Counter()
+
+    for game in games:
+        difficulty = game.get("difficulty")
+        mode = game.get("mode")
+        if difficulty == 3:
+            difficulty = 2
+        difficulty_key = str(difficulty) if difficulty in (0, 1, 2) else "null"
+        mode_key = str(mode) if mode in (0, 1) else "null"
+        difficulty_mode[f"{difficulty_key}|{mode_key}"] += 1
+        activity, _ = classify_activity(normalize(game["name"]))
+        activities[activity] += 1
+
+    return {
+        "difficulty_mode": dict(difficulty_mode),
+        "activities": dict(activities),
+    }
+
+
 def summarize_snapshot(snapshot):
 
     difficulty = Counter()
@@ -415,10 +436,28 @@ def summarize_snapshot(snapshot):
 
 snapshots = iter_snapshots()
 
-history = [
-    summarize_snapshot(snapshot)
-    for snapshot in snapshots
-]
+history = []
+previous_game_names = set()
+
+for snapshot in snapshots:
+    games_by_name = {}
+    for game in snapshot.get("public_games", []):
+        name = game.get("name")
+        if isinstance(name, str) and name:
+            games_by_name.setdefault(name, game)
+    game_names = set(games_by_name)
+    summary = summarize_snapshot(snapshot)
+    summary["interesting"]["unique_game_names"] = len(game_names)
+    summary["interesting"]["unique_game_starts"] = len(
+        game_names - previous_game_names
+    )
+    summary["unique_game_breakdown"] = summarize_unique_games(games_by_name.values())
+    summary["unique_game_start_breakdown"] = summarize_unique_games(
+        game for name, game in games_by_name.items()
+        if name not in previous_game_names
+    )
+    history.append(summary)
+    previous_game_names = game_names
 
 review_counts = Counter()
 review_examples = {}

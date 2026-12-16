@@ -37,6 +37,15 @@ h1 { margin: 2px 0 4px; color: #f2e8d6; font: 32px d2, sans-serif; text-shadow: 
 .summary h2, .panel h2 { margin-bottom: 10px; color: #eee2ce; font-size: 22px; }
 .summary p:last-child, .panel p:last-child { margin-bottom: 0; }
 .range-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0; }
+.basis-panel { margin-bottom: 16px; padding: 16px; border: 1px solid #735b36; background: linear-gradient(120deg, #302719, #181713); box-shadow: inset 0 0 18px #000; }
+.basis-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.basis-header h2 { margin: 0; color: #eee2ce; font-size: 22px; }
+.basis-header p { margin: 0; color: #c7bdab; }
+.basis-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.basis-btn { padding: 6px 12px; border: 1px solid #67583e; background: #211e19; color: #c7bdab; }
+.basis-btn:hover, .basis-btn.active { color: #f1d49b; border-color: #c6a15f; background: #4a361d; }
+.basis-description { margin: 14px 0 4px; color: #f1d49b; }
+.basis-note { margin: 0; font-size: 15px; }
 .chart-grid, .activity-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .activity-grid .panel { margin: 0; overflow-wrap: anywhere; }
 .chart-card { padding: 10px; cursor: zoom-in; transition: border-color .15s ease, box-shadow .15s ease; }
