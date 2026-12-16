@@ -1,36 +1,36 @@
 {
-    "timestamp": "2026-12-16T00:08:00+00:00",
+    "timestamp": "2026-12-16T00:36:00+00:00",
     "difficulty": {
         "0": 1
     },
     "mode": {
-        "0": 1
+        "1": 1
     },
     "difficulty_mode": {
-        "0|0": 1
+        "0|1": 1
     },
     "activities": [
         {
-            "name": "Leveling",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "exping",
+            "name": "qwerea",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Leveling": [
-            {
-                "name": "exping",
-                "matched": "exp",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
