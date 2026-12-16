@@ -1,20 +1,18 @@
 {
-    "timestamp": "2026-12-16T17:46:00+00:00",
+    "timestamp": "2026-12-16T18:03:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 2
+        "2": 2
     },
     "mode": {
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 2
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Maps",
-            "count": 3
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
@@ -23,19 +21,11 @@
     ],
     "top_games": [
         {
-            "name": "map 13",
+            "name": "map 17",
             "count": 1
         },
         {
             "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "map 12",
-            "count": 1
-        },
-        {
-            "name": "map 11",
             "count": 1
         }
     ],
@@ -43,17 +33,7 @@
     "classified_games": {
         "Maps": [
             {
-                "name": "map 13",
-                "matched": "map",
-                "count": 1
-            },
-            {
-                "name": "map 12",
-                "matched": "map",
-                "count": 1
-            },
-            {
-                "name": "map 11",
+                "name": "map 17",
                 "matched": "map",
                 "count": 1
             }
@@ -67,29 +47,27 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 5.5,
-        "unique_game_names": 4,
-        "unique_game_starts": 3
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 5.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 2
+            "2|0": 2
         },
         "activities": {
-            "Maps": 3,
+            "Maps": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 2
+            "2|0": 1
         },
         "activities": {
-            "Maps": 3
+            "Maps": 1
         }
     }
 }
