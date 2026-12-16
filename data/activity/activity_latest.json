@@ -1,18 +1,18 @@
 {
-    "timestamp": "2026-12-16T17:16:00+00:00",
+    "timestamp": "2026-12-16T17:32:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Maps",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
@@ -21,63 +21,53 @@
     ],
     "top_games": [
         {
+            "name": "map 6",
+            "count": 1
+        },
+        {
             "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "map 4",
-            "count": 1
-        },
-        {
-            "name": "map 3",
             "count": 1
         }
     ],
     "unknown_games": [],
     "classified_games": {
+        "Maps": [
+            {
+                "name": "map 6",
+                "matched": "map",
+                "count": 1
+            }
+        ],
         "Misc. Public MF Runs": [
             {
                 "name": "gord",
                 "matched": "gord",
                 "count": 1
             }
-        ],
-        "Maps": [
-            {
-                "name": "map 4",
-                "matched": "map",
-                "count": 1
-            },
-            {
-                "name": "map 3",
-                "matched": "map",
-                "count": 1
-            }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 4.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 3
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 4.5,
+        "unique_game_names": 2,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 2
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Maps": 2
+            "Maps": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Maps": 2
+            "Maps": 1
         }
     }
 }
