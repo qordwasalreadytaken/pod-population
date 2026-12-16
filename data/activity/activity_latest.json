@@ -1,73 +1,57 @@
 {
-    "timestamp": "2026-12-16T16:46:00+00:00",
+    "timestamp": "2026-12-16T17:02:00+00:00",
     "difficulty": {
-        "1": 1,
-        "0": 1
+        "2": 1
     },
     "mode": {
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
+            "name": "Maps",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "shweta",
-            "count": 1
-        },
-        {
-            "name": "adasd",
+            "name": "map 2",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
-        "Misc. Public MF Runs": [
+        "Maps": [
             {
-                "name": "adasd",
-                "matched": "asd",
+                "name": "map 2",
+                "matched": "map",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 5.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 5.0,
+        "unique_game_names": 1,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Maps": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Maps": 1
+        }
     }
 }
