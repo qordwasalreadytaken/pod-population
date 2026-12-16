@@ -1,18 +1,18 @@
 {
-    "timestamp": "2026-12-16T18:32:00+00:00",
+    "timestamp": "2026-12-16T18:46:00+00:00",
     "difficulty": {
-        "2": 5
+        "2": 2
     },
     "mode": {
-        "0": 5
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 5
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 4
+            "count": 1
         },
         {
             "name": "Maps",
@@ -22,7 +22,7 @@
     "top_games": [
         {
             "name": "gord",
-            "count": 4
+            "count": 1
         },
         {
             "name": "map 17",
@@ -35,7 +35,7 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 4
+                "count": 1
             }
         ],
         "Maps": [
@@ -48,26 +48,22 @@
     },
     "interesting": {
         "unique_names": 2,
-        "public_games": 5,
+        "public_games": 2,
         "average_name_length": 5.0,
-        "unique_game_names": 5,
-        "unique_game_starts": 3
+        "unique_game_names": 2,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 5
+            "2|0": 2
         },
         "activities": {
-            "Misc. Public MF Runs": 4,
+            "Misc. Public MF Runs": 1,
             "Maps": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 3
-        },
-        "activities": {
-            "Misc. Public MF Runs": 3
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
