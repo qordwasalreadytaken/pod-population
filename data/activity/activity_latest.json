@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-17T00:07:00+00:00",
+    "timestamp": "2026-12-17T00:32:00+00:00",
     "difficulty": {
         "0": 1
     },
@@ -11,30 +11,30 @@
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n170ed impaler",
+            "name": "asdasdsa",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "n#ed impaler",
-            "count": 2,
-            "examples": [
-                "n170ed impaler"
-            ]
-        }
-    ],
-    "classified_games": {},
+    "unknown_games": [],
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asdasdsa",
+                "matched": "asd",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 14.0,
+        "average_name_length": 8.0,
         "unique_game_names": 1,
         "unique_game_starts": 1
     },
@@ -43,7 +43,7 @@
             "0|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
@@ -51,7 +51,7 @@
             "0|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
