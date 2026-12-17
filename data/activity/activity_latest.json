@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-17T13:46:00+00:00",
+    "timestamp": "2026-12-17T14:02:00+00:00",
     "difficulty": {
         "1": 1,
         "2": 1
@@ -15,11 +15,7 @@
     "activities": [
         {
             "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
@@ -28,7 +24,7 @@
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "joretro",
             "count": 1
         }
     ],
@@ -39,23 +35,22 @@
             "examples": [
                 "qwerea"
             ]
+        },
+        {
+            "normalized": "joretro",
+            "count": 2,
+            "examples": [
+                "joretro"
+            ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 4.5,
+        "average_name_length": 6.5,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -63,12 +58,15 @@
             "2|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
