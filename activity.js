@@ -866,18 +866,18 @@ function renderSnapshotSummary(snapshots, activities, difficulty, mode, interest
 
     document.getElementById("snapshotSummary").innerHTML = `
         <div class="snapshot-line">
-            <b>${basis === "unique" ? "Estimated games" : "Snapshot observations"}</b>:
-            ${topActivity ? `<b>${topActivity.name}</b> is the most common activity (${(topActivity.count / totalActivities * 100).toFixed(0)}%).` : "No classifiable activities in this range."}
-            ${topDifficulty ? `&nbsp;&nbsp;•&nbsp;&nbsp; <b>${difficultyNames[topDifficulty[0]] ?? "Unknown"}</b> accounts for ${(topDifficulty[1] / totalDifficulty * 100).toFixed(0)}% of ${unit}.` : ""}
+            <b>${basis === "unique" ? "Estimated unique games" : "Snapshot observations"}</b>:
+            ${topActivity ? `<b>${topActivity.name}</b> is the most common activity (${(topActivity.count / totalActivities * 100).toFixed(0)}%)` : "No classifiable activities in this range."}
+            ${topDifficulty ? `&nbsp;&nbsp;•&nbsp;&nbsp; <b>${difficultyNames[topDifficulty[0]] ?? "Unknown"}</b> accounts for ${(topDifficulty[1] / totalDifficulty * 100).toFixed(0)}% of ${unit}` : ""}
         </div>
 
         <div class="snapshot-line">
-            ${topMode ? `<b>${modeNames[topMode[0]] ?? "Unknown"}</b> accounts for ${(topMode[1] / totalMode * 100).toFixed(0)}% of ${unit}. &nbsp;&nbsp;•&nbsp;&nbsp;` : ""}
-            <b>${interesting.total_public_games_observed}</b> public games observed.
+            ${topMode ? `<b>${modeNames[topMode[0]] ?? "Unknown"}</b> accounts for ${(topMode[1] / totalMode * 100).toFixed(0)}% of ${unit} &nbsp;&nbsp;•&nbsp;&nbsp;` : ""}
+            <b>${interesting.total_public_games_observed}</b> public games observed
             &nbsp;&nbsp;•&nbsp;&nbsp;
-            <b>${interesting.unique_games ?? "Unavailable"}</b> estimated unique games.
+            <b>${interesting.unique_games ?? "Unavailable"}</b> estimated unique games
             &nbsp;&nbsp;•&nbsp;&nbsp;
-            <b>${spanHours.toFixed(1)}h</b> covered.
+            <b>${spanHours.toFixed(1)}h</b> covered
         </div>
     `;
 }
