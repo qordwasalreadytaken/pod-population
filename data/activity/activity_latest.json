@@ -1,30 +1,68 @@
 {
-    "timestamp": "2026-12-17T15:31:00+00:00",
+    "timestamp": "2026-12-17T15:46:00+00:00",
     "difficulty": {
+        "1": 1,
+        "2": 1,
         "0": 2
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
+        "1|1": 1,
+        "2|0": 1,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         }
     ],
     "top_games": [
         {
+            "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "t",
+            "count": 1
+        },
+        {
+            "name": "jhjhhjhj",
+            "count": 1
+        },
+        {
             "name": "nlevel service",
-            "count": 2
+            "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "qwerea",
+            "count": 2,
+            "examples": [
+                "qwerea"
+            ]
+        },
+        {
+            "normalized": "t",
+            "count": 2,
+            "examples": [
+                "t"
+            ]
+        },
+        {
+            "normalized": "jhjhhjhj",
+            "count": 2,
+            "examples": [
+                "jhjhhjhj"
+            ]
+        },
+        {
             "normalized": "nlevel service",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "nlevel service"
             ]
@@ -32,26 +70,30 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 2,
-        "average_name_length": 14.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 2
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 7.25,
+        "unique_game_names": 4,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "1|1": 1,
+            "2|0": 1,
             "0|0": 2
         },
         "activities": {
-            "Other": 2
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 2
+            "1|1": 1,
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 3
         }
     }
 }
