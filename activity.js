@@ -320,9 +320,8 @@ function redraw() {
 
     document.getElementById("basisDescription").textContent =
         currentBasis === "unique"
-            ? "Estimated games: each estimated game contributes once to the range breakdowns."
-            : "Snapshot observations: each appearance contributes once, so longer-visible games have more influence.";
-
+            ? "Estimated unique games: each game is counted once per continuous appearance across captured snapshots."
+            : "Snapshot observations: each captured appearance is counted, giving games present in more snapshots greater weight.";
     if (!currentSnapshots.length) {
         timestamp.textContent = "No data found for selected range.";
         document.getElementById("rangeStatus").textContent = "";
