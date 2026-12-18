@@ -1,17 +1,23 @@
 {
-    "timestamp": "2026-12-18T11:32:00+00:00",
+    "timestamp": "2026-12-18T11:46:00+00:00",
     "difficulty": {
         "2": 1,
+        "1": 2,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 1,
+        "1|0": 2,
         "0|0": 1
     },
     "activities": [
+        {
+            "name": "Other",
+            "count": 2
+        },
         {
             "name": "Trade",
             "count": 1
@@ -23,6 +29,10 @@
     ],
     "top_games": [
         {
+            "name": "ukr",
+            "count": 2
+        },
+        {
             "name": "n 15allres gc",
             "count": 1
         },
@@ -31,7 +41,15 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "ukr",
+            "count": 4,
+            "examples": [
+                "ukr"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -49,24 +67,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 10.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 8.0,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
+            "1|0": 2,
             "0|0": 1
         },
         "activities": {
             "Trade": 1,
+            "Other": 2,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|0": 2
+        },
+        "activities": {
+            "Other": 2
+        }
     }
 }
