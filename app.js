@@ -64,6 +64,65 @@ function average(arr) {
 
 }
 
+function calculateTimeSummary(data) {
+
+    const hourly = Array.from({ length: 24 }, () => []);
+    const weekdays = Array.from({ length: 7 }, () => []);
+
+    data.forEach(snapshot => {
+        const timestamp = new Date(snapshot.timestamp);
+        const players = snapshot.totals && snapshot.totals.server_players;
+
+        if (
+            Number.isNaN(timestamp.getTime())
+            || typeof players !== "number"
+            || !Number.isFinite(players)
+        )
+            return;
+
+        hourly[timestamp.getHours()].push(players);
+        weekdays[timestamp.getDay()].push(players);
+    });
+
+    const summarize = (buckets, labelForIndex) => {
+        const populated = buckets
+            .map((values, index) => ({
+                label: labelForIndex(index),
+                average: average(values),
+                count: values.length
+            }))
+            .filter(bucket => bucket.count > 0);
+
+        if (!populated.length)
+            return { busiest: null, slowest: null };
+
+        return {
+            busiest: populated.reduce(
+                (best, bucket) =>
+                    bucket.average > best.average ? bucket : best
+            ),
+            slowest: populated.reduce(
+                (best, bucket) =>
+                    bucket.average < best.average ? bucket : best
+            )
+        };
+    };
+
+    return {
+        hours: summarize(hourly, hour =>
+            new Date(2000, 0, 1, hour).toLocaleTimeString([], {
+                hour: "numeric"
+            })
+        ),
+        weekdays: summarize(weekdays, weekday =>
+            new Date(2023, 0, 1 + weekday).toLocaleDateString([], {
+                weekday: "long"
+            })
+        )
+    };
+
+}
+
 function formatNumber(value, digits = 2) {
 
     if (typeof value !== "number" || Number.isNaN(value))
@@ -466,6 +525,10 @@ function renderCharts(chartData) {
 function renderSummary(latest, data, rolling) {
 
     const metrics = latest.metrics;
+    const timeSummary = calculateTimeSummary(data);
+    const formatTimeBucket = bucket => bucket
+        ? `<strong>${bucket.label}</strong> (avg ${formatNumber(bucket.average, 0)} players across ${bucket.count} snapshots)`
+        : "Unavailable";
 
     const spanHours = (
         new Date(data.at(-1).timestamp) -
@@ -487,6 +550,18 @@ function renderSummary(latest, data, rolling) {
             Total private games: ${data.reduce((sum, d) => sum + (d.totals.private_games_est ?? 0), 0)}
 
 
+        </p>
+
+        <p>
+            <strong>Average Players by Time</strong>
+            <span class="help" title="Based on average server-wide players per snapshot in the selected range. Times and weekdays use your browser's local timezone.">
+                ⓘ
+            </span>
+            <br>
+            Busiest hour: ${formatTimeBucket(timeSummary.hours.busiest)}<br>
+            Slowest hour: ${formatTimeBucket(timeSummary.hours.slowest)}<br>
+            Busiest day: ${formatTimeBucket(timeSummary.weekdays.busiest)}<br>
+            Slowest day: ${formatTimeBucket(timeSummary.weekdays.slowest)}
         </p>
 
         <p>
