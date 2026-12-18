@@ -1,26 +1,30 @@
 {
-    "timestamp": "2026-12-18T17:32:00+00:00",
+    "timestamp": "2026-12-18T17:46:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 3,
+        "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 3,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 5
         }
     ],
     "top_games": [
         {
             "name": "fwefw",
-            "count": 2
+            "count": 3
+        },
+        {
+            "name": "wad",
+            "count": 1
         },
         {
             "name": "shweta",
@@ -30,9 +34,16 @@
     "unknown_games": [
         {
             "normalized": "fwefw",
-            "count": 4,
+            "count": 6,
             "examples": [
                 "fwefw"
+            ]
+        },
+        {
+            "normalized": "wad",
+            "count": 2,
+            "examples": [
+                "wad"
             ]
         },
         {
@@ -45,27 +56,28 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 3,
-        "average_name_length": 5.5,
-        "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_names": 3,
+        "public_games": 5,
+        "average_name_length": 4.67,
+        "unique_game_names": 5,
+        "unique_game_starts": 4
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 1
+            "2|0": 3,
+            "0|0": 2
         },
         "activities": {
-            "Other": 3
+            "Other": 5
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 3,
+            "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 4
         }
     }
 }
