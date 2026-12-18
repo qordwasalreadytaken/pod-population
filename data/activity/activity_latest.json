@@ -1,15 +1,15 @@
 {
-    "timestamp": "2026-12-18T07:18:00+00:00",
+    "timestamp": "2026-12-18T07:33:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 1,
+        "1": 1
     },
     "mode": {
-        "1": 1,
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 1
+        "2|0": 1,
+        "1|0": 1
     },
     "activities": [
         {
@@ -19,27 +19,27 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
+            "name": "what do u need",
             "count": 1
         },
         {
-            "name": "what do u need",
+            "name": "shweta",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
-        },
-        {
             "normalized": "what do u need",
             "count": 2,
             "examples": [
                 "what do u need"
+            ]
+        },
+        {
+            "normalized": "shweta",
+            "count": 2,
+            "examples": [
+                "shweta"
             ]
         }
     ],
@@ -53,8 +53,8 @@
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|1": 1,
-            "2|0": 1
+            "2|0": 1,
+            "1|0": 1
         },
         "activities": {
             "Other": 2
@@ -62,7 +62,7 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|1": 1
+            "1|0": 1
         },
         "activities": {
             "Other": 1
