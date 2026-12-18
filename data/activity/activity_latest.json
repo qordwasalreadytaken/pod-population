@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-18T19:31:00+00:00",
+    "timestamp": "2026-12-18T19:46:00+00:00",
     "difficulty": {
         "1": 1,
         "2": 2
@@ -15,11 +15,7 @@
     "activities": [
         {
             "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Trade",
@@ -32,7 +28,7 @@
             "count": 1
         },
         {
-            "name": "asd",
+            "name": "gfgkej",
             "count": 1
         },
         {
@@ -47,16 +43,16 @@
             "examples": [
                 "qwerea"
             ]
+        },
+        {
+            "normalized": "gfgkej",
+            "count": 2,
+            "examples": [
+                "gfgkej"
+            ]
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ],
         "Trade": [
             {
                 "name": "n nosferatu",
@@ -68,9 +64,9 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 6.67,
+        "average_name_length": 7.67,
         "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -78,13 +74,17 @@
             "2|0": 2
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|1": 1,
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 2
+        }
     }
 }
