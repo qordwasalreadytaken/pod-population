@@ -1,40 +1,27 @@
 {
-    "timestamp": "2026-12-18T02:46:00+00:00",
+    "timestamp": "2026-12-18T03:03:00+00:00",
     "difficulty": {
-        "1": 2
+        "1": 1
     },
     "mode": {
-        "1": 1,
         "0": 1
     },
     "difficulty_mode": {
-        "1|1": 1,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "hardqord",
-            "count": 1
-        },
         {
             "name": "ukr",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "hardqord",
-            "count": 2,
-            "examples": [
-                "hardqord"
-            ]
-        },
         {
             "normalized": "ukr",
             "count": 2,
@@ -45,19 +32,18 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 5.5,
-        "unique_game_names": 2,
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 3.0,
+        "unique_game_names": 1,
         "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|1": 1,
             "1|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
