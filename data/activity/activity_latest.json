@@ -1,15 +1,16 @@
 {
-    "timestamp": "2026-12-18T18:03:00+00:00",
+    "timestamp": "2026-12-18T18:18:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 1
+        "1": 1,
+        "2": 1
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "0|0": 1
+        "1|1": 1,
+        "2|0": 1
     },
     "activities": [
         {
@@ -19,27 +20,27 @@
     ],
     "top_games": [
         {
-            "name": "fwefw",
+            "name": "qwerea",
             "count": 1
         },
         {
-            "name": "shweta",
+            "name": "n170ed impaler",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "fwefw",
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "fwefw"
+                "qwerea"
             ]
         },
         {
-            "normalized": "shweta",
+            "normalized": "n#ed impaler",
             "count": 2,
             "examples": [
-                "shweta"
+                "n170ed impaler"
             ]
         }
     ],
@@ -47,14 +48,14 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 5.5,
+        "average_name_length": 10.0,
         "unique_game_names": 2,
-        "unique_game_starts": 1
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "1|1": 1,
+            "2|0": 1
         },
         "activities": {
             "Other": 2
@@ -62,10 +63,11 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
+            "1|1": 1,
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 2
         }
     }
 }
