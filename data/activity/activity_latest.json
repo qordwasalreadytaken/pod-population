@@ -1,64 +1,68 @@
 {
-    "timestamp": "2026-12-18T00:08:00+00:00",
+    "timestamp": "2026-12-18T00:33:00+00:00",
     "difficulty": {
-        "1": 2
+        "1": 4
     },
     "mode": {
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
-        "1|0": 2
+        "1|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         }
     ],
     "top_games": [
         {
-            "name": "n170ed impaler",
-            "count": 1
+            "name": "ukr",
+            "count": 3
         },
         {
-            "name": "ukr",
+            "name": "n170ed impaler",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "ukr",
+            "count": 6,
+            "examples": [
+                "ukr"
+            ]
+        },
         {
             "normalized": "n#ed impaler",
             "count": 2,
             "examples": [
                 "n170ed impaler"
             ]
-        },
-        {
-            "normalized": "ukr",
-            "count": 2,
-            "examples": [
-                "ukr"
-            ]
         }
     ],
     "classified_games": {},
     "interesting": {
         "unique_names": 2,
-        "public_games": 2,
+        "public_games": 4,
         "average_name_length": 8.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_names": 4,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|0": 2
+            "1|0": 4
         },
         "activities": {
-            "Other": 2
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|0": 3
+        },
+        "activities": {
+            "Other": 3
+        }
     }
 }
