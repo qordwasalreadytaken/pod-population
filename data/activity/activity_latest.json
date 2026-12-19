@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-19T01:02:00+00:00",
+    "timestamp": "2026-12-19T01:17:00+00:00",
     "difficulty": {
         "2": 3
     },
@@ -18,36 +18,25 @@
     "top_games": [
         {
             "name": "fewf",
-            "count": 2
-        },
-        {
-            "name": "need keys",
-            "count": 1
+            "count": 3
         }
     ],
     "unknown_games": [
         {
             "normalized": "fewf",
-            "count": 4,
+            "count": 6,
             "examples": [
                 "fewf"
-            ]
-        },
-        {
-            "normalized": "need keys",
-            "count": 2,
-            "examples": [
-                "need keys"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
+        "unique_names": 1,
         "public_games": 3,
-        "average_name_length": 6.5,
+        "average_name_length": 4.0,
         "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -59,10 +48,10 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 3
         },
         "activities": {
-            "Other": 2
+            "Other": 3
         }
     }
 }
