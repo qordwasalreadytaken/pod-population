@@ -1,17 +1,24 @@
 {
-    "timestamp": "2026-12-19T21:46:00+00:00",
+    "timestamp": "2026-12-19T22:02:00+00:00",
     "difficulty": {
+        "1": 2,
         "2": 1,
         "0": 1
     },
     "mode": {
+        "1": 2,
         "0": 2
     },
     "difficulty_mode": {
+        "1|1": 2,
         "2|0": 1,
         "0|0": 1
     },
     "activities": [
+        {
+            "name": "Other",
+            "count": 2
+        },
         {
             "name": "Trade",
             "count": 1
@@ -23,6 +30,10 @@
     ],
     "top_games": [
         {
+            "name": "qwerea",
+            "count": 2
+        },
+        {
             "name": "n skinofflayed",
             "count": 1
         },
@@ -31,7 +42,15 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "qwerea",
+            "count": 4,
+            "examples": [
+                "qwerea"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -49,24 +68,32 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 12.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 10.33,
+        "unique_game_names": 4,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "1|1": 2,
             "2|0": 1,
             "0|0": 1
         },
         "activities": {
+            "Other": 2,
             "Trade": 1,
             "Leveling": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|1": 2,
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 2,
+            "Leveling": 1
+        }
     }
 }
