@@ -1,26 +1,30 @@
 {
-    "timestamp": "2026-12-19T02:46:00+00:00",
+    "timestamp": "2026-12-19T03:03:00+00:00",
     "difficulty": {
         "1": 1,
-        "2": 1
+        "2": 2
     },
     "mode": {
         "1": 1,
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
         "1|1": 1,
-        "2|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "meh 8",
+            "count": 1
+        },
+        {
+            "name": "jhb",
             "count": 1
         },
         {
@@ -37,6 +41,13 @@
             ]
         },
         {
+            "normalized": "jhb",
+            "count": 2,
+            "examples": [
+                "jhb"
+            ]
+        },
+        {
             "normalized": "what do u need",
             "count": 2,
             "examples": [
@@ -46,23 +57,27 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "1|1": 1,
-            "2|0": 1
+            "2|0": 2
         },
         "activities": {
-            "Other": 2
+            "Other": 3
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
