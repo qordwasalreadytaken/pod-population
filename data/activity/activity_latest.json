@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-19T16:46:00+00:00",
+    "timestamp": "2026-12-19T17:02:00+00:00",
     "difficulty": {
         "2": 2,
-        "1": 4
+        "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 5
+        "0": 2
     },
     "difficulty_mode": {
         "2|1": 1,
         "2|0": 1,
-        "1|0": 4
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 5
+            "count": 2
         },
         {
             "name": "Trade",
@@ -24,10 +24,6 @@
         }
     ],
     "top_games": [
-        {
-            "name": "shweta",
-            "count": 3
-        },
         {
             "name": "h",
             "count": 1
@@ -37,18 +33,11 @@
             "count": 1
         },
         {
-            "name": "12",
+            "name": "shweta",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "shweta",
-            "count": 6,
-            "examples": [
-                "shweta"
-            ]
-        },
         {
             "normalized": "h",
             "count": 2,
@@ -57,10 +46,10 @@
             ]
         },
         {
-            "normalized": "#",
+            "normalized": "shweta",
             "count": 2,
             "examples": [
-                "12"
+                "shweta"
             ]
         }
     ],
@@ -74,30 +63,25 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 6,
-        "average_name_length": 6.0,
-        "unique_game_names": 6,
-        "unique_game_starts": 3
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|1": 1,
             "2|0": 1,
-            "1|0": 4
+            "1|0": 1
         },
         "activities": {
-            "Other": 5,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|1": 1,
-            "1|0": 2
-        },
-        "activities": {
-            "Other": 3
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
