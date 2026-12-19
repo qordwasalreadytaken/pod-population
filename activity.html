@@ -26,7 +26,8 @@
       </nav>
       <div class="intro">
         <h2>Activity overview</h2>
-        <p>This is derived from data for KNOWN public games, not ALL public games. Snapshots are scheduled to run every 15 minutes but the scheduler has been found to be unreliable.</p>
+        <p>This page uses the <a href="https://beta.pathofdiablo.com/public-games">public games list</a> to see what games are visible and guess what players may be doing, based on game names.</p>
+        <p>We take a <strong>snapshot</strong>&mdash;a record of the available data&mdash;about every 15 minutes, though checks can be delayed or missed. A snapshot may miss some public games, so these results represent just the games we've seen and not all games created.</p>
       </div>
       <div id="rightNowSummary" class="summary"></div>
       <h2 class="section-break"><span>Snapshot History</span></h2>
@@ -42,16 +43,19 @@
       <div class="basis-panel">
         <div class="basis-header">
           <div>
-            <h2>Choose your perspective</h2>
-            <p>See what people are making, or what was visible over time.</p>
+            <h2>How to count games</h2>
+            <p>Choose how to count games in the selected time range.</p>
           </div>
-          <div class="basis-buttons" role="group" aria-label="Range breakdown basis">
-            <button type="button" class="basis-btn active" data-basis="unique" aria-pressed="true">Estimated unique games</button>
-            <button type="button" class="basis-btn" data-basis="observations" aria-pressed="false">Snapshot observations</button>
+          <div class="basis-buttons" role="group" aria-label="How to count games">
+            <button type="button" class="basis-btn active" data-basis="unique" aria-pressed="true">Unique Games (est.)</button>
+            <button type="button" class="basis-btn" data-basis="observations" aria-pressed="false">All Games Seen</button>
           </div>
         </div>
         <p id="basisDescription" class="basis-description" aria-live="polite"></p>
-        <p class="muted basis-note">Estimated games count each exact, non-empty game name once across consecutive snapshots. If a name disappears and later returns, it is counted again. Games without a name are excluded. Difficulty, mode and activity are based on the game's first appearance within the selected range. Missing snapshots and reused game names can affect the estimate.</p>
+        <details class="muted basis-note">
+          <summary>How the estimate works</summary>
+          <p>We count each exact game name once while it appears in consecutive snapshots. If the name disappears and later returns, we count it again. Difficulty, mode and activity are taken from the game's first appearance in the selected range. Missed snapshots and reused names can affect the estimate.</p>
+        </details>
       </div>
       <div class="activity-grid">
         <section class="panel">
@@ -63,7 +67,7 @@
           <div id="mode"></div>
         </section>
         <section class="panel">
-          <h2>Difficulty by Mode (Range)</h2>
+          <h2>Difficulty by Mode (Softcore vs Hardcore)</h2>
           <div id="difficultyMode"></div>
         </section>
         <section class="panel">

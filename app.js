@@ -281,48 +281,43 @@ function buildChartData(data) {
 
 }
 
-function calculateRollingStats(data) {
+function calculateRollingStats(data, now = Date.now()) {
 
-    const latest = data.at(-1);
+    const week = data.filter(d => {
+        const timestamp = new Date(d.timestamp).getTime();
+        return timestamp >= now - 7 * 86400000 && timestamp <= now;
+    });
 
-    const newest = new Date(latest.timestamp).getTime();
-
-    const week = data.filter(d =>
-
-        newest - new Date(d.timestamp).getTime()
-        <= 7 * 86400000
-
-    );
+    const metricAverage = key => {
+        const values = week.map(d => d.metrics[key]).filter(Number.isFinite);
+        return values.length ? average(values) : null;
+    };
 
     return {
 
-        latest,
+        snapshotCount: week.length,
 
-        sevenDayPublicOcc: average(
-
-            week.map(d =>
-                d.metrics.avg_public_players_per_game
-            )
-
-        ),
-
-        sevenDayPrivateOcc: average(
-
-            week.map(d =>
-                d.metrics.avg_private_players_per_game_est
-            )
-
-        ),
-
-        sevenDayIntrovert: average(
-
-            week.map(d =>
-                d.metrics.introvert_index
-            )
-
-        )
+        sevenDayPublicOcc: metricAverage("avg_public_players_per_game"),
+        sevenDayPrivateOcc: metricAverage("avg_private_players_per_game_est"),
+        sevenDayIntrovert: metricAverage("introvert_index")
 
     };
+
+}
+
+function renderRollingSummary(data) {
+
+    const rolling = calculateRollingStats(data);
+    const content = rolling.snapshotCount
+        ? `<p>Based on ${rolling.snapshotCount} snapshots from the last 7 days, independent of the selected history range.</p>
+           <p>Public: ${formatNumber(rolling.sevenDayPublicOcc, 2)} players/game<br>
+           Private (estimated): ${formatNumber(rolling.sevenDayPrivateOcc, 2)} players/game<br>
+           Introvert Index: ${formatPercent(rolling.sevenDayIntrovert, 0)}</p>
+           <p>The Introvert Index is the share of server players not counted in the captured public games, not a measure of solo play.</p>`
+        : "<p>No snapshots are available from the last 7 days.</p>";
+
+    document.getElementById("rollingSummary").innerHTML =
+        `<h2>Last 7 Days: Snapshot Averages</h2>${content}`;
 
 }
 
@@ -374,6 +369,8 @@ function updateStatus(data) {
 
 function redrawDashboard() {
 
+    renderRollingSummary(allData);
+
     if (!currentData.length) {
         destroyCharts();
         document.getElementById("summary").innerHTML =
@@ -388,16 +385,12 @@ function redrawDashboard() {
 
     renderCharts(chartData);
 
-    const rolling =
-        calculateRollingStats(currentData);
-
     renderSummary(
-        rolling.latest,
-        currentData,
-        rolling
+        currentData.at(-1),
+        currentData
     );
 
-    renderRightNow(rolling.latest);
+    renderRightNow(currentData.at(-1));
 
     updateStatus(currentData);
 
@@ -522,7 +515,7 @@ function renderCharts(chartData) {
 
 }
 
-function renderSummary(latest, data, rolling) {
+function renderSummary(latest, data) {
 
     const metrics = latest.metrics;
     const timeSummary = calculateTimeSummary(data);
@@ -566,9 +559,9 @@ function renderSummary(latest, data, rolling) {
 
         <p>
 
-            Introvert Index
+            Introvert Index (not seen in public games)
             <span class="help"
-                title="Estimated percentage of online players in private or solo games.">
+                title="Percentage of server players not counted in the captured public games. This is not a measure of solo play.">
                 ⓘ 
             </span>
             <strong>
@@ -576,31 +569,6 @@ function renderSummary(latest, data, rolling) {
             ${formatPercent(metrics.introvert_index, 0)}
 
             </strong>
-
-        </p>
-
-        <hr>
-
-        <p>
-
-            <strong>Rolling 7-Day Average</strong>
-
-        </p>
-
-        <p>
-
-            Public:
-            ${formatNumber(rolling.sevenDayPublicOcc, 2)} players/game
-
-            <br>
-
-            Private:
-            ${formatNumber(rolling.sevenDayPrivateOcc, 2)} players/game
-
-            <br>
-
-            Introvert:
-            ${formatPercent(rolling.sevenDayIntrovert, 0)}
 
         </p>
 

@@ -99,7 +99,20 @@ test("summary labels the chosen basis and uses each breakdown's denominator", ()
     const snapshots = [snapshot(1, 1)];
     const stats = context.aggregateInteresting(snapshots);
     context.renderSnapshotSummary(snapshots, [{ name: "Cows", count: 1 }], { 0: 2 }, { 1: 2 }, stats, "observations");
-    assert.match(elements.snapshotSummary.innerHTML, /Snapshot observations/);
-    assert.match(elements.snapshotSummary.innerHTML, /100% of snapshot observations/);
+    assert.match(elements.snapshotSummary.innerHTML, /Game Appearances/);
+    assert.match(elements.snapshotSummary.innerHTML, /100% of game appearances/);
     assert.doesNotMatch(elements.snapshotSummary.innerHTML, /200%/);
+});
+
+test("counting descriptions explain each choice even without snapshots", () => {
+    vm.runInContext(`
+        currentSnapshots = [];
+        renderDifficultyModeTimeline = () => {};
+        closeDifficultyModeModal = () => {};
+        currentBasis = "unique";
+        redraw();
+    `, context);
+    assert.match(elements.basisDescription.textContent, /three snapshots in a row counts as one estimated game/);
+    vm.runInContext('currentBasis = "observations"; redraw();', context);
+    assert.match(elements.basisDescription.textContent, /three snapshots counts as three appearances/);
 });

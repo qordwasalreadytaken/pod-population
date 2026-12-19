@@ -320,8 +320,8 @@ function redraw() {
 
     document.getElementById("basisDescription").textContent =
         currentBasis === "unique"
-            ? "Estimated unique games: each game is counted once per continuous appearance across captured snapshots."
-            : "Snapshot observations: each captured appearance is counted, giving games present in more snapshots greater weight.";
+            ? "Ignoring Duplicates: A game seen in three snapshots in a row counts as one estimated game."
+            : "Including Duplicates: A game seen in three snapshots counts as three games seen.";
     if (!currentSnapshots.length) {
         timestamp.textContent = "No data found for selected range.";
         document.getElementById("rangeStatus").textContent = "";
@@ -361,7 +361,7 @@ function redraw() {
         renderCounts("mode", mode);
         renderDifficultyMode(difficultyMode, currentBasis);
     } else {
-        const message = "Estimated game breakdowns are unavailable for this range. Select snapshot observations or regenerate the activity data.";
+        const message = "Estimated game breakdowns are unavailable for this range. Select All Games Seen or regenerate the activity data.";
         document.getElementById("snapshotSummary").textContent = message;
         ["activities", "difficulty", "mode", "difficultyMode"].forEach(id => {
             document.getElementById(id).textContent = message;
@@ -814,7 +814,7 @@ function renderDifficultyMode(values, basis) {
     html += `
         </div>
         <div class="dist-note">
-            Percentages are across ${basis === "unique" ? "estimated games" : "snapshot observations"} with known difficulty and mode.
+            Percentages are across ${basis === "unique" ? "estimated games" : "All Games Seen"} with known difficulty and mode.
         </div>
     `;
 
@@ -856,7 +856,7 @@ function renderSnapshotSummary(snapshots, activities, difficulty, mode, interest
 
     const totalDifficulty = Object.values(difficulty).reduce((sum, count) => sum + count, 0);
     const totalMode = Object.values(mode).reduce((sum, count) => sum + count, 0);
-    const unit = basis === "unique" ? "estimated games" : "snapshot observations";
+    const unit = basis === "unique" ? "estimated games" : "All Games Seen";
     const spanHours =
         (
             new Date(snapshots.at(-1).timestamp) -
@@ -865,7 +865,7 @@ function renderSnapshotSummary(snapshots, activities, difficulty, mode, interest
 
     document.getElementById("snapshotSummary").innerHTML = `
         <div class="snapshot-line">
-            <b>${basis === "unique" ? "Estimated unique games" : "Snapshot observations"}</b>:
+            <b>${basis === "unique" ? "Unique Games (est.)" : "All Games Seen"}</b>:
             ${topActivity ? `<b>${topActivity.name}</b> is the most common activity (${(topActivity.count / totalActivities * 100).toFixed(0)}%)` : "No classifiable activities in this range."}
             ${topDifficulty ? `&nbsp;&nbsp;•&nbsp;&nbsp; <b>${difficultyNames[topDifficulty[0]] ?? "Unknown"}</b> accounts for ${(topDifficulty[1] / totalDifficulty * 100).toFixed(0)}% of ${unit}` : ""}
         </div>
