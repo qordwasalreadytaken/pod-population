@@ -1,21 +1,32 @@
 {
-    "timestamp": "2026-12-19T12:46:00+00:00",
+    "timestamp": "2026-12-19T13:02:00+00:00",
     "difficulty": {
-        "2": 1
+        "1": 1,
+        "2": 2
     },
     "mode": {
-        "0": 1
+        "1": 1,
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1
+        "1|1": 1,
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
+        {
+            "name": "qwerea",
+            "count": 1
+        },
+        {
+            "name": "1131411",
+            "count": 1
+        },
         {
             "name": "11313",
             "count": 1
@@ -24,34 +35,44 @@
     "unknown_games": [
         {
             "normalized": "#",
+            "count": 4,
+            "examples": [
+                "11313",
+                "1131411"
+            ]
+        },
+        {
+            "normalized": "qwerea",
             "count": 2,
             "examples": [
-                "11313"
+                "qwerea"
             ]
         }
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 5.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 1
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "1|1": 1,
+            "2|0": 2
         },
         "activities": {
-            "Other": 1
+            "Other": 3
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
+            "1|1": 1,
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 2
         }
     }
 }
