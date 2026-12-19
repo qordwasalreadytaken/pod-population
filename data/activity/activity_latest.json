@@ -1,25 +1,79 @@
 {
-    "timestamp": "2026-12-19T07:46:00+00:00",
-    "difficulty": {},
-    "mode": {},
-    "difficulty_mode": {},
-    "activities": [],
-    "top_games": [],
-    "unknown_games": [],
-    "classified_games": {},
+    "timestamp": "2026-12-19T08:03:00+00:00",
+    "difficulty": {
+        "2": 1,
+        "1": 1
+    },
+    "mode": {
+        "0": 2
+    },
+    "difficulty_mode": {
+        "2|0": 1,
+        "1|0": 1
+    },
+    "activities": [
+        {
+            "name": "Chaos",
+            "count": 1
+        },
+        {
+            "name": "Other",
+            "count": 1
+        }
+    ],
+    "top_games": [
+        {
+            "name": "chaos",
+            "count": 1
+        },
+        {
+            "name": "ukr",
+            "count": 1
+        }
+    ],
+    "unknown_games": [
+        {
+            "normalized": "ukr",
+            "count": 2,
+            "examples": [
+                "ukr"
+            ]
+        }
+    ],
+    "classified_games": {
+        "Chaos": [
+            {
+                "name": "chaos",
+                "matched": "chaos",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 0,
-        "public_games": 0,
-        "average_name_length": 0.0,
-        "unique_game_names": 0,
-        "unique_game_starts": 0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 4.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "1|0": 1
+        },
+        "activities": {
+            "Chaos": 1,
+            "Other": 1
+        }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "1|0": 1
+        },
+        "activities": {
+            "Chaos": 1,
+            "Other": 1
+        }
     }
 }
