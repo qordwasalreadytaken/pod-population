@@ -1,16 +1,16 @@
 {
-    "timestamp": "2026-12-19T22:02:00+00:00",
+    "timestamp": "2026-12-19T22:16:00+00:00",
     "difficulty": {
-        "1": 2,
+        "1": 1,
         "2": 1,
         "0": 1
     },
     "mode": {
-        "1": 2,
+        "1": 1,
         "0": 2
     },
     "difficulty_mode": {
-        "1|1": 2,
+        "1|1": 1,
         "2|0": 1,
         "0|0": 1
     },
@@ -22,32 +22,35 @@
         {
             "name": "Trade",
             "count": 1
-        },
-        {
-            "name": "Leveling",
-            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "qwerea",
-            "count": 2
+            "count": 1
         },
         {
             "name": "n skinofflayed",
             "count": 1
         },
         {
-            "name": "act 1 start",
+            "name": "54s",
             "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "qwerea",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "qwerea"
+            ]
+        },
+        {
+            "normalized": "#s",
+            "count": 2,
+            "examples": [
+                "54s"
             ]
         }
     ],
@@ -58,42 +61,34 @@
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Leveling": [
-            {
-                "name": "act 1 start",
-                "matched": "start",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
-        "average_name_length": 10.33,
-        "unique_game_names": 4,
-        "unique_game_starts": 3
+        "public_games": 3,
+        "average_name_length": 7.67,
+        "unique_game_names": 3,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|1": 2,
+            "1|1": 1,
             "2|0": 1,
             "0|0": 1
         },
         "activities": {
             "Other": 2,
-            "Trade": 1,
-            "Leveling": 1
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|1": 2,
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 2,
-            "Leveling": 1
+            "Trade": 1,
+            "Other": 1
         }
     }
 }
