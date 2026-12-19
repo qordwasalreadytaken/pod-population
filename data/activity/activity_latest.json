@@ -1,71 +1,22 @@
 {
-    "timestamp": "2026-12-19T10:02:00+00:00",
-    "difficulty": {
-        "1": 1,
-        "2": 1
-    },
-    "mode": {
-        "1": 1,
-        "0": 1
-    },
-    "difficulty_mode": {
-        "1|1": 1,
-        "2|0": 1
-    },
-    "activities": [
-        {
-            "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
-        }
-    ],
-    "top_games": [
-        {
-            "name": "qwerea",
-            "count": 1
-        },
-        {
-            "name": "asdasdg",
-            "count": 1
-        }
-    ],
-    "unknown_games": [
-        {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
-        }
-    ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asdasdg",
-                "matched": "asd",
-                "count": 1
-            }
-        ]
-    },
+    "timestamp": "2026-12-19T10:16:00+00:00",
+    "difficulty": {},
+    "mode": {},
+    "difficulty_mode": {},
+    "activities": [],
+    "top_games": [],
+    "unknown_games": [],
+    "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 6.5,
-        "unique_game_names": 2,
+        "unique_names": 0,
+        "public_games": 0,
+        "average_name_length": 0.0,
+        "unique_game_names": 0,
         "unique_game_starts": 0
     },
     "unique_game_breakdown": {
-        "difficulty_mode": {
-            "1|1": 1,
-            "2|0": 1
-        },
-        "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {},
