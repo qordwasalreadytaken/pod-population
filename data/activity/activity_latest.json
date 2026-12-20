@@ -1,29 +1,43 @@
 {
-    "timestamp": "2026-12-20T06:22:00+00:00",
+    "timestamp": "2026-12-20T06:35:00+00:00",
     "difficulty": {
         "2": 2,
-        "0": 1
+        "1": 1,
+        "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
         "2|0": 2,
-        "0|0": 1
+        "1|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
             "count": 3
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "kk",
+            "name": "31231",
             "count": 1
         },
         {
             "name": "what do u need",
+            "count": 1
+        },
+        {
+            "name": "312313",
+            "count": 1
+        },
+        {
+            "name": "brtrb",
             "count": 1
         },
         {
@@ -33,17 +47,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "kk",
-            "count": 2,
-            "examples": [
-                "kk"
-            ]
-        },
-        {
             "normalized": "what do u need",
             "count": 2,
             "examples": [
                 "what do u need"
+            ]
+        },
+        {
+            "normalized": "brtrb",
+            "count": 2,
+            "examples": [
+                "brtrb"
             ]
         },
         {
@@ -54,28 +68,46 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "31231",
+                "matched": "123",
+                "count": 1
+            },
+            {
+                "name": "312313",
+                "matched": "123",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 6.33,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 6.6,
+        "unique_game_names": 5,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "0|0": 1
+            "1|0": 1,
+            "0|0": 2
         },
         "activities": {
+            "Misc. Public MF Runs": 2,
             "Other": 3
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 1,
+            "1|0": 1,
+            "0|0": 1
         },
         "activities": {
+            "Misc. Public MF Runs": 2,
             "Other": 1
         }
     }
