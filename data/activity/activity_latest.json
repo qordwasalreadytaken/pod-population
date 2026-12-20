@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20T04:32:00+00:00",
+    "timestamp": "2026-12-20T04:46:00+00:00",
     "difficulty": {
         "2": 2,
         "0": 1
@@ -14,16 +14,12 @@
     "activities": [
         {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 3
         }
     ],
     "top_games": [
         {
-            "name": "4134123",
+            "name": "13412",
             "count": 1
         },
         {
@@ -31,11 +27,18 @@
             "count": 1
         },
         {
-            "name": "4tt",
+            "name": "545h",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "13412"
+            ]
+        },
         {
             "normalized": "what do u need",
             "count": 2,
@@ -44,28 +47,20 @@
             ]
         },
         {
-            "normalized": "#tt",
+            "normalized": "#h",
             "count": 2,
             "examples": [
-                "4tt"
+                "545h"
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "4134123",
-                "matched": "123",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.0,
+        "average_name_length": 7.67,
         "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -73,16 +68,16 @@
             "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Other": 2
+            "Other": 3
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Other": 2
         }
     }
 }
