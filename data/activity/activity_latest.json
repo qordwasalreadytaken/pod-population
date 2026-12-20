@@ -1,17 +1,14 @@
 {
-    "timestamp": "2026-12-20T20:46:00+00:00",
+    "timestamp": "2026-12-20T21:03:00+00:00",
     "difficulty": {
-        "1": 1,
-        "2": 3,
+        "2": 4,
         "0": 2
     },
     "mode": {
-        "1": 1,
-        "0": 5
+        "0": 6
     },
     "difficulty_mode": {
-        "1|1": 1,
-        "2|0": 3,
+        "2|0": 4,
         "0|0": 2
     },
     "activities": [
@@ -30,12 +27,8 @@
     ],
     "top_games": [
         {
-            "name": "qwerea",
-            "count": 1
-        },
-        {
             "name": "ukr",
-            "count": 1
+            "count": 2
         },
         {
             "name": "n skinofflayed",
@@ -56,15 +49,8 @@
     ],
     "unknown_games": [
         {
-            "normalized": "qwerea",
-            "count": 2,
-            "examples": [
-                "qwerea"
-            ]
-        },
-        {
             "normalized": "ukr",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "ukr"
             ]
@@ -101,16 +87,15 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
+        "unique_names": 5,
         "public_games": 6,
-        "average_name_length": 7.5,
+        "average_name_length": 7.8,
         "unique_game_names": 6,
         "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|1": 1,
-            "2|0": 3,
+            "2|0": 4,
             "0|0": 2
         },
         "activities": {
@@ -121,8 +106,7 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|1": 1,
-            "2|0": 1
+            "2|0": 2
         },
         "activities": {
             "Other": 2
