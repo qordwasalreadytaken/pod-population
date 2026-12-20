@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20T11:16:00+00:00",
+    "timestamp": "2026-12-20T11:31:00+00:00",
     "difficulty": {
         "2": 3,
         "1": 1
@@ -78,7 +78,7 @@
         "public_games": 4,
         "average_name_length": 6.25,
         "unique_game_names": 4,
-        "unique_game_starts": 1
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -92,11 +92,7 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 1
-        },
-        "activities": {
-            "Misc. Public MF Runs": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
