@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-20T01:16:00+00:00",
+    "timestamp": "2026-12-20T01:32:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 3,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 3,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -27,11 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "sdf",
-            "count": 2
+            "name": "2341234",
+            "count": 1
         },
         {
-            "name": "2341234",
+            "name": "sdf",
             "count": 1
         },
         {
@@ -46,7 +46,7 @@
     "unknown_games": [
         {
             "normalized": "sdf",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "sdf"
             ]
@@ -77,28 +77,24 @@
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 5,
+        "public_games": 4,
         "average_name_length": 6.75,
-        "unique_game_names": 5,
-        "unique_game_starts": 2
+        "unique_game_names": 4,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
+            "2|0": 3,
             "0|0": 1
         },
         "activities": {
-            "Other": 3,
             "Misc. Public MF Runs": 1,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 2
-        },
-        "activities": {
-            "Other": 2
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
