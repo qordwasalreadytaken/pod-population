@@ -1,42 +1,43 @@
 {
-    "timestamp": "2026-12-20T17:19:00+00:00",
+    "timestamp": "2026-12-20T17:32:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 1
+        "0": 1,
+        "2": 1
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "0|0": 1
+        "0|1": 1,
+        "2|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
+            "name": "wikid klownz",
             "count": 1
         },
         {
-            "name": "fwefwe",
+            "name": "n skinofflayed",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "fwefwe",
+            "normalized": "wikid klownz",
             "count": 2,
             "examples": [
-                "fwefwe"
+                "wikid klownz"
             ]
         }
     ],
@@ -52,22 +53,26 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 10.0,
+        "average_name_length": 13.0,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "0|1": 1,
+            "2|0": 1
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1
+            "Other": 1,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|1": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
