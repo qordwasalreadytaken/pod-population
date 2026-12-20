@@ -1,27 +1,33 @@
 {
-    "timestamp": "2026-12-20T23:31:00+00:00",
+    "timestamp": "2026-12-20T23:47:00+00:00",
     "difficulty": {
+        "2": 1,
         "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
+        "2|0": 1,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "doing quests 3",
+            "count": 1
+        },
         {
             "name": "n skinofflayed",
             "count": 1
@@ -32,6 +38,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "doing quests #",
+            "count": 2,
+            "examples": [
+                "doing quests 3"
+            ]
+        },
         {
             "normalized": "yjytjj",
             "count": 2,
@@ -50,24 +63,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 10.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 11.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "2|0": 1,
             "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1
+            "Other": 2,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
