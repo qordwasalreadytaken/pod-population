@@ -1,20 +1,26 @@
 {
-    "timestamp": "2026-12-20T21:46:00+00:00",
+    "timestamp": "2026-12-20T22:05:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 3
+        "0": 5,
+        "2": 4
     },
     "mode": {
-        "0": 6
+        "1": 1,
+        "0": 8
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 3
+        "0|1": 1,
+        "2|0": 4,
+        "0|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 5
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 2
         },
         {
             "name": "Trade",
@@ -23,15 +29,19 @@
         {
             "name": "Leveling",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "ukr",
+            "count": 2
+        },
+        {
+            "name": "gord",
+            "count": 2
+        },
+        {
+            "name": "wikid klownz",
             "count": 1
         },
         {
@@ -49,18 +59,21 @@
         {
             "name": "efvfe",
             "count": 1
-        },
-        {
-            "name": "gord",
-            "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "ukr",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "ukr"
+            ]
+        },
+        {
+            "normalized": "wikid klownz",
+            "count": 2,
+            "examples": [
+                "wikid klownz"
             ]
         },
         {
@@ -86,47 +99,50 @@
                 "count": 1
             }
         ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 2
+            }
+        ],
         "Leveling": [
             {
                 "name": "act 3",
                 "matched": "act",
                 "count": 1
             }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
-                "count": 1
-            }
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 7.5,
-        "unique_game_names": 6,
-        "unique_game_starts": 2
+        "unique_names": 7,
+        "public_games": 9,
+        "average_name_length": 8.14,
+        "unique_game_names": 9,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
-            "0|0": 3
+            "0|1": 1,
+            "2|0": 4,
+            "0|0": 4
         },
         "activities": {
-            "Other": 3,
+            "Other": 5,
             "Trade": 1,
-            "Leveling": 1,
-            "Misc. Public MF Runs": 1
+            "Misc. Public MF Runs": 2,
+            "Leveling": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "0|1": 1,
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Trade": 1
+            "Other": 2,
+            "Misc. Public MF Runs": 1
         }
     }
 }
