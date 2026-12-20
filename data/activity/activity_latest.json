@@ -1,29 +1,33 @@
 {
-    "timestamp": "2026-12-20T10:31:00+00:00",
+    "timestamp": "2026-12-20T10:46:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 2,
         "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|0": 2,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 2
         },
         {
-            "name": "Other",
-            "count": 1
+            "name": "Trade",
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "t",
+            "count": 1
+        },
         {
             "name": "n soj",
             "count": 1
@@ -38,6 +42,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "t",
+            "count": 2,
+            "examples": [
+                "t"
+            ]
+        },
         {
             "normalized": "dfssfd",
             "count": 2,
@@ -61,26 +72,26 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.33,
-        "unique_game_names": 3,
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 6.5,
+        "unique_game_names": 4,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|0": 2,
             "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Trade": 2,
-            "Other": 1
+            "Other": 2,
+            "Trade": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
             "Other": 1
