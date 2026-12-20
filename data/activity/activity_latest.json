@@ -1,14 +1,14 @@
 {
-    "timestamp": "2026-12-20T23:03:00+00:00",
+    "timestamp": "2026-12-20T23:17:00+00:00",
     "difficulty": {
-        "2": 1,
+        "1": 1,
         "0": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
@@ -54,11 +54,11 @@
         "public_games": 2,
         "average_name_length": 10.0,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "1|0": 1,
             "0|0": 1
         },
         "activities": {
@@ -67,7 +67,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|0": 1
+        },
+        "activities": {
+            "Trade": 1
+        }
     }
 }
