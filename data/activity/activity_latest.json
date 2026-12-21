@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-21T12:46:00+00:00",
+    "timestamp": "2026-12-21T13:03:00+00:00",
     "difficulty": {
         "2": 1,
         "0": 1
@@ -17,7 +17,7 @@
             "count": 1
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 1
         }
     ],
@@ -27,11 +27,19 @@
             "count": 1
         },
         {
-            "name": "dsasda",
+            "name": "lkjhg",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "lkjhg",
+            "count": 2,
+            "examples": [
+                "lkjhg"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -39,19 +47,12 @@
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "dsasda",
-                "matched": "asd",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 10.0,
+        "average_name_length": 9.5,
         "unique_game_names": 2,
         "unique_game_starts": 1
     },
@@ -62,15 +63,15 @@
         },
         "activities": {
             "Trade": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "0|0": 1
         },
         "activities": {
-            "Trade": 1
+            "Other": 1
         }
     }
 }
