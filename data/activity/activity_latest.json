@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22T20:31:00+00:00",
+    "timestamp": "2026-12-22T20:47:00+00:00",
     "difficulty": {
         "2": 1,
         "0": 2
@@ -69,7 +69,7 @@
         "public_games": 3,
         "average_name_length": 7.0,
         "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -83,13 +83,7 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
-        },
-        "activities": {
-            "Trade": 1,
-            "Other": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
