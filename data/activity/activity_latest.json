@@ -1,20 +1,18 @@
 {
-    "timestamp": "2026-12-22T13:31:00+00:00",
+    "timestamp": "2026-12-22T13:46:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 2
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Trade",
@@ -29,10 +27,6 @@
         {
             "name": "n ias splashjwl",
             "count": 1
-        },
-        {
-            "name": "bodreto",
-            "count": 1
         }
     ],
     "unknown_games": [
@@ -41,13 +35,6 @@
             "count": 2,
             "examples": [
                 "uyto"
-            ]
-        },
-        {
-            "normalized": "bodreto",
-            "count": 2,
-            "examples": [
-                "bodreto"
             ]
         }
     ],
@@ -61,23 +48,13 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 9.5,
+        "unique_game_names": 2,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
-        "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 1
-        },
-        "activities": {
-            "Other": 2,
-            "Trade": 1
-        }
-    },
-    "unique_game_start_breakdown": {
         "difficulty_mode": {
             "2|0": 2
         },
@@ -85,5 +62,9 @@
             "Other": 1,
             "Trade": 1
         }
+    },
+    "unique_game_start_breakdown": {
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
