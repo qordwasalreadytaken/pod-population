@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-22T22:02:00+00:00",
+    "timestamp": "2026-12-22T22:16:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Other",
@@ -24,10 +24,6 @@
     "top_games": [
         {
             "name": "n sorc sintorch",
-            "count": 1
-        },
-        {
-            "name": "n high torches",
             "count": 1
         },
         {
@@ -50,37 +46,28 @@
                 "name": "n sorc sintorch",
                 "matched": "torch",
                 "count": 1
-            },
-            {
-                "name": "n high torches",
-                "matched": "torch",
-                "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 10.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 9.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Trade": 2,
+            "Trade": 1,
             "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 1
-        },
-        "activities": {
-            "Trade": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
