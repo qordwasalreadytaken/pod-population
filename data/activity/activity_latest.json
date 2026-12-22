@@ -1,20 +1,24 @@
 {
-    "timestamp": "2026-12-22T06:05:00+00:00",
+    "timestamp": "2026-12-22T06:25:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 2
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
@@ -23,7 +27,11 @@
             "count": 1
         },
         {
-            "name": "uhg",
+            "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "wdd",
             "count": 1
         }
     ],
@@ -36,37 +44,47 @@
             ]
         },
         {
-            "normalized": "uhg",
+            "normalized": "wdd",
             "count": 2,
             "examples": [
-                "uhg"
+                "wdd"
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "n skinofflayed",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 3.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 2
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.67,
+        "unique_game_names": 3,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 2,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 2,
+            "Trade": 1
         }
     }
 }
