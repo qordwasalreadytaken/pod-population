@@ -1,15 +1,15 @@
 {
-    "timestamp": "2026-12-22T15:31:00+00:00",
+    "timestamp": "2026-12-22T15:46:00+00:00",
     "difficulty": {
         "2": 2,
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 2,
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
@@ -18,7 +18,7 @@
         },
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
@@ -31,11 +31,22 @@
             "count": 1
         },
         {
+            "name": "drojeto",
+            "count": 1
+        },
+        {
             "name": "wqsdaa",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "drojeto",
+            "count": 2,
+            "examples": [
+                "drojeto"
+            ]
+        },
         {
             "normalized": "wqsdaa",
             "count": 2,
@@ -59,20 +70,20 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 11.67,
-        "unique_game_names": 3,
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 10.5,
+        "unique_game_names": 4,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "0|0": 1
+            "0|0": 2
         },
         "activities": {
             "Trade": 2,
-            "Other": 1
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
