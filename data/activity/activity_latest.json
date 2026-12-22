@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22T23:31:00+00:00",
+    "timestamp": "2026-12-22T23:46:00+00:00",
     "difficulty": {
         "2": 1
     },
@@ -11,43 +11,47 @@
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n sorc sintorch",
+            "name": "testing",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Trade": [
-            {
-                "name": "n sorc sintorch",
-                "matched": "n",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "testing",
+            "count": 2,
+            "examples": [
+                "testing"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 15.0,
+        "average_name_length": 7.0,
         "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1
         },
         "activities": {
-            "Trade": 1
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
