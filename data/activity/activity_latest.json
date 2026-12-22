@@ -1,17 +1,21 @@
 {
-    "timestamp": "2026-12-22T20:47:00+00:00",
+    "timestamp": "2026-12-22T21:02:00+00:00",
     "difficulty": {
         "2": 1,
-        "0": 2
+        "0": 3
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 1,
-        "0|0": 2
+        "0|0": 3
     },
     "activities": [
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 2
+        },
         {
             "name": "Trade",
             "count": 1
@@ -19,23 +23,19 @@
         {
             "name": "Other",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "gord",
+            "count": 2
+        },
         {
             "name": "n high torches",
             "count": 1
         },
         {
             "name": "ukr",
-            "count": 1
-        },
-        {
-            "name": "gord",
             "count": 1
         }
     ],
@@ -60,30 +60,34 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 1
+                "count": 2
             }
         ]
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 3,
+        "public_games": 4,
         "average_name_length": 7.0,
-        "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_names": 4,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "0|0": 2
+            "0|0": 3
         },
         "activities": {
             "Trade": 1,
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Misc. Public MF Runs": 2,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|0": 1
+        },
+        "activities": {
+            "Misc. Public MF Runs": 1
+        }
     }
 }
