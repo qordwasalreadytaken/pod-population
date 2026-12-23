@@ -1,33 +1,25 @@
 {
-    "timestamp": "2026-12-23T12:21:00+00:00",
+    "timestamp": "2026-12-23T12:34:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 2
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "nfcr-cleansoj 1",
-            "count": 1
-        },
-        {
-            "name": "asd",
+            "name": "nfcr-cleansoj 2",
             "count": 1
         },
         {
@@ -40,7 +32,7 @@
             "normalized": "nfcr-cleansoj #",
             "count": 2,
             "examples": [
-                "nfcr-cleansoj 1"
+                "nfcr-cleansoj 2"
             ]
         },
         {
@@ -51,35 +43,26 @@
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "asd",
-                "matched": "asd",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.0,
-        "unique_game_names": 3,
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 10.5,
+        "unique_game_names": 2,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 2,
-            "Misc. Public MF Runs": 1
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
             "Other": 1
