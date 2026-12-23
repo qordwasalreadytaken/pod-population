@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T22:31:00+00:00",
+    "timestamp": "2026-12-23T22:46:00+00:00",
     "difficulty": {
         "0": 1
     },
@@ -17,16 +17,16 @@
     ],
     "top_games": [
         {
-            "name": "operdo",
+            "name": "hoproto",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "operdo",
+            "normalized": "hoproto",
             "count": 2,
             "examples": [
-                "operdo"
+                "hoproto"
             ]
         }
     ],
@@ -34,9 +34,9 @@
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 6.0,
+        "average_name_length": 7.0,
         "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -47,7 +47,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
