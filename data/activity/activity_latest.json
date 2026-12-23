@@ -1,31 +1,33 @@
 {
-    "timestamp": "2026-12-23T11:02:00+00:00",
+    "timestamp": "2026-12-23T11:16:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "nclean-fcr soj",
+            "name": "asd",
             "count": 1
         },
         {
-            "name": "jhjj",
+            "name": "nclean-fcr soj",
             "count": 1
         },
         {
@@ -42,13 +44,6 @@
             ]
         },
         {
-            "normalized": "jhjj",
-            "count": 2,
-            "examples": [
-                "jhjj"
-            ]
-        },
-        {
             "normalized": "hopto",
             "count": 2,
             "examples": [
@@ -56,26 +51,39 @@
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 7.67,
+        "average_name_length": 7.33,
         "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
-            "Other": 3
+            "Misc. Public MF Runs": 1,
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 2
+        },
+        "activities": {
+            "Misc. Public MF Runs": 1,
+            "Other": 1
+        }
     }
 }
