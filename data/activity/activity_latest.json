@@ -1,27 +1,33 @@
 {
-    "timestamp": "2026-12-23T19:46:00+00:00",
+    "timestamp": "2026-12-23T20:02:00+00:00",
     "difficulty": {
+        "2": 1,
         "0": 2
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
+        "2|0": 1,
         "0|0": 2
     },
     "activities": [
         {
-            "name": "Rush",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
-            "name": "Other",
+            "name": "Leveling",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "norm rush",
+            "name": "h",
+            "count": 1
+        },
+        {
+            "name": "norm levelin",
             "count": 1
         },
         {
@@ -31,6 +37,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "h",
+            "count": 2,
+            "examples": [
+                "h"
+            ]
+        },
+        {
             "normalized": "gggfdfddfdf",
             "count": 2,
             "examples": [
@@ -39,32 +52,39 @@
         }
     ],
     "classified_games": {
-        "Rush": [
+        "Leveling": [
             {
-                "name": "norm rush",
-                "matched": "rush",
+                "name": "norm levelin",
+                "matched": "leveli",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 10.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 8.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "2|0": 1,
             "0|0": 2
         },
         "activities": {
-            "Rush": 1,
-            "Other": 1
+            "Other": 2,
+            "Leveling": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 1,
+            "Leveling": 1
+        }
     }
 }
