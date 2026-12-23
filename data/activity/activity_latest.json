@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T03:32:00+00:00",
+    "timestamp": "2026-12-23T03:46:00+00:00",
     "difficulty": {
         "2": 1,
         "0": 1
@@ -19,7 +19,7 @@
     ],
     "top_games": [
         {
-            "name": "dsf",
+            "name": "edw",
             "count": 1
         },
         {
@@ -29,10 +29,10 @@
     ],
     "unknown_games": [
         {
-            "normalized": "dsf",
+            "normalized": "edw",
             "count": 2,
             "examples": [
-                "dsf"
+                "edw"
             ]
         },
         {
@@ -49,7 +49,7 @@
         "public_games": 2,
         "average_name_length": 2.5,
         "unique_game_names": 2,
-        "unique_game_starts": 2
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -62,11 +62,10 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     }
 }
