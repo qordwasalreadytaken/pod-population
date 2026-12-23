@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-23T14:32:00+00:00",
+    "timestamp": "2026-12-23T14:46:00+00:00",
     "difficulty": {
-        "2": 1
+        "2": 2
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "n skinofflayed",
-            "count": 1
+            "count": 2
         }
     ],
     "unknown_games": [],
@@ -27,27 +27,31 @@
             {
                 "name": "n skinofflayed",
                 "matched": "n",
-                "count": 1
+                "count": 2
             }
         ]
     },
     "interesting": {
         "unique_names": 1,
-        "public_games": 1,
+        "public_games": 2,
         "average_name_length": 14.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_names": 2,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
+        "difficulty_mode": {
+            "2|0": 2
+        },
+        "activities": {
+            "Trade": 2
+        }
+    },
+    "unique_game_start_breakdown": {
         "difficulty_mode": {
             "2|0": 1
         },
         "activities": {
             "Trade": 1
         }
-    },
-    "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
     }
 }
