@@ -1,53 +1,66 @@
 {
-    "timestamp": "2026-12-23T13:32:00+00:00",
+    "timestamp": "2026-12-23T13:46:00+00:00",
     "difficulty": {
-        "2": 1
+        "2": 3
     },
     "mode": {
-        "0": 1
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 3
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 1
+            "name": "Trade",
+            "count": 3
         }
     ],
     "top_games": [
         {
-            "name": "nfcr-cleansoj 2",
+            "name": "n skinofflayed",
+            "count": 2
+        },
+        {
+            "name": "n spidersojfcr",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "nfcr-cleansoj #",
-            "count": 2,
-            "examples": [
-                "nfcr-cleansoj 2"
-            ]
-        }
-    ],
-    "classified_games": {},
+    "unknown_games": [],
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "n skinofflayed",
+                "matched": "n",
+                "count": 2
+            },
+            {
+                "name": "n spidersojfcr",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 15.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_names": 2,
+        "public_games": 3,
+        "average_name_length": 14.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 3
         },
         "activities": {
-            "Other": 1
+            "Trade": 3
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 3
+        },
+        "activities": {
+            "Trade": 3
+        }
     }
 }
