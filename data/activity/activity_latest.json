@@ -1,25 +1,31 @@
 {
-    "timestamp": "2026-12-23T03:46:00+00:00",
+    "timestamp": "2026-12-23T04:04:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 3,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "1": 1,
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|1": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         }
     ],
     "top_games": [
         {
             "name": "edw",
+            "count": 2
+        },
+        {
+            "name": "ho ho",
             "count": 1
         },
         {
@@ -30,9 +36,16 @@
     "unknown_games": [
         {
             "normalized": "edw",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "edw"
+            ]
+        },
+        {
+            "normalized": "ho ho",
+            "count": 2,
+            "examples": [
+                "ho ho"
             ]
         },
         {
@@ -45,27 +58,29 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 2.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 1
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 3.33,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|1": 1,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
+            "2|1": 1,
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 2
         }
     }
 }
