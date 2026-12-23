@@ -1,15 +1,21 @@
 {
-    "timestamp": "2026-12-23T10:02:00+00:00",
+    "timestamp": "2026-12-23T10:17:00+00:00",
     "difficulty": {
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
+        {
+            "name": "Trade",
+            "count": 1
+        },
         {
             "name": "Other",
             "count": 1
@@ -17,40 +23,56 @@
     ],
     "top_games": [
         {
-            "name": "gotry",
+            "name": "n clean-fcr soj",
+            "count": 1
+        },
+        {
+            "name": "hopto",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "gotry",
+            "normalized": "hopto",
             "count": 2,
             "examples": [
-                "gotry"
+                "hopto"
             ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "n clean-fcr soj",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 5.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 1
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 10.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
+            "Trade": 1,
             "Other": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
+            "Trade": 1,
             "Other": 1
         }
     }
