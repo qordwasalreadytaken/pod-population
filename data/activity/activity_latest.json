@@ -1,46 +1,28 @@
 {
-    "timestamp": "2026-12-23T19:02:00+00:00",
+    "timestamp": "2026-12-23T19:16:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 3
+        "0": 4
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 3
+        "0|0": 4
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Rush",
             "count": 3
         },
         {
-            "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Rush",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
-            "count": 1
-        },
-        {
-            "name": "b",
-            "count": 1
-        },
-        {
             "name": "norm rush",
-            "count": 1
-        },
-        {
-            "name": "c",
-            "count": 1
+            "count": 3
         },
         {
             "name": "gggfdfddfdf",
@@ -48,20 +30,6 @@
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "b",
-            "count": 2,
-            "examples": [
-                "b"
-            ]
-        },
-        {
-            "normalized": "c",
-            "count": 2,
-            "examples": [
-                "c"
-            ]
-        },
         {
             "normalized": "gggfdfddfdf",
             "count": 2,
@@ -71,37 +39,28 @@
         }
     ],
     "classified_games": {
-        "Trade": [
-            {
-                "name": "n skinofflayed",
-                "matched": "n",
-                "count": 1
-            }
-        ],
         "Rush": [
             {
                 "name": "norm rush",
                 "matched": "rush",
-                "count": 1
+                "count": 3
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 7.2,
-        "unique_game_names": 5,
+        "unique_names": 2,
+        "public_games": 4,
+        "average_name_length": 10.0,
+        "unique_game_names": 4,
         "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 3
+            "0|0": 4
         },
         "activities": {
-            "Trade": 1,
-            "Other": 3,
-            "Rush": 1
+            "Rush": 3,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
@@ -109,8 +68,7 @@
             "0|0": 2
         },
         "activities": {
-            "Rush": 1,
-            "Other": 1
+            "Rush": 2
         }
     }
 }
