@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-23T17:02:00+00:00",
+    "timestamp": "2026-12-23T17:16:00+00:00",
     "difficulty": {
         "2": 1,
         "0": 1
@@ -23,7 +23,7 @@
             "count": 1
         },
         {
-            "name": "tpobrez",
+            "name": "frfrd",
             "count": 1
         }
     ],
@@ -36,10 +36,10 @@
             ]
         },
         {
-            "normalized": "tpobrez",
+            "normalized": "frfrd",
             "count": 2,
             "examples": [
-                "tpobrez"
+                "frfrd"
             ]
         }
     ],
@@ -47,9 +47,9 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 4.0,
+        "average_name_length": 3.0,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -61,7 +61,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
