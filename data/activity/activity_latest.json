@@ -1,29 +1,21 @@
 {
-    "timestamp": "2026-12-24T09:17:00+00:00",
+    "timestamp": "2026-12-24T09:32:00+00:00",
     "difficulty": {
-        "0": 2
+        "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
-        "0|0": 2
+        "0|0": 1
     },
     "activities": [
-        {
-            "name": "Trade",
-            "count": 1
-        },
         {
             "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "n asa&sorctorch",
-            "count": 1
-        },
         {
             "name": "elelrtri",
             "count": 1
@@ -38,28 +30,19 @@
             ]
         }
     ],
-    "classified_games": {
-        "Trade": [
-            {
-                "name": "n asa&sorctorch",
-                "matched": "torch",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 11.5,
-        "unique_game_names": 2,
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 8.0,
+        "unique_game_names": 1,
         "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 2
+            "0|0": 1
         },
         "activities": {
-            "Trade": 1,
             "Other": 1
         }
     },
