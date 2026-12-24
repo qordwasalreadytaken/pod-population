@@ -1,29 +1,56 @@
 {
-    "timestamp": "2026-12-24T18:18:00+00:00",
+    "timestamp": "2026-12-24T18:32:00+00:00",
     "difficulty": {
-        "2": 1
-    },
-    "mode": {
+        "2": 2,
         "0": 1
     },
+    "mode": {
+        "0": 3
+    },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Trade",
+            "count": 2
+        },
+        {
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
+            "name": "n sorc&sintorch",
+            "count": 1
+        },
+        {
             "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "horoto",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "horoto",
+            "count": 2,
+            "examples": [
+                "horoto"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
+            {
+                "name": "n sorc&sintorch",
+                "matched": "torch",
+                "count": 1
+            },
             {
                 "name": "n skinofflayed",
                 "matched": "n",
@@ -32,22 +59,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 14.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 11.67,
+        "unique_game_names": 3,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 2,
+            "0|0": 1
         },
         "activities": {
-            "Trade": 1
+            "Trade": 2,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "0|0": 1
+        },
+        "activities": {
+            "Trade": 1,
+            "Other": 1
+        }
     }
 }
