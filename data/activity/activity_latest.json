@@ -1,15 +1,19 @@
 {
-    "timestamp": "2026-12-24T08:04:00+00:00",
+    "timestamp": "2026-12-24T08:20:00+00:00",
     "difficulty": {
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
+        {
+            "name": "Other",
+            "count": 1
+        },
         {
             "name": "Trade",
             "count": 1
@@ -17,11 +21,23 @@
     ],
     "top_games": [
         {
+            "name": "elelrtri",
+            "count": 1
+        },
+        {
             "name": "n sin&sorctorch",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "elelrtri",
+            "count": 2,
+            "examples": [
+                "elelrtri"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -32,17 +48,18 @@
         ]
     },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 15.0,
-        "unique_game_names": 1,
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 11.5,
+        "unique_game_names": 2,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "0|0": 2
         },
         "activities": {
+            "Other": 1,
             "Trade": 1
         }
     },
@@ -51,7 +68,7 @@
             "0|0": 1
         },
         "activities": {
-            "Trade": 1
+            "Other": 1
         }
     }
 }
