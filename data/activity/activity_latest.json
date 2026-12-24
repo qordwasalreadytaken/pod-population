@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-24T08:46:00+00:00",
+    "timestamp": "2026-12-24T09:02:00+00:00",
     "difficulty": {
         "0": 3
     },
@@ -11,21 +11,17 @@
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
             "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "dsasda",
+            "name": "fdas",
             "count": 1
         },
         {
@@ -39,6 +35,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "fdas",
+            "count": 2,
+            "examples": [
+                "fdas"
+            ]
+        },
+        {
             "normalized": "elelrtri",
             "count": 2,
             "examples": [
@@ -47,17 +50,10 @@
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "dsasda",
-                "matched": "asd",
-                "count": 1
-            }
-        ],
         "Trade": [
             {
                 "name": "n asa&sorctorch",
-                "matched": "torch",
+                "matched": "n",
                 "count": 1
             }
         ]
@@ -65,7 +61,7 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 9.67,
+        "average_name_length": 9.0,
         "unique_game_names": 3,
         "unique_game_starts": 1
     },
@@ -74,9 +70,8 @@
             "0|0": 3
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Trade": 1,
-            "Other": 1
+            "Other": 2,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
@@ -84,7 +79,7 @@
             "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     }
 }
