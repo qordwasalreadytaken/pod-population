@@ -1,22 +1,22 @@
 {
-    "timestamp": "2026-12-25T20:31:00+00:00",
+    "timestamp": "2026-12-25T20:46:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 1,
         "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|0": 1,
         "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 3
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
@@ -30,7 +30,7 @@
     "top_games": [
         {
             "name": "n skinofflayed",
-            "count": 3
+            "count": 1
         },
         {
             "name": "gord",
@@ -55,7 +55,7 @@
             {
                 "name": "n skinofflayed",
                 "matched": "n",
-                "count": 3
+                "count": 1
             }
         ],
         "Misc. Public MF Runs": [
@@ -68,29 +68,25 @@
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 5,
+        "public_games": 3,
         "average_name_length": 7.67,
-        "unique_game_names": 5,
-        "unique_game_starts": 2
+        "unique_game_names": 3,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
+            "2|0": 1,
             "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Trade": 3,
+            "Trade": 1,
             "Misc. Public MF Runs": 1,
             "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 2
-        },
-        "activities": {
-            "Trade": 2
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
