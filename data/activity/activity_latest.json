@@ -1,18 +1,20 @@
 {
-    "timestamp": "2026-12-24T23:46:00+00:00",
+    "timestamp": "2026-12-25T00:07:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 3
     },
     "mode": {
+        "1": 1,
         "0": 2
     },
     "difficulty_mode": {
+        "2|1": 1,
         "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         },
         {
             "name": "Trade",
@@ -20,6 +22,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "xmas in hell",
+            "count": 1
+        },
         {
             "name": "sdfs",
             "count": 1
@@ -30,6 +36,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "xmas in hell",
+            "count": 2,
+            "examples": [
+                "xmas in hell"
+            ]
+        },
         {
             "normalized": "sdfs",
             "count": 2,
@@ -48,23 +61,28 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 10.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
+            "2|1": 1,
             "2|0": 2
         },
         "activities": {
-            "Other": 1,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|1": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
