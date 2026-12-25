@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-25T22:02:00+00:00",
+    "timestamp": "2026-12-25T22:16:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1,
@@ -64,7 +64,7 @@
         "public_games": 3,
         "average_name_length": 11.0,
         "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -78,13 +78,7 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
-        },
-        "activities": {
-            "Misc. Public MF Runs": 1,
-            "Trade": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
