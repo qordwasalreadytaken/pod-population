@@ -1,16 +1,14 @@
 {
-    "timestamp": "2026-12-25T22:46:00+00:00",
+    "timestamp": "2026-12-25T23:02:00+00:00",
     "difficulty": {
         "2": 2,
-        "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 2,
-        "1|0": 1,
         "0|0": 1
     },
     "activities": [
@@ -21,23 +19,15 @@
         {
             "name": "Other",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "ukr",
-            "count": 1
-        },
         {
             "name": "n skinofflayed",
             "count": 1
         },
         {
-            "name": "gord",
+            "name": "ukr",
             "count": 1
         },
         {
@@ -63,45 +53,34 @@
             },
             {
                 "name": "n sorc&sintorch",
-                "matched": "torch",
-                "count": 1
-            }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
+                "matched": "n",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 9.0,
-        "unique_game_names": 4,
-        "unique_game_starts": 2
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 10.67,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 1,
             "Trade": 2,
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Trade": 1
         }
     }
 }
