@@ -1,13 +1,13 @@
 {
-    "timestamp": "2026-12-25T13:46:00+00:00",
+    "timestamp": "2026-12-25T14:02:00+00:00",
     "difficulty": {
-        "0": 1
+        "2": 1
     },
     "mode": {
         "0": 1
     },
     "difficulty_mode": {
-        "0|0": 1
+        "2|0": 1
     },
     "activities": [
         {
@@ -17,16 +17,16 @@
     ],
     "top_games": [
         {
-            "name": "gotore",
+            "name": "yuyuyu",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "gotore",
+            "normalized": "yuyuyu",
             "count": 2,
             "examples": [
-                "gotore"
+                "yuyuyu"
             ]
         }
     ],
@@ -36,18 +36,22 @@
         "public_games": 1,
         "average_name_length": 6.0,
         "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
             "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
