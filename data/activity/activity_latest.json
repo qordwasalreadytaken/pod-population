@@ -1,27 +1,33 @@
 {
-    "timestamp": "2026-12-26T05:46:00+00:00",
+    "timestamp": "2026-12-26T06:04:00+00:00",
     "difficulty": {
         "2": 1,
-        "1": 1
+        "1": 1,
+        "0": 2
     },
     "mode": {
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 1,
-        "1|0": 1
+        "1|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
+            "name": "Other",
+            "count": 3
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "shweta",
+            "count": 2
+        },
         {
             "name": "n sorc_sintorch",
             "count": 1
@@ -32,6 +38,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "shweta",
+            "count": 4,
+            "examples": [
+                "shweta"
+            ]
+        },
         {
             "normalized": "fgdsfgdfgd",
             "count": 2,
@@ -44,34 +57,35 @@
         "Trade": [
             {
                 "name": "n sorc_sintorch",
-                "matched": "torch",
+                "matched": "n",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 12.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 1
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 10.33,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "1|0": 1
+            "1|0": 1,
+            "0|0": 2
         },
         "activities": {
             "Trade": 1,
-            "Other": 1
+            "Other": 3
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "0|0": 2
         },
         "activities": {
-            "Trade": 1
+            "Other": 2
         }
     }
 }
