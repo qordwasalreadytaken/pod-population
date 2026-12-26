@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-26T21:31:00+00:00",
+    "timestamp": "2026-12-26T21:46:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 3,
         "0": 2
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|0": 3,
         "0|0": 2
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
-            "name": "Other",
-            "count": 1
+            "name": "Trade",
+            "count": 2
         },
         {
             "name": "Baal",
@@ -26,6 +26,14 @@
         }
     ],
     "top_games": [
+        {
+            "name": "ukr",
+            "count": 1
+        },
+        {
+            "name": "n spider clean",
+            "count": 1
+        },
         {
             "name": "n skinofflayed",
             "count": 1
@@ -41,6 +49,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "ukr",
+            "count": 2,
+            "examples": [
+                "ukr"
+            ]
+        },
+        {
             "normalized": "hffhhf",
             "count": 2,
             "examples": [
@@ -50,6 +65,11 @@
     ],
     "classified_games": {
         "Trade": [
+            {
+                "name": "n spider clean",
+                "matched": "n",
+                "count": 1
+            },
             {
                 "name": "n skinofflayed",
                 "matched": "n",
@@ -65,25 +85,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 9.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 9.2,
+        "unique_game_names": 5,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|0": 3,
             "0|0": 2
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1,
+            "Other": 2,
+            "Trade": 2,
             "Baal": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 3
+        },
+        "activities": {
+            "Other": 1,
+            "Trade": 2
+        }
     }
 }
