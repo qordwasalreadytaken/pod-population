@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26T07:16:00+00:00",
+    "timestamp": "2026-12-26T07:32:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1,
@@ -33,7 +33,7 @@
             "count": 1
         },
         {
-            "name": "lets paly donke",
+            "name": "d2bleclaw",
             "count": 1
         },
         {
@@ -50,10 +50,10 @@
             ]
         },
         {
-            "normalized": "lets paly donke",
+            "normalized": "d#bleclaw",
             "count": 2,
             "examples": [
-                "lets paly donke"
+                "d2bleclaw"
             ]
         }
     ],
@@ -74,9 +74,9 @@
     "interesting": {
         "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 12.5,
+        "average_name_length": 11.0,
         "unique_game_names": 4,
-        "unique_game_starts": 3
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -91,11 +91,9 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 2
+            "0|0": 1
         },
         "activities": {
-            "Trade": 2,
             "Other": 1
         }
     }
