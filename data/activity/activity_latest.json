@@ -1,33 +1,33 @@
 {
-    "timestamp": "2026-12-26T16:31:00+00:00",
+    "timestamp": "2026-12-26T16:46:00+00:00",
     "difficulty": {
-        "2": 2,
+        "2": 3,
         "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 2,
+        "2|0": 3,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "name": "Other",
+            "count": 3
         },
         {
             "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "gord",
+            "name": "shweta",
+            "count": 1
+        },
+        {
+            "name": "dsd",
             "count": 1
         },
         {
@@ -41,6 +41,20 @@
     ],
     "unknown_games": [
         {
+            "normalized": "shweta",
+            "count": 2,
+            "examples": [
+                "shweta"
+            ]
+        },
+        {
+            "normalized": "dsd",
+            "count": 2,
+            "examples": [
+                "dsd"
+            ]
+        },
+        {
             "normalized": "a",
             "count": 2,
             "examples": [
@@ -49,13 +63,6 @@
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
-                "count": 1
-            }
-        ],
         "Trade": [
             {
                 "name": "n skinofflayed",
@@ -65,29 +72,28 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 6.33,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 6.0,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
+            "2|0": 3,
             "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Trade": 1,
-            "Other": 1
+            "Other": 3,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 2
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Other": 2
         }
     }
 }
