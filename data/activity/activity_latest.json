@@ -1,17 +1,15 @@
 {
-    "timestamp": "2026-12-26T09:16:00+00:00",
+    "timestamp": "2026-12-26T09:31:00+00:00",
     "difficulty": {
         "2": 1,
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
@@ -20,10 +18,6 @@
         },
         {
             "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Leveling",
             "count": 1
         }
     ],
@@ -34,10 +28,6 @@
         },
         {
             "name": "1",
-            "count": 1
-        },
-        {
-            "name": "act 11",
             "count": 1
         }
     ],
@@ -57,42 +47,27 @@
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Leveling": [
-            {
-                "name": "act 11",
-                "matched": "act",
-                "count": 1
-            }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.0,
-        "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 7.5,
+        "unique_game_names": 2,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "1|0": 1,
-            "0|0": 1
+            "1|0": 1
         },
         "activities": {
             "Trade": 1,
-            "Other": 1,
-            "Leveling": 1
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
-        },
-        "activities": {
-            "Other": 1,
-            "Leveling": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
