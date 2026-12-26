@@ -1,17 +1,19 @@
 {
-    "timestamp": "2026-12-26T00:07:00+00:00",
+    "timestamp": "2026-12-26T00:33:00+00:00",
     "difficulty": {
-        "0": 2
+        "1": 1,
+        "0": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "0|0": 2
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Rush",
             "count": 1
         },
         {
@@ -21,7 +23,7 @@
     ],
     "top_games": [
         {
-            "name": "ukr",
+            "name": "nm rush plis?",
             "count": 1
         },
         {
@@ -29,20 +31,19 @@
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "ukr",
-            "count": 2,
-            "examples": [
-                "ukr"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
+        "Rush": [
+            {
+                "name": "nm rush plis?",
+                "matched": "rush",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n sorc&sintorch",
-                "matched": "torch",
+                "matched": "n",
                 "count": 1
             }
         ]
@@ -50,25 +51,26 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 9.0,
+        "average_name_length": 14.0,
         "unique_game_names": 2,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 2
+            "1|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Other": 1,
+            "Rush": 1,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "1|0": 1
         },
         "activities": {
-            "Other": 1
+            "Rush": 1
         }
     }
 }
