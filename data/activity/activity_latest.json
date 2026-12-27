@@ -1,21 +1,23 @@
 {
-    "timestamp": "2026-12-27T15:16:00+00:00",
+    "timestamp": "2026-12-27T15:32:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 3,
+        "1": 2
     },
     "mode": {
-        "0": 3
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 3,
+        "1|0": 2
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "name": "Other",
+            "count": 3
         },
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
@@ -24,6 +26,10 @@
         }
     ],
     "top_games": [
+        {
+            "name": "shweta",
+            "count": 2
+        },
         {
             "name": "gord",
             "count": 1
@@ -38,6 +44,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "shweta",
+            "count": 4,
+            "examples": [
+                "shweta"
+            ]
+        },
         {
             "normalized": "weee",
             "count": 2,
@@ -63,24 +76,31 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.33,
-        "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_names": 4,
+        "public_games": 5,
+        "average_name_length": 7.0,
+        "unique_game_names": 5,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 3,
+            "1|0": 2
         },
         "activities": {
             "Misc. Public MF Runs": 1,
-            "Other": 1,
+            "Other": 3,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "1|0": 2
+        },
+        "activities": {
+            "Misc. Public MF Runs": 1,
+            "Other": 2
+        }
     }
 }
