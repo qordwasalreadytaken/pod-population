@@ -1,27 +1,27 @@
 {
-    "timestamp": "2026-12-27T12:20:00+00:00",
+    "timestamp": "2026-12-27T12:33:00+00:00",
     "difficulty": {
         "2": 2,
-        "0": 3
+        "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 2,
-        "0|0": 3
+        "0|0": 1
     },
     "activities": [
-        {
-            "name": "Baal",
-            "count": 3
-        },
         {
             "name": "Trade",
             "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
+            "name": "Baal",
             "count": 1
         }
     ],
@@ -35,15 +35,7 @@
             "count": 1
         },
         {
-            "name": "norm baal 4",
-            "count": 1
-        },
-        {
-            "name": "norm baal 3",
-            "count": 1
-        },
-        {
-            "name": "norm baal 2",
+            "name": "norm baal 6",
             "count": 1
         }
     ],
@@ -65,49 +57,36 @@
         ],
         "Baal": [
             {
-                "name": "norm baal 4",
-                "matched": "baal",
-                "count": 1
-            },
-            {
-                "name": "norm baal 3",
-                "matched": "baal",
-                "count": 1
-            },
-            {
-                "name": "norm baal 2",
+                "name": "norm baal 6",
                 "matched": "baal",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 10.2,
-        "unique_game_names": 5,
-        "unique_game_starts": 5
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 9.67,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "0|0": 3
+            "0|0": 1
         },
         "activities": {
             "Trade": 1,
             "Misc. Public MF Runs": 1,
-            "Baal": 3
+            "Baal": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 3
+            "0|0": 1
         },
         "activities": {
-            "Trade": 1,
-            "Misc. Public MF Runs": 1,
-            "Baal": 3
+            "Baal": 1
         }
     }
 }
