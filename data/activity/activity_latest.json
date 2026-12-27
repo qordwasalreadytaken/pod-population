@@ -1,27 +1,21 @@
 {
-    "timestamp": "2026-12-27T15:02:00+00:00",
+    "timestamp": "2026-12-27T15:16:00+00:00",
     "difficulty": {
-        "2": 5,
-        "0": 1
+        "2": 3
     },
     "mode": {
-        "0": 6
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 5,
-        "0|0": 1
+        "2|0": 3
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Chaos",
             "count": 1
         },
         {
@@ -32,10 +26,6 @@
     "top_games": [
         {
             "name": "gord",
-            "count": 2
-        },
-        {
-            "name": "helldia",
             "count": 1
         },
         {
@@ -44,10 +34,6 @@
         },
         {
             "name": "n skinofflayed",
-            "count": 1
-        },
-        {
-            "name": "todorka",
             "count": 1
         }
     ],
@@ -58,13 +44,6 @@
             "examples": [
                 "weee"
             ]
-        },
-        {
-            "normalized": "todorka",
-            "count": 2,
-            "examples": [
-                "todorka"
-            ]
         }
     ],
     "classified_games": {
@@ -72,13 +51,6 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 2
-            }
-        ],
-        "Chaos": [
-            {
-                "name": "helldia",
-                "matched": "dia",
                 "count": 1
             }
         ],
@@ -91,30 +63,24 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 6,
-        "average_name_length": 7.2,
-        "unique_game_names": 6,
-        "unique_game_starts": 1
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 7.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 5,
-            "0|0": 1
+            "2|0": 3
         },
         "activities": {
-            "Misc. Public MF Runs": 2,
-            "Chaos": 1,
-            "Other": 2,
+            "Misc. Public MF Runs": 1,
+            "Other": 1,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 1
-        },
-        "activities": {
-            "Misc. Public MF Runs": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
