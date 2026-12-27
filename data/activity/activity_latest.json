@@ -1,29 +1,33 @@
 {
-    "timestamp": "2026-12-27T09:16:00+00:00",
+    "timestamp": "2026-12-27T09:32:00+00:00",
     "difficulty": {
-        "1": 1,
-        "0": 1
+        "2": 1,
+        "1": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1,
+        "1|0": 1
     },
     "activities": [
         {
+            "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
             "name": "Other",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "shweta",
+            "name": "gord",
             "count": 1
         },
         {
-            "name": "umbrah",
+            "name": "shweta",
             "count": 1
         }
     ],
@@ -34,39 +38,40 @@
             "examples": [
                 "shweta"
             ]
-        },
-        {
-            "normalized": "umbrah",
-            "count": 2,
-            "examples": [
-                "umbrah"
-            ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 6.0,
+        "average_name_length": 5.0,
         "unique_game_names": 2,
-        "unique_game_starts": 2
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1,
+            "1|0": 1
         },
         "activities": {
-            "Other": 2
+            "Misc. Public MF Runs": 1,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Misc. Public MF Runs": 1
         }
     }
 }
