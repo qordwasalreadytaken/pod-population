@@ -1,40 +1,40 @@
 {
-    "timestamp": "2026-12-27T10:16:00+00:00",
+    "timestamp": "2026-12-27T10:31:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 4,
         "1": 1
     },
     "mode": {
-        "0": 2
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "2|0": 4,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 3
         },
         {
             "name": "Other",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "gord",
-            "count": 1
+            "count": 3
         },
         {
             "name": "shweta",
-            "count": 1
+            "count": 2
         }
     ],
     "unknown_games": [
         {
             "normalized": "shweta",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "shweta"
             ]
@@ -45,33 +45,35 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 1
+                "count": 3
             }
         ]
     },
     "interesting": {
         "unique_names": 2,
-        "public_games": 2,
+        "public_games": 5,
         "average_name_length": 5.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 1
+        "unique_game_names": 5,
+        "unique_game_starts": 4
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "2|0": 4,
             "1|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Other": 1
+            "Misc. Public MF Runs": 3,
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
+            "2|0": 3,
             "1|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 2,
+            "Other": 2
         }
     }
 }
