@@ -1,85 +1,90 @@
 {
-    "timestamp": "2026-12-27T08:18:00+00:00",
+    "timestamp": "2026-12-27T08:32:00+00:00",
     "difficulty": {
-        "0": 3
+        "0": 4
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
-        "0|0": 3
+        "0|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Leveling",
-            "count": 1
+            "count": 4
         }
     ],
     "top_games": [
         {
-            "name": "andy wp pls",
+            "name": "bg fokit",
+            "count": 1
+        },
+        {
+            "name": "bg fok",
+            "count": 1
+        },
+        {
+            "name": "ukr",
             "count": 1
         },
         {
             "name": "gotore",
             "count": 1
-        },
-        {
-            "name": "travi wp plz",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "bg fokit",
+            "count": 2,
+            "examples": [
+                "bg fokit"
+            ]
+        },
+        {
+            "normalized": "bg fok",
+            "count": 2,
+            "examples": [
+                "bg fok"
+            ]
+        },
+        {
+            "normalized": "ukr",
+            "count": 2,
+            "examples": [
+                "ukr"
+            ]
+        },
         {
             "normalized": "gotore",
             "count": 2,
             "examples": [
                 "gotore"
             ]
-        },
-        {
-            "normalized": "travi wp plz",
-            "count": 2,
-            "examples": [
-                "travi wp plz"
-            ]
         }
     ],
-    "classified_games": {
-        "Leveling": [
-            {
-                "name": "andy wp pls",
-                "matched": "andy",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 9.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 5.75,
+        "unique_game_names": 4,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 3
+            "0|0": 4
         },
         "activities": {
-            "Leveling": 1,
-            "Other": 2
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "0|0": 3
         },
         "activities": {
-            "Leveling": 1
+            "Other": 3
         }
     }
 }
