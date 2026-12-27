@@ -1,25 +1,27 @@
 {
-    "timestamp": "2026-12-27T14:31:00+00:00",
+    "timestamp": "2026-12-27T14:46:00+00:00",
     "difficulty": {
-        "2": 4
+        "2": 4,
+        "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 4
+        "2|0": 4,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Chaos",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Chaos",
             "count": 1
         },
         {
@@ -29,11 +31,11 @@
     ],
     "top_games": [
         {
-            "name": "helldia",
+            "name": "gord",
             "count": 1
         },
         {
-            "name": "gord",
+            "name": "helldia",
             "count": 1
         },
         {
@@ -42,6 +44,10 @@
         },
         {
             "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "todorka",
             "count": 1
         }
     ],
@@ -52,20 +58,27 @@
             "examples": [
                 "weee"
             ]
+        },
+        {
+            "normalized": "todorka",
+            "count": 2,
+            "examples": [
+                "todorka"
+            ]
         }
     ],
     "classified_games": {
-        "Chaos": [
-            {
-                "name": "helldia",
-                "matched": "dia",
-                "count": 1
-            }
-        ],
         "Misc. Public MF Runs": [
             {
                 "name": "gord",
                 "matched": "gord",
+                "count": 1
+            }
+        ],
+        "Chaos": [
+            {
+                "name": "helldia",
+                "matched": "dia",
                 "count": 1
             }
         ],
@@ -78,29 +91,32 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 7.25,
-        "unique_game_names": 4,
-        "unique_game_starts": 1
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 7.2,
+        "unique_game_names": 5,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4
+            "2|0": 4,
+            "0|0": 1
         },
         "activities": {
-            "Chaos": 1,
             "Misc. Public MF Runs": 1,
-            "Other": 1,
+            "Chaos": 1,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Chaos": 1
+            "Misc. Public MF Runs": 1,
+            "Other": 1
         }
     }
 }
