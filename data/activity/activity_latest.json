@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27T21:16:00+00:00",
+    "timestamp": "2026-12-27T21:31:00+00:00",
     "difficulty": {
         "2": 3,
         "0": 1
@@ -27,11 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
+            "name": "asc",
             "count": 1
         },
         {
-            "name": "asc",
+            "name": "n skinofflayed",
             "count": 1
         },
         {
@@ -80,7 +80,7 @@
         "public_games": 4,
         "average_name_length": 6.25,
         "unique_game_names": 4,
-        "unique_game_starts": 3
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -88,20 +88,17 @@
             "0|0": 1
         },
         "activities": {
-            "Trade": 1,
             "Other": 2,
+            "Trade": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     }
 }
