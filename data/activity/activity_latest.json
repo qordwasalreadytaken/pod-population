@@ -1,33 +1,39 @@
 {
-    "timestamp": "2026-12-27T17:02:00+00:00",
+    "timestamp": "2026-12-27T17:16:00+00:00",
     "difficulty": {
         "2": 4,
+        "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 6
     },
     "difficulty_mode": {
         "2|0": 4,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 3
         },
         {
-            "name": "Other",
-            "count": 2
+            "name": "Trade",
+            "count": 3
         }
     ],
     "top_games": [
         {
-            "name": "n sorc&sintorch",
+            "name": "weee",
             "count": 1
         },
         {
-            "name": "weee",
+            "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "n sorc&sintorch",
             "count": 1
         },
         {
@@ -35,7 +41,7 @@
             "count": 1
         },
         {
-            "name": "n skinofflayed",
+            "name": "swqw'",
             "count": 1
         },
         {
@@ -52,6 +58,13 @@
             ]
         },
         {
+            "normalized": "swqw'",
+            "count": 2,
+            "examples": [
+                "swqw'"
+            ]
+        },
+        {
             "normalized": "help me new",
             "count": 2,
             "examples": [
@@ -62,6 +75,11 @@
     "classified_games": {
         "Trade": [
             {
+                "name": "n skinofflayed",
+                "matched": "n",
+                "count": 1
+            },
+            {
                 "name": "n sorc&sintorch",
                 "matched": "n",
                 "count": 1
@@ -70,37 +88,35 @@
                 "name": "n soj-spider 1",
                 "matched": "n",
                 "count": 1
-            },
-            {
-                "name": "n skinofflayed",
-                "matched": "n",
-                "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 11.6,
-        "unique_game_names": 5,
-        "unique_game_starts": 1
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 10.5,
+        "unique_game_names": 6,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 4,
+            "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Trade": 3,
-            "Other": 2
+            "Other": 3,
+            "Trade": 3
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 2,
+            "1|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 2,
+            "Trade": 1
         }
     }
 }
