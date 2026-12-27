@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-27T14:46:00+00:00",
+    "timestamp": "2026-12-27T15:02:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 5,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 6
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 5,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 2
         },
         {
-            "name": "Misc. Public MF Runs",
-            "count": 1
+            "name": "Other",
+            "count": 2
         },
         {
             "name": "Chaos",
@@ -32,7 +32,7 @@
     "top_games": [
         {
             "name": "gord",
-            "count": 1
+            "count": 2
         },
         {
             "name": "helldia",
@@ -72,7 +72,7 @@
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 1
+                "count": 2
             }
         ],
         "Chaos": [
@@ -92,18 +92,18 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 5,
+        "public_games": 6,
         "average_name_length": 7.2,
-        "unique_game_names": 5,
-        "unique_game_starts": 2
+        "unique_game_names": 6,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
+            "2|0": 5,
             "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
+            "Misc. Public MF Runs": 2,
             "Chaos": 1,
             "Other": 2,
             "Trade": 1
@@ -111,12 +111,10 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1,
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
