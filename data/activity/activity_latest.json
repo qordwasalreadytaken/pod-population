@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28T07:21:00+00:00",
+    "timestamp": "2026-12-28T07:32:00+00:00",
     "difficulty": {
         "2": 1,
         "0": 1
@@ -27,16 +27,16 @@
             "count": 1
         },
         {
-            "name": "help please",
+            "name": "help here",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "help please",
+            "normalized": "help here",
             "count": 2,
             "examples": [
-                "help please"
+                "help here"
             ]
         }
     ],
@@ -44,7 +44,7 @@
         "Trade": [
             {
                 "name": "n high sintorch",
-                "matched": "n",
+                "matched": "torch",
                 "count": 1
             }
         ]
@@ -52,7 +52,7 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 13.0,
+        "average_name_length": 12.0,
         "unique_game_names": 2,
         "unique_game_starts": 1
     },
