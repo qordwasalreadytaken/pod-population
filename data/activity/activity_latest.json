@@ -1,21 +1,25 @@
 {
-    "timestamp": "2026-12-28T17:31:00+00:00",
+    "timestamp": "2026-12-28T17:46:00+00:00",
     "difficulty": {
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
+        {
+            "name": "12346",
+            "count": 1
+        },
         {
             "name": "12345",
             "count": 1
@@ -25,6 +29,11 @@
     "classified_games": {
         "Misc. Public MF Runs": [
             {
+                "name": "12346",
+                "matched": "123",
+                "count": 1
+            },
+            {
                 "name": "12345",
                 "matched": "123",
                 "count": 1
@@ -32,22 +41,26 @@
         ]
     },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
+        "unique_names": 2,
+        "public_games": 2,
         "average_name_length": 5.0,
-        "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_names": 2,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
+        "difficulty_mode": {
+            "0|0": 2
+        },
+        "activities": {
+            "Misc. Public MF Runs": 2
+        }
+    },
+    "unique_game_start_breakdown": {
         "difficulty_mode": {
             "0|0": 1
         },
         "activities": {
             "Misc. Public MF Runs": 1
         }
-    },
-    "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
     }
 }
