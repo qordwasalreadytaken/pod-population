@@ -1,62 +1,72 @@
 {
-    "timestamp": "2026-12-28T09:04:00+00:00",
+    "timestamp": "2026-12-28T09:21:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 1,
+        "0": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
+            "name": "t",
             "count": 1
         },
         {
-            "name": "n high sintorch",
+            "name": "dfad",
             "count": 1
         }
     ],
-    "unknown_games": [],
-    "classified_games": {
-        "Trade": [
-            {
-                "name": "n skinofflayed",
-                "matched": "n",
-                "count": 1
-            },
-            {
-                "name": "n high sintorch",
-                "matched": "n",
-                "count": 1
-            }
-        ]
-    },
+    "unknown_games": [
+        {
+            "normalized": "t",
+            "count": 2,
+            "examples": [
+                "t"
+            ]
+        },
+        {
+            "normalized": "dfad",
+            "count": 2,
+            "examples": [
+                "dfad"
+            ]
+        }
+    ],
+    "classified_games": {},
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 14.5,
+        "average_name_length": 2.5,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Trade": 2
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 2
+        }
     }
 }
