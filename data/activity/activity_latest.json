@@ -1,26 +1,20 @@
 {
-    "timestamp": "2026-12-28T19:32:00+00:00",
+    "timestamp": "2026-12-28T19:46:00+00:00",
     "difficulty": {
-        "2": 2,
-        "1": 1,
+        "1": 2,
         "0": 2
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "1|0": 1,
+        "1|0": 2,
         "0|0": 2
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 2
-        },
-        {
             "name": "Other",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Misc. Public MF Runs",
@@ -29,15 +23,11 @@
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
+            "name": "help me plz",
             "count": 1
         },
         {
-            "name": "n high sintorch",
-            "count": 1
-        },
-        {
-            "name": "ooc 4 amn",
+            "name": "help new player",
             "count": 1
         },
         {
@@ -45,39 +35,34 @@
             "count": 1
         },
         {
-            "name": "torotoi",
+            "name": "ukr",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "ooc # amn",
+            "normalized": "help me plz",
             "count": 2,
             "examples": [
-                "ooc 4 amn"
+                "help me plz"
             ]
         },
         {
-            "normalized": "torotoi",
+            "normalized": "help new player",
             "count": 2,
             "examples": [
-                "torotoi"
+                "help new player"
+            ]
+        },
+        {
+            "normalized": "ukr",
+            "count": 2,
+            "examples": [
+                "ukr"
             ]
         }
     ],
     "classified_games": {
-        "Trade": [
-            {
-                "name": "n skinofflayed",
-                "matched": "n",
-                "count": 1
-            },
-            {
-                "name": "n high sintorch",
-                "matched": "torch",
-                "count": 1
-            }
-        ],
         "Misc. Public MF Runs": [
             {
                 "name": "gord",
@@ -87,31 +72,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 9.8,
-        "unique_game_names": 5,
-        "unique_game_starts": 2
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 8.25,
+        "unique_game_names": 4,
+        "unique_game_starts": 4
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "1|0": 1,
+            "1|0": 2,
             "0|0": 2
         },
         "activities": {
-            "Trade": 2,
-            "Other": 2,
+            "Other": 3,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
+            "1|0": 2,
+            "0|0": 2
         },
         "activities": {
-            "Other": 1,
+            "Other": 3,
             "Misc. Public MF Runs": 1
         }
     }
