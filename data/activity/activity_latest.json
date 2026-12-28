@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-28T14:46:00+00:00",
+    "timestamp": "2026-12-28T15:02:00+00:00",
     "difficulty": {
         "2": 2
     },
@@ -17,27 +17,27 @@
     ],
     "top_games": [
         {
-            "name": "nlayingofhands",
+            "name": "shweta",
             "count": 1
         },
         {
-            "name": "t",
+            "name": "nlayingofhands",
             "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "shweta",
+            "count": 2,
+            "examples": [
+                "shweta"
+            ]
+        },
+        {
             "normalized": "nlayingofhands",
             "count": 2,
             "examples": [
                 "nlayingofhands"
-            ]
-        },
-        {
-            "normalized": "t",
-            "count": 2,
-            "examples": [
-                "t"
             ]
         }
     ],
@@ -45,9 +45,9 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 7.5,
+        "average_name_length": 10.0,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -58,7 +58,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
