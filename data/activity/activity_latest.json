@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-28T12:04:00+00:00",
+    "timestamp": "2026-12-28T12:22:00+00:00",
     "difficulty": {
         "2": 2,
-        "0": 2
+        "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 2,
-        "0|0": 2
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -33,10 +33,6 @@
         {
             "name": "gord",
             "count": 1
-        },
-        {
-            "name": "dfad",
-            "count": 1
         }
     ],
     "unknown_games": [
@@ -53,13 +49,6 @@
             "examples": [
                 "nlayingofhands"
             ]
-        },
-        {
-            "normalized": "dfad",
-            "count": 2,
-            "examples": [
-                "dfad"
-            ]
         }
     ],
     "classified_games": {
@@ -72,19 +61,19 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 5.75,
-        "unique_game_names": 4,
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.33,
+        "unique_game_names": 3,
         "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "0|0": 2
+            "0|0": 1
         },
         "activities": {
-            "Other": 3,
+            "Other": 2,
             "Misc. Public MF Runs": 1
         }
     },
