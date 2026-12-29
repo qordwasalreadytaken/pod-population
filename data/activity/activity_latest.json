@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29T06:49:00+00:00",
+    "timestamp": "2026-12-29T07:02:00+00:00",
     "difficulty": {
         "2": 2
     },
@@ -11,30 +11,30 @@
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n high sintorch",
+            "name": "mmmm",
             "count": 1
         },
         {
-            "name": "mm",
+            "name": "n high sintorch",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "mm",
+            "normalized": "mmmm",
             "count": 2,
             "examples": [
-                "mm"
+                "mmmm"
             ]
         }
     ],
@@ -50,21 +50,25 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 8.5,
+        "average_name_length": 9.5,
         "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1
+            "Other": 1,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
