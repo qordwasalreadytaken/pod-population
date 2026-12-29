@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29T16:18:00+00:00",
+    "timestamp": "2026-12-29T16:31:00+00:00",
     "difficulty": {
         "2": 3,
         "1": 1,
@@ -16,21 +16,21 @@
     "activities": [
         {
             "name": "Other",
-            "count": 2
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 3
         },
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
         {
             "name": "weee",
-            "count": 1
+            "count": 2
         },
         {
             "name": "what do u need",
@@ -43,16 +43,12 @@
         {
             "name": "112347",
             "count": 1
-        },
-        {
-            "name": "112346",
-            "count": 1
         }
     ],
     "unknown_games": [
         {
             "normalized": "weee",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "weee"
             ]
@@ -78,20 +74,15 @@
                 "name": "112347",
                 "matched": "123",
                 "count": 1
-            },
-            {
-                "name": "112346",
-                "matched": "123",
-                "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 5,
+        "unique_names": 4,
         "public_games": 5,
-        "average_name_length": 8.8,
+        "average_name_length": 9.5,
         "unique_game_names": 5,
-        "unique_game_starts": 3
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -100,20 +91,17 @@
             "0|0": 1
         },
         "activities": {
-            "Other": 2,
+            "Other": 3,
             "Trade": 1,
-            "Misc. Public MF Runs": 2
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 2
+            "Other": 1
         }
     }
 }
