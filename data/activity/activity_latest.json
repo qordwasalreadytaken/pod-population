@@ -1,15 +1,13 @@
 {
-    "timestamp": "2026-12-29T14:32:00+00:00",
+    "timestamp": "2026-12-29T14:46:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 1
+        "2": 3
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 1
+        "2|0": 3
     },
     "activities": [
         {
@@ -23,31 +21,31 @@
     ],
     "top_games": [
         {
+            "name": "what do u need",
+            "count": 1
+        },
+        {
             "name": "needfreejah",
             "count": 1
         },
         {
             "name": "n skinofflayed",
             "count": 1
-        },
-        {
-            "name": "hgbuff",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "what do u need",
+            "count": 2,
+            "examples": [
+                "what do u need"
+            ]
+        },
         {
             "normalized": "needfreejah",
             "count": 2,
             "examples": [
                 "needfreejah"
-            ]
-        },
-        {
-            "normalized": "hgbuff",
-            "count": 2,
-            "examples": [
-                "hgbuff"
             ]
         }
     ],
@@ -63,14 +61,13 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 10.33,
+        "average_name_length": 13.0,
         "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 1
+            "2|0": 3
         },
         "activities": {
             "Other": 2,
@@ -78,7 +75,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
