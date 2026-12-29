@@ -1,14 +1,14 @@
 {
-    "timestamp": "2026-12-29T23:32:00+00:00",
+    "timestamp": "2026-12-29T23:46:00+00:00",
     "difficulty": {
-        "2": 6,
+        "2": 7,
         "0": 1
     },
     "mode": {
-        "0": 7
+        "0": 8
     },
     "difficulty_mode": {
-        "2|0": 6,
+        "2|0": 7,
         "0|0": 1
     },
     "activities": [
@@ -17,29 +17,29 @@
             "count": 5
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Chaos",
             "count": 1
         },
         {
             "name": "Trade",
             "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "givestuuf 4",
+            "name": "givestuuf 7",
             "count": 1
         },
         {
-            "name": "gord",
+            "name": "help cs plz",
             "count": 1
         },
         {
-            "name": "givestuuf 3",
-            "count": 1
-        },
-        {
-            "name": "new here help",
+            "name": "givestuuf 6",
             "count": 1
         },
         {
@@ -47,7 +47,15 @@
             "count": 1
         },
         {
-            "name": "need annis",
+            "name": "gord",
+            "count": 1
+        },
+        {
+            "name": "givestuuf 5",
+            "count": 1
+        },
+        {
+            "name": "new here help",
             "count": 1
         },
         {
@@ -58,10 +66,11 @@
     "unknown_games": [
         {
             "normalized": "givestuuf #",
-            "count": 4,
+            "count": 6,
             "examples": [
-                "givestuuf 3",
-                "givestuuf 4"
+                "givestuuf 5",
+                "givestuuf 6",
+                "givestuuf 7"
             ]
         },
         {
@@ -69,13 +78,6 @@
             "count": 2,
             "examples": [
                 "new here help"
-            ]
-        },
-        {
-            "normalized": "need annis",
-            "count": 2,
-            "examples": [
-                "need annis"
             ]
         },
         {
@@ -87,10 +89,10 @@
         }
     ],
     "classified_games": {
-        "Misc. Public MF Runs": [
+        "Chaos": [
             {
-                "name": "gord",
-                "matched": "gord",
+                "name": "help cs plz",
+                "matched": "cs",
                 "count": 1
             }
         ],
@@ -100,32 +102,43 @@
                 "matched": "n",
                 "count": 1
             }
+        ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "gord",
+                "matched": "gord",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 7,
-        "public_games": 7,
-        "average_name_length": 9.86,
-        "unique_game_names": 7,
-        "unique_game_starts": 4
+        "unique_names": 8,
+        "public_games": 8,
+        "average_name_length": 10.12,
+        "unique_game_names": 8,
+        "unique_game_starts": 8
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 6,
+            "2|0": 7,
             "0|0": 1
         },
         "activities": {
             "Other": 5,
-            "Misc. Public MF Runs": 1,
-            "Trade": 1
+            "Chaos": 1,
+            "Trade": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 4
+            "2|0": 7,
+            "0|0": 1
         },
         "activities": {
-            "Other": 3,
+            "Other": 5,
+            "Chaos": 1,
+            "Trade": 1,
             "Misc. Public MF Runs": 1
         }
     }
