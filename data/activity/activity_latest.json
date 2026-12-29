@@ -1,23 +1,17 @@
 {
-    "timestamp": "2026-12-29T16:31:00+00:00",
+    "timestamp": "2026-12-29T16:46:00+00:00",
     "difficulty": {
-        "2": 3,
-        "1": 1,
+        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "1|0": 1,
+        "2|0": 1,
         "0|0": 1
     },
     "activities": [
-        {
-            "name": "Other",
-            "count": 3
-        },
         {
             "name": "Trade",
             "count": 1
@@ -29,38 +23,15 @@
     ],
     "top_games": [
         {
-            "name": "weee",
-            "count": 2
-        },
-        {
-            "name": "what do u need",
-            "count": 1
-        },
-        {
             "name": "n skinofflayed",
             "count": 1
         },
         {
-            "name": "112347",
+            "name": "1123484",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "weee",
-            "count": 4,
-            "examples": [
-                "weee"
-            ]
-        },
-        {
-            "normalized": "what do u need",
-            "count": 2,
-            "examples": [
-                "what do u need"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Trade": [
             {
@@ -71,27 +42,25 @@
         ],
         "Misc. Public MF Runs": [
             {
-                "name": "112347",
+                "name": "1123484",
                 "matched": "123",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 5,
-        "average_name_length": 9.5,
-        "unique_game_names": 5,
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 10.5,
+        "unique_game_names": 2,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
-            "1|0": 1,
+            "2|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 3,
             "Trade": 1,
             "Misc. Public MF Runs": 1
         }
@@ -101,7 +70,7 @@
             "0|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
