@@ -1,15 +1,15 @@
 {
-    "timestamp": "2026-12-29T23:02:00+00:00",
+    "timestamp": "2026-12-29T23:16:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 2
+        "2": 4,
+        "0": 1
     },
     "mode": {
         "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 2
+        "2|0": 4,
+        "0|0": 1
     },
     "activities": [
         {
@@ -27,6 +27,10 @@
     ],
     "top_games": [
         {
+            "name": "new here hel",
+            "count": 1
+        },
+        {
             "name": "gord",
             "count": 1
         },
@@ -39,27 +43,23 @@
             "count": 1
         },
         {
-            "name": "my old ma",
-            "count": 1
-        },
-        {
             "name": "newgame",
             "count": 1
         }
     ],
     "unknown_games": [
         {
+            "normalized": "new here hel",
+            "count": 2,
+            "examples": [
+                "new here hel"
+            ]
+        },
+        {
             "normalized": "need annis",
             "count": 2,
             "examples": [
                 "need annis"
-            ]
-        },
-        {
-            "normalized": "my old ma",
-            "count": 2,
-            "examples": [
-                "my old ma"
             ]
         },
         {
@@ -89,24 +89,24 @@
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 8.6,
+        "average_name_length": 9.2,
         "unique_game_names": 5,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
-            "0|0": 2
+            "2|0": 4,
+            "0|0": 1
         },
         "activities": {
+            "Other": 3,
             "Misc. Public MF Runs": 1,
-            "Trade": 1,
-            "Other": 3
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
             "Other": 1
