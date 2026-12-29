@@ -1,43 +1,51 @@
 {
-    "timestamp": "2026-12-29T12:04:00+00:00",
+    "timestamp": "2026-12-29T12:21:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 4,
-        "0": 3
+        "2": 3,
+        "1": 1,
+        "0": 2
     },
     "mode": {
-        "0": 8
+        "0": 6
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 4,
-        "0|0": 3
+        "2|0": 3,
+        "1|0": 1,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
-            "count": 5
+            "count": 3
         },
         {
             "name": "Other",
-            "count": 3
+            "count": 2
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "gord",
-            "count": 4
+            "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "asfdasd",
+            "count": 1
         },
         {
             "name": "what do u need",
             "count": 1
         },
         {
-            "name": "todore",
+            "name": "gord",
             "count": 1
         },
         {
-            "name": "horoto",
+            "name": "todore",
             "count": 1
         },
         {
@@ -59,21 +67,26 @@
             "examples": [
                 "todore"
             ]
-        },
-        {
-            "normalized": "horoto",
-            "count": 2,
-            "examples": [
-                "horoto"
-            ]
         }
     ],
     "classified_games": {
+        "Trade": [
+            {
+                "name": "n skinofflayed",
+                "matched": "n",
+                "count": 1
+            }
+        ],
         "Misc. Public MF Runs": [
+            {
+                "name": "asfdasd",
+                "matched": "asd",
+                "count": 1
+            },
             {
                 "name": "gord",
                 "matched": "gord",
-                "count": 4
+                "count": 1
             },
             {
                 "name": "123456789",
@@ -83,31 +96,31 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 8,
-        "average_name_length": 7.8,
-        "unique_game_names": 8,
-        "unique_game_starts": 5
+        "unique_names": 6,
+        "public_games": 6,
+        "average_name_length": 9.0,
+        "unique_game_names": 6,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 4,
-            "0|0": 3
+            "2|0": 3,
+            "1|0": 1,
+            "0|0": 2
         },
         "activities": {
-            "Other": 3,
-            "Misc. Public MF Runs": 5
+            "Trade": 1,
+            "Misc. Public MF Runs": 3,
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 4,
-            "0|0": 1
+            "2|0": 2
         },
         "activities": {
-            "Misc. Public MF Runs": 4,
-            "Other": 1
+            "Trade": 1,
+            "Misc. Public MF Runs": 1
         }
     }
 }
