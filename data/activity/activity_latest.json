@@ -1,14 +1,14 @@
 {
-    "timestamp": "2026-12-29T22:16:00+00:00",
+    "timestamp": "2026-12-29T22:32:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 2,
         "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
@@ -19,19 +19,11 @@
         {
             "name": "Trade",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "n skinofflayed",
-            "count": 1
-        },
-        {
-            "name": "hell runing",
+            "name": "n nosferatu c",
             "count": 1
         },
         {
@@ -62,39 +54,35 @@
     "classified_games": {
         "Trade": [
             {
-                "name": "n skinofflayed",
+                "name": "n nosferatu c",
                 "matched": "n",
-                "count": 1
-            }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "hell runing",
-                "matched": "run",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 10.5,
-        "unique_game_names": 4,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 10.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
             "Trade": 1,
-            "Misc. Public MF Runs": 1,
             "Other": 2
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Trade": 1
+        }
     }
 }
