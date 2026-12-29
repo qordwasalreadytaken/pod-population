@@ -841,7 +841,7 @@
         },
         {
             "name": "n sorc&sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 34
         },
         {
@@ -1256,7 +1256,7 @@
         },
         {
             "name": "n sorc_sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 8
         },
         {
@@ -1311,7 +1311,7 @@
         },
         {
             "name": "need n torch",
-            "matched": "torch",
+            "matched": "n",
             "count": 7
         },
         {
@@ -1326,12 +1326,12 @@
         },
         {
             "name": "n high torches",
-            "matched": "torch",
+            "matched": "n",
             "count": 7
         },
         {
             "name": "n sorc sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 7
         },
         {
@@ -1516,7 +1516,7 @@
         },
         {
             "name": "n high d torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 5
         },
         {
@@ -1526,7 +1526,7 @@
         },
         {
             "name": "n necro torch 1",
-            "matched": "n",
+            "matched": "torch",
             "count": 5
         },
         {
@@ -1756,12 +1756,12 @@
         },
         {
             "name": "n sin&sorctorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 4
         },
         {
             "name": "n asa&sorctorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 4
         },
         {
@@ -3678,12 +3678,12 @@
         },
         {
             "name": "normal act",
-            "matched": "act",
+            "matched": "norm",
             "count": 18
         },
         {
             "name": "normal act 3",
-            "matched": "act",
+            "matched": "norm",
             "count": 17
         },
         {
@@ -3778,7 +3778,7 @@
         },
         {
             "name": "normal act 2",
-            "matched": "act",
+            "matched": "norm",
             "count": 11
         },
         {
@@ -3798,7 +3798,7 @@
         },
         {
             "name": "norm levelin",
-            "matched": "norm",
+            "matched": "leveli",
             "count": 9
         },
         {
@@ -4003,7 +4003,7 @@
         },
         {
             "name": "acte andy",
-            "matched": "act",
+            "matched": "andy",
             "count": 5
         },
         {
@@ -4113,7 +4113,7 @@
         },
         {
             "name": "normal act 5",
-            "matched": "act",
+            "matched": "norm",
             "count": 4
         },
         {
@@ -4273,7 +4273,7 @@
         },
         {
             "name": "ancients norm",
-            "matched": "norm",
+            "matched": "anci",
             "count": 2
         },
         {
@@ -4458,7 +4458,7 @@
         },
         {
             "name": "normal act 4",
-            "matched": "act",
+            "matched": "norm",
             "count": 2
         },
         {
@@ -4553,7 +4553,7 @@
         },
         {
             "name": "normal tombin",
-            "matched": "tomb",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -4683,7 +4683,7 @@
         },
         {
             "name": "1act - normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -5058,7 +5058,7 @@
         {
             "name": "gord",
             "matched": "gord",
-            "count": 1273
+            "count": 1274
         },
         {
             "name": "n eld runes",
@@ -5491,6 +5491,11 @@
             "count": 7
         },
         {
+            "name": "123456789",
+            "matched": "123",
+            "count": 7
+        },
+        {
             "name": "123124",
             "matched": "123",
             "count": 6
@@ -5558,11 +5563,6 @@
         {
             "name": "need meph ess's",
             "matched": "meph",
-            "count": 6
-        },
-        {
-            "name": "123456789",
-            "matched": "123",
             "count": 6
         },
         {
@@ -6707,7 +6707,7 @@
         },
         {
             "name": "mf runs",
-            "matched": "mf",
+            "matched": "run",
             "count": 1
         },
         {
@@ -6762,7 +6762,7 @@
         },
         {
             "name": "14123awdasdfqwr",
-            "matched": "asd",
+            "matched": "123",
             "count": 1
         },
         {
@@ -7702,7 +7702,7 @@
         },
         {
             "name": "meph run 3",
-            "matched": "meph",
+            "matched": "run",
             "count": 1
         },
         {
@@ -8166,7 +8166,7 @@
         },
         {
             "name": "maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 34
         },
         {
@@ -8211,7 +8211,7 @@
         },
         {
             "name": "ineedmaps",
-            "matched": "maps",
+            "matched": "map",
             "count": 8
         },
         {
@@ -8306,7 +8306,7 @@
         },
         {
             "name": "desert maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 5
         },
         {
@@ -8336,7 +8336,7 @@
         },
         {
             "name": "public maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 4
         },
         {
@@ -8386,7 +8386,7 @@
         },
         {
             "name": "slow maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 3
         },
         {
@@ -8431,12 +8431,12 @@
         },
         {
             "name": "t maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 2
         },
         {
             "name": "t maps 2",
-            "matched": "maps",
+            "matched": "map",
             "count": 2
         },
         {
@@ -8486,7 +8486,7 @@
         },
         {
             "name": "omw to maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 2
         },
         {
@@ -8496,7 +8496,7 @@
         },
         {
             "name": "drew maps",
-            "matched": "maps",
+            "matched": "map",
             "count": 2
         },
         {
@@ -8536,7 +8536,7 @@
         },
         {
             "name": "maps?2",
-            "matched": "maps",
+            "matched": "map",
             "count": 1
         },
         {
@@ -8551,7 +8551,7 @@
         },
         {
             "name": "maps 3",
-            "matched": "maps",
+            "matched": "map",
             "count": 1
         },
         {
@@ -8596,7 +8596,7 @@
         },
         {
             "name": "maps-1",
-            "matched": "maps",
+            "matched": "map",
             "count": 1
         },
         {
@@ -8653,17 +8653,17 @@
         },
         {
             "name": "ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "help ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "o uberservice 1",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         }
     ]
