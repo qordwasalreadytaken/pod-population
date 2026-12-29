@@ -1,13 +1,15 @@
 {
-    "timestamp": "2026-12-29T14:46:00+00:00",
+    "timestamp": "2026-12-29T15:02:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 3,
+        "0": 1
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 3,
+        "0|0": 1
     },
     "activities": [
         {
@@ -16,6 +18,10 @@
         },
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
@@ -30,6 +36,10 @@
         },
         {
             "name": "n skinofflayed",
+            "count": 1
+        },
+        {
+            "name": "112345",
             "count": 1
         }
     ],
@@ -56,30 +66,39 @@
                 "matched": "n",
                 "count": 1
             }
+        ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "112345",
+                "matched": "123",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 13.0,
-        "unique_game_names": 3,
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 11.25,
+        "unique_game_names": 4,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 3,
+            "0|0": 1
         },
         "activities": {
             "Other": 2,
-            "Trade": 1
+            "Trade": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "0|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
