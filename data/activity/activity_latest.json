@@ -1,29 +1,35 @@
 {
-    "timestamp": "2026-12-29T10:16:00+00:00",
+    "timestamp": "2026-12-29T10:33:00+00:00",
     "difficulty": {
         "2": 1,
+        "1": 1,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 1
+            "name": "Misc. Public MF Runs",
+            "count": 2
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
             "name": "what do u need",
+            "count": 1
+        },
+        {
+            "name": "gord",
             "count": 1
         },
         {
@@ -43,6 +49,11 @@
     "classified_games": {
         "Misc. Public MF Runs": [
             {
+                "name": "gord",
+                "matched": "gord",
+                "count": 1
+            },
+            {
                 "name": "123456789",
                 "matched": "123",
                 "count": 1
@@ -50,24 +61,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 11.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 9.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
+            "1|0": 1,
             "0|0": 1
         },
         "activities": {
             "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Misc. Public MF Runs": 2
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|0": 1
+        },
+        "activities": {
+            "Misc. Public MF Runs": 1
+        }
     }
 }
