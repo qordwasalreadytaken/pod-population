@@ -1,19 +1,23 @@
 {
-    "timestamp": "2026-12-29T17:02:00+00:00",
+    "timestamp": "2026-12-29T17:16:00+00:00",
     "difficulty": {
         "2": 1,
-        "0": 1
+        "0": 2
     },
     "mode": {
-        "0": 2
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "0|0": 1
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Other",
             "count": 1
         },
         {
@@ -27,11 +31,23 @@
             "count": 1
         },
         {
+            "name": "noah",
+            "count": 1
+        },
+        {
             "name": "1123484",
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "noah",
+            "count": 2,
+            "examples": [
+                "noah"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
@@ -49,24 +65,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 10.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 8.33,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "0|0": 1
+            "0|0": 2
         },
         "activities": {
             "Trade": 1,
+            "Other": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
