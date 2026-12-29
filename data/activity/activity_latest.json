@@ -1,16 +1,14 @@
 {
-    "timestamp": "2026-12-29T00:08:00+00:00",
+    "timestamp": "2026-12-29T00:40:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1,
+        "2": 2,
         "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1,
+        "2|0": 2,
         "0|0": 1
     },
     "activities": [
@@ -21,11 +19,11 @@
     ],
     "top_games": [
         {
-            "name": "sdfd",
+            "name": "anyone here",
             "count": 1
         },
         {
-            "name": "anyone here",
+            "name": "sdfd",
             "count": 1
         },
         {
@@ -35,17 +33,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "sdfd",
-            "count": 2,
-            "examples": [
-                "sdfd"
-            ]
-        },
-        {
             "normalized": "anyone here",
             "count": 2,
             "examples": [
                 "anyone here"
+            ]
+        },
+        {
+            "normalized": "sdfd",
+            "count": 2,
+            "examples": [
+                "sdfd"
             ]
         },
         {
@@ -62,12 +60,11 @@
         "public_games": 3,
         "average_name_length": 7.0,
         "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1,
+            "2|0": 2,
             "0|0": 1
         },
         "activities": {
@@ -76,11 +73,10 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     }
 }
