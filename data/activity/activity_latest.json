@@ -1,20 +1,22 @@
 {
-    "timestamp": "2026-12-30T23:16:00+00:00",
+    "timestamp": "2026-12-30T23:31:00+00:00",
     "difficulty": {
-        "2": 3,
-        "0": 2
+        "2": 4,
+        "1": 1,
+        "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 6
     },
     "difficulty_mode": {
-        "2|0": 3,
-        "0|0": 2
+        "2|0": 4,
+        "1|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 4
         },
         {
             "name": "Baal",
@@ -27,7 +29,11 @@
     ],
     "top_games": [
         {
-            "name": "givemejah 19",
+            "name": "ukr",
+            "count": 2
+        },
+        {
+            "name": "givemejah 20",
             "count": 1
         },
         {
@@ -39,27 +45,23 @@
             "count": 1
         },
         {
-            "name": "ukr",
-            "count": 1
-        },
-        {
             "name": "weqeqweqwewqe",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "givemejah #",
-            "count": 2,
+            "normalized": "ukr",
+            "count": 4,
             "examples": [
-                "givemejah 19"
+                "ukr"
             ]
         },
         {
-            "normalized": "ukr",
+            "normalized": "givemejah #",
             "count": 2,
             "examples": [
-                "ukr"
+                "givemejah 20"
             ]
         },
         {
@@ -88,28 +90,31 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 5,
+        "public_games": 6,
         "average_name_length": 10.6,
-        "unique_game_names": 5,
-        "unique_game_starts": 1
+        "unique_game_names": 6,
+        "unique_game_starts": 4
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
-            "0|0": 2
+            "2|0": 4,
+            "1|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Other": 3,
+            "Other": 4,
             "Baal": 1,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "2|0": 3,
+            "1|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 3,
+            "Baal": 1
         }
     }
 }
