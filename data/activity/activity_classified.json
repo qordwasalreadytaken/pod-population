@@ -761,7 +761,7 @@
         },
         {
             "name": "n necro torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 51
         },
         {
@@ -841,7 +841,7 @@
         },
         {
             "name": "n sorc&sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 34
         },
         {
@@ -941,7 +941,7 @@
         },
         {
             "name": "n high sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 22
         },
         {
@@ -1011,7 +1011,7 @@
         },
         {
             "name": "n nec torch 1",
-            "matched": "n",
+            "matched": "torch",
             "count": 16
         },
         {
@@ -1026,7 +1026,7 @@
         },
         {
             "name": "n nec torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 15
         },
         {
@@ -1076,7 +1076,7 @@
         },
         {
             "name": "buy torch necro",
-            "matched": "torch",
+            "matched": "buy",
             "count": 12
         },
         {
@@ -1261,7 +1261,7 @@
         },
         {
             "name": "n sorc_sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 8
         },
         {
@@ -1326,17 +1326,17 @@
         },
         {
             "name": "n 55poison red",
-            "matched": "n",
+            "matched": "iso",
             "count": 7
         },
         {
             "name": "n high torches",
-            "matched": "n",
+            "matched": "torch",
             "count": 7
         },
         {
             "name": "n sorc sintorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 7
         },
         {
@@ -1396,7 +1396,7 @@
         },
         {
             "name": "n ntorch o bto",
-            "matched": "torch",
+            "matched": "n",
             "count": 6
         },
         {
@@ -1416,7 +1416,7 @@
         },
         {
             "name": "n nec torch 2",
-            "matched": "n",
+            "matched": "torch",
             "count": 6
         },
         {
@@ -1516,7 +1516,7 @@
         },
         {
             "name": "n nec torch 4",
-            "matched": "n",
+            "matched": "torch",
             "count": 5
         },
         {
@@ -1676,7 +1676,7 @@
         },
         {
             "name": "n poisonb gc",
-            "matched": "iso",
+            "matched": "n",
             "count": 4
         },
         {
@@ -1721,7 +1721,7 @@
         },
         {
             "name": "n druidtorch",
-            "matched": "torch",
+            "matched": "n",
             "count": 4
         },
         {
@@ -1761,12 +1761,12 @@
         },
         {
             "name": "n sin&sorctorch",
-            "matched": "n",
+            "matched": "torch",
             "count": 4
         },
         {
             "name": "n asa&sorctorch",
-            "matched": "n",
+            "matched": "torch",
             "count": 4
         },
         {
@@ -2570,6 +2570,11 @@
             "count": 2
         },
         {
+            "name": "n nosferatu 1",
+            "matched": "n",
+            "count": 2
+        },
+        {
             "name": "n paladin gear",
             "matched": "n",
             "count": 1
@@ -2606,7 +2611,7 @@
         },
         {
             "name": "n nec torch :)",
-            "matched": "n",
+            "matched": "torch",
             "count": 1
         },
         {
@@ -2791,7 +2796,7 @@
         },
         {
             "name": "n oocs wuw",
-            "matched": "wuw",
+            "matched": "n",
             "count": 1
         },
         {
@@ -3456,7 +3461,7 @@
         },
         {
             "name": "n nec torch 3",
-            "matched": "n",
+            "matched": "torch",
             "count": 1
         },
         {
@@ -3618,11 +3623,6 @@
             "name": "n soj-spider 2",
             "matched": "n",
             "count": 1
-        },
-        {
-            "name": "n nosferatu 1",
-            "matched": "n",
-            "count": 1
         }
     ],
     "Leveling": [
@@ -3743,7 +3743,7 @@
         },
         {
             "name": "act 1 andariel",
-            "matched": "andar",
+            "matched": "act",
             "count": 12
         },
         {
@@ -3813,7 +3813,7 @@
         },
         {
             "name": "act 1 start",
-            "matched": "start",
+            "matched": "act",
             "count": 9
         },
         {
@@ -3873,7 +3873,7 @@
         },
         {
             "name": "act 2 normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 8
         },
         {
@@ -3938,7 +3938,7 @@
         },
         {
             "name": "act 2 - normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 6
         },
         {
@@ -3958,7 +3958,7 @@
         },
         {
             "name": "act 2 start",
-            "matched": "start",
+            "matched": "act",
             "count": 6
         },
         {
@@ -4023,7 +4023,7 @@
         },
         {
             "name": "tristnorm",
-            "matched": "trist",
+            "matched": "norm",
             "count": 5
         },
         {
@@ -4128,7 +4128,7 @@
         },
         {
             "name": "act 1 norm",
-            "matched": "norm",
+            "matched": "act",
             "count": 4
         },
         {
@@ -4168,7 +4168,7 @@
         },
         {
             "name": "act 1 andy",
-            "matched": "andy",
+            "matched": "act",
             "count": 4
         },
         {
@@ -4263,7 +4263,7 @@
         },
         {
             "name": "act 5 start",
-            "matched": "start",
+            "matched": "act",
             "count": 3
         },
         {
@@ -4563,7 +4563,7 @@
         },
         {
             "name": "normal tombin",
-            "matched": "tomb",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -4588,7 +4588,7 @@
         },
         {
             "name": "act start",
-            "matched": "start",
+            "matched": "act",
             "count": 1
         },
         {
@@ -5467,7 +5467,7 @@
         },
         {
             "name": "dasdff",
-            "matched": "asd",
+            "matched": "asdff",
             "count": 8
         },
         {
@@ -6817,7 +6817,7 @@
         },
         {
             "name": "14123awdasdfqwr",
-            "matched": "123",
+            "matched": "asd",
             "count": 1
         },
         {
@@ -7607,7 +7607,7 @@
         },
         {
             "name": "asdff",
-            "matched": "asd",
+            "matched": "asdff",
             "count": 1
         },
         {
@@ -7757,7 +7757,7 @@
         },
         {
             "name": "meph run 3",
-            "matched": "run",
+            "matched": "meph",
             "count": 1
         },
         {
@@ -7974,7 +7974,7 @@
         },
         {
             "name": "arcane chaos 3",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 2
         },
         {
@@ -8179,7 +8179,7 @@
         },
         {
             "name": "arcane chaos 2",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 1
         },
         {
@@ -8743,17 +8743,17 @@
         },
         {
             "name": "ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "help ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "o uberservice 1",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         }
     ]
