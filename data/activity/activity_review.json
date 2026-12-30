@@ -592,6 +592,13 @@
         ]
     },
     {
+        "normalized": "newgame",
+        "count": 60,
+        "examples": [
+            "newgame"
+        ]
+    },
+    {
         "normalized": "vtbscorskilers",
         "count": 60,
         "examples": [
@@ -610,13 +617,6 @@
         "count": 58,
         "examples": [
             "dsd"
-        ]
-    },
-    {
-        "normalized": "newgame",
-        "count": 58,
-        "examples": [
-            "newgame"
         ]
     },
     {
@@ -1190,6 +1190,19 @@
         ]
     },
     {
+        "normalized": "givestuuf #",
+        "count": 32,
+        "examples": [
+            "givestuuf 02",
+            "givestuuf 3",
+            "givestuuf 4",
+            "givestuuf 5",
+            "givestuuf 6",
+            "givestuuf 7",
+            "givestuuf 8"
+        ]
+    },
+    {
         "normalized": "a nm",
         "count": 30,
         "examples": [
@@ -1321,19 +1334,6 @@
         "count": 30,
         "examples": [
             "help me plz"
-        ]
-    },
-    {
-        "normalized": "givestuuf #",
-        "count": 30,
-        "examples": [
-            "givestuuf 02",
-            "givestuuf 3",
-            "givestuuf 4",
-            "givestuuf 5",
-            "givestuuf 6",
-            "givestuuf 7",
-            "givestuuf 8"
         ]
     },
     {
@@ -15556,6 +15556,13 @@
         "count": 2,
         "examples": [
             "help kill csplz"
+        ]
+    },
+    {
+        "normalized": "lo # sorc t",
+        "count": 2,
+        "examples": [
+            "lo 4 sorc t"
         ]
     }
 ]
