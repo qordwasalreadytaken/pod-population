@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-30T21:46:00+00:00",
+    "timestamp": "2026-12-30T22:02:00+00:00",
     "difficulty": {
         "2": 2,
         "1": 1,
@@ -25,7 +25,7 @@
     ],
     "top_games": [
         {
-            "name": "givemejah 8",
+            "name": "givemejah 10",
             "count": 1
         },
         {
@@ -50,7 +50,7 @@
             "normalized": "givemejah #",
             "count": 2,
             "examples": [
-                "givemejah 8"
+                "givemejah 10"
             ]
         },
         {
@@ -87,9 +87,9 @@
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 9.0,
+        "average_name_length": 9.2,
         "unique_game_names": 5,
-        "unique_game_starts": 3
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -104,12 +104,10 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 3
+            "Other": 1
         }
     }
 }
