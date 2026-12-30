@@ -1,95 +1,78 @@
 {
-    "timestamp": "2026-12-30T03:03:00+00:00",
+    "timestamp": "2026-12-30T03:19:00+00:00",
     "difficulty": {
-        "2": 2,
-        "0": 2
+        "2": 1,
+        "0": 1
     },
     "mode": {
-        "0": 4
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 2,
-        "0|0": 2
+        "2|0": 1,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 3
+            "name": "Maps",
+            "count": 1
         },
         {
-            "name": "Maps",
+            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "help hell plz",
+            "name": "map hackers 3",
             "count": 1
         },
         {
-            "name": "map hackers",
-            "count": 1
-        },
-        {
-            "name": "goreto",
-            "count": 1
-        },
-        {
-            "name": "newgame",
+            "name": "asd",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "help hell plz",
-            "count": 2,
-            "examples": [
-                "help hell plz"
-            ]
-        },
-        {
-            "normalized": "goreto",
-            "count": 2,
-            "examples": [
-                "goreto"
-            ]
-        },
-        {
-            "normalized": "newgame",
-            "count": 2,
-            "examples": [
-                "newgame"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Maps": [
             {
-                "name": "map hackers",
+                "name": "map hackers 3",
                 "matched": "map",
+                "count": 1
+            }
+        ],
+        "Misc. Public MF Runs": [
+            {
+                "name": "asd",
+                "matched": "asd",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 9.25,
-        "unique_game_names": 4,
-        "unique_game_starts": 0
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 8.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 2
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
-            "Other": 3,
-            "Maps": 1
+            "Maps": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1,
+            "0|0": 1
+        },
+        "activities": {
+            "Maps": 1,
+            "Misc. Public MF Runs": 1
+        }
     }
 }
