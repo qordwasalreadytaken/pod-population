@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-30T02:46:00+00:00",
+    "timestamp": "2026-12-30T03:03:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 2,
         "0": 2
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|0": 2,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         },
         {
             "name": "Maps",
@@ -24,7 +24,7 @@
     "top_games": [
         {
             "name": "help hell plz",
-            "count": 2
+            "count": 1
         },
         {
             "name": "map hackers",
@@ -42,7 +42,7 @@
     "unknown_games": [
         {
             "normalized": "help hell plz",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "help hell plz"
             ]
@@ -73,28 +73,23 @@
     },
     "interesting": {
         "unique_names": 4,
-        "public_games": 5,
+        "public_games": 4,
         "average_name_length": 9.25,
-        "unique_game_names": 5,
-        "unique_game_starts": 3
+        "unique_game_names": 4,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
+            "2|0": 2,
             "0|0": 2
         },
         "activities": {
-            "Other": 4,
+            "Other": 3,
             "Maps": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "2|0": 3
-        },
-        "activities": {
-            "Other": 2,
-            "Maps": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
