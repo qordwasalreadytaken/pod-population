@@ -613,6 +613,13 @@
         ]
     },
     {
+        "normalized": "newgame",
+        "count": 58,
+        "examples": [
+            "newgame"
+        ]
+    },
+    {
         "normalized": "knight mare",
         "count": 58,
         "examples": [
@@ -629,13 +636,6 @@
             "javel grow 4",
             "javel grow 6",
             "javel grow 8"
-        ]
-    },
-    {
-        "normalized": "newgame",
-        "count": 56,
-        "examples": [
-            "newgame"
         ]
     },
     {
@@ -1324,6 +1324,19 @@
         ]
     },
     {
+        "normalized": "givestuuf #",
+        "count": 30,
+        "examples": [
+            "givestuuf 02",
+            "givestuuf 3",
+            "givestuuf 4",
+            "givestuuf 5",
+            "givestuuf 6",
+            "givestuuf 7",
+            "givestuuf 8"
+        ]
+    },
+    {
         "normalized": "ewq",
         "count": 28,
         "examples": [
@@ -1461,18 +1474,6 @@
         "count": 28,
         "examples": [
             "nsoj clen-fcr"
-        ]
-    },
-    {
-        "normalized": "givestuuf #",
-        "count": 28,
-        "examples": [
-            "givestuuf 02",
-            "givestuuf 3",
-            "givestuuf 4",
-            "givestuuf 5",
-            "givestuuf 6",
-            "givestuuf 7"
         ]
     },
     {
@@ -15548,6 +15549,13 @@
         "count": 2,
         "examples": [
             "new here hel"
+        ]
+    },
+    {
+        "normalized": "help kill csplz",
+        "count": 2,
+        "examples": [
+            "help kill csplz"
         ]
     }
 ]

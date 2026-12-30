@@ -1,24 +1,20 @@
 {
-    "timestamp": "2026-12-29T23:46:00+00:00",
+    "timestamp": "2026-12-30T00:08:00+00:00",
     "difficulty": {
-        "2": 7,
+        "2": 4,
         "0": 1
     },
     "mode": {
-        "0": 8
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 7,
+        "2|0": 4,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 5
-        },
-        {
-            "name": "Chaos",
-            "count": 1
+            "count": 3
         },
         {
             "name": "Trade",
@@ -31,15 +27,7 @@
     ],
     "top_games": [
         {
-            "name": "givestuuf 7",
-            "count": 1
-        },
-        {
-            "name": "help cs plz",
-            "count": 1
-        },
-        {
-            "name": "givestuuf 6",
+            "name": "help kill csplz",
             "count": 1
         },
         {
@@ -47,15 +35,11 @@
             "count": 1
         },
         {
+            "name": "givestuuf 8",
+            "count": 1
+        },
+        {
             "name": "gord",
-            "count": 1
-        },
-        {
-            "name": "givestuuf 5",
-            "count": 1
-        },
-        {
-            "name": "new here help",
             "count": 1
         },
         {
@@ -65,19 +49,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "givestuuf #",
-            "count": 6,
+            "normalized": "help kill csplz",
+            "count": 2,
             "examples": [
-                "givestuuf 5",
-                "givestuuf 6",
-                "givestuuf 7"
+                "help kill csplz"
             ]
         },
         {
-            "normalized": "new here help",
+            "normalized": "givestuuf #",
             "count": 2,
             "examples": [
-                "new here help"
+                "givestuuf 8"
             ]
         },
         {
@@ -89,13 +71,6 @@
         }
     ],
     "classified_games": {
-        "Chaos": [
-            {
-                "name": "help cs plz",
-                "matched": "cs",
-                "count": 1
-            }
-        ],
         "Trade": [
             {
                 "name": "n nosferatu c",
@@ -112,34 +87,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 8,
-        "public_games": 8,
-        "average_name_length": 10.12,
-        "unique_game_names": 8,
-        "unique_game_starts": 8
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 10.0,
+        "unique_game_names": 5,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 7,
+            "2|0": 4,
             "0|0": 1
         },
         "activities": {
-            "Other": 5,
-            "Chaos": 1,
+            "Other": 3,
             "Trade": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 7,
-            "0|0": 1
+            "2|0": 3
         },
         "activities": {
-            "Other": 5,
-            "Chaos": 1,
-            "Trade": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 2,
+            "Trade": 1
         }
     }
 }
