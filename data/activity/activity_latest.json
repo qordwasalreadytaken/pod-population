@@ -1,24 +1,24 @@
 {
-    "timestamp": "2026-12-30T17:16:00+00:00",
+    "timestamp": "2026-12-30T17:32:00+00:00",
     "difficulty": {
-        "0": 4
+        "0": 3
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "0|0": 4
+        "0|0": 3
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         }
     ],
     "top_games": [
         {
             "name": "qqqqqqqqq",
-            "count": 2
+            "count": 1
         },
         {
             "name": "toll",
@@ -32,7 +32,7 @@
     "unknown_games": [
         {
             "normalized": "qqqqqqqqq",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "qqqqqqqqq"
             ]
@@ -55,25 +55,21 @@
     "classified_games": {},
     "interesting": {
         "unique_names": 3,
-        "public_games": 4,
+        "public_games": 3,
         "average_name_length": 8.67,
-        "unique_game_names": 4,
-        "unique_game_starts": 1
+        "unique_game_names": 3,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "0|0": 4
+            "0|0": 3
         },
         "activities": {
-            "Other": 4
+            "Other": 3
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {
-            "0|0": 1
-        },
-        "activities": {
-            "Other": 1
-        }
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
