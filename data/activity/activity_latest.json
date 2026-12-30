@@ -1,29 +1,25 @@
 {
-    "timestamp": "2026-12-30T03:19:00+00:00",
+    "timestamp": "2026-12-30T03:33:00+00:00",
     "difficulty": {
-        "2": 1,
+        "1": 1,
         "0": 1
     },
     "mode": {
         "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1,
+        "1|0": 1,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Maps",
-            "count": 1
-        },
-        {
             "name": "Misc. Public MF Runs",
-            "count": 1
+            "count": 2
         }
     ],
     "top_games": [
         {
-            "name": "map hackers 3",
+            "name": "45123465",
             "count": 1
         },
         {
@@ -33,14 +29,12 @@
     ],
     "unknown_games": [],
     "classified_games": {
-        "Maps": [
-            {
-                "name": "map hackers 3",
-                "matched": "map",
-                "count": 1
-            }
-        ],
         "Misc. Public MF Runs": [
+            {
+                "name": "45123465",
+                "matched": "123",
+                "count": 1
+            },
             {
                 "name": "asd",
                 "matched": "asd",
@@ -51,27 +45,24 @@
     "interesting": {
         "unique_names": 2,
         "public_games": 2,
-        "average_name_length": 8.0,
+        "average_name_length": 5.5,
         "unique_game_names": 2,
-        "unique_game_starts": 2
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
+            "1|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Maps": 1,
-            "Misc. Public MF Runs": 1
+            "Misc. Public MF Runs": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "1|0": 1
         },
         "activities": {
-            "Maps": 1,
             "Misc. Public MF Runs": 1
         }
     }
