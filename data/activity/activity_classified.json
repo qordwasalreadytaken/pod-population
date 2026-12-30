@@ -488,6 +488,11 @@
             "count": 2
         },
         {
+            "name": "help baal hell",
+            "matched": "baal",
+            "count": 2
+        },
+        {
             "name": "baal 8",
             "matched": "baal",
             "count": 1
@@ -820,6 +825,11 @@
             "count": 39
         },
         {
+            "name": "n nosferatu",
+            "matched": "n",
+            "count": 37
+        },
+        {
             "name": "n ias allr jew",
             "matched": "n",
             "count": 36
@@ -827,11 +837,6 @@
         {
             "name": "n torch necro",
             "matched": "torch",
-            "count": 35
-        },
-        {
-            "name": "n nosferatu",
-            "matched": "n",
             "count": 35
         },
         {
@@ -1526,7 +1531,7 @@
         },
         {
             "name": "n high d torch",
-            "matched": "n",
+            "matched": "torch",
             "count": 5
         },
         {
@@ -1536,7 +1541,7 @@
         },
         {
             "name": "n necro torch 1",
-            "matched": "n",
+            "matched": "torch",
             "count": 5
         },
         {
@@ -3703,12 +3708,12 @@
         },
         {
             "name": "normal act",
-            "matched": "act",
+            "matched": "norm",
             "count": 18
         },
         {
             "name": "normal act 3",
-            "matched": "act",
+            "matched": "norm",
             "count": 17
         },
         {
@@ -3803,7 +3808,7 @@
         },
         {
             "name": "normal act 2",
-            "matched": "act",
+            "matched": "norm",
             "count": 11
         },
         {
@@ -3823,12 +3828,12 @@
         },
         {
             "name": "norm levelin",
-            "matched": "norm",
+            "matched": "leveli",
             "count": 9
         },
         {
             "name": "act 1 start",
-            "matched": "act",
+            "matched": "start",
             "count": 9
         },
         {
@@ -3888,7 +3893,7 @@
         },
         {
             "name": "act 2 normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 8
         },
         {
@@ -3953,7 +3958,7 @@
         },
         {
             "name": "act 2 - normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 6
         },
         {
@@ -3973,7 +3978,7 @@
         },
         {
             "name": "act 2 start",
-            "matched": "act",
+            "matched": "start",
             "count": 6
         },
         {
@@ -3983,7 +3988,7 @@
         },
         {
             "name": "act norm",
-            "matched": "norm",
+            "matched": "act",
             "count": 6
         },
         {
@@ -4138,12 +4143,12 @@
         },
         {
             "name": "normal act 5",
-            "matched": "act",
+            "matched": "norm",
             "count": 4
         },
         {
             "name": "act 1 norm",
-            "matched": "norm",
+            "matched": "act",
             "count": 4
         },
         {
@@ -4183,7 +4188,7 @@
         },
         {
             "name": "act 1 andy",
-            "matched": "andy",
+            "matched": "act",
             "count": 4
         },
         {
@@ -4278,7 +4283,7 @@
         },
         {
             "name": "act 5 start",
-            "matched": "act",
+            "matched": "start",
             "count": 3
         },
         {
@@ -4333,7 +4338,7 @@
         },
         {
             "name": "acte 5 exp",
-            "matched": "act",
+            "matched": "exp",
             "count": 2
         },
         {
@@ -4483,7 +4488,7 @@
         },
         {
             "name": "normal act 4",
-            "matched": "act",
+            "matched": "norm",
             "count": 2
         },
         {
@@ -4578,7 +4583,7 @@
         },
         {
             "name": "normal tombin",
-            "matched": "tomb",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -4603,7 +4608,7 @@
         },
         {
             "name": "act start",
-            "matched": "act",
+            "matched": "start",
             "count": 1
         },
         {
@@ -4708,7 +4713,7 @@
         },
         {
             "name": "1act - normal",
-            "matched": "act",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -4748,7 +4753,7 @@
         },
         {
             "name": "act normies",
-            "matched": "act",
+            "matched": "norm",
             "count": 1
         },
         {
@@ -6782,7 +6787,7 @@
         },
         {
             "name": "mf runs",
-            "matched": "run",
+            "matched": "mf",
             "count": 1
         },
         {
@@ -7772,7 +7777,7 @@
         },
         {
             "name": "meph run 3",
-            "matched": "meph",
+            "matched": "run",
             "count": 1
         },
         {
@@ -7989,7 +7994,7 @@
         },
         {
             "name": "arcane chaos 3",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 2
         },
         {
@@ -8194,7 +8199,7 @@
         },
         {
             "name": "arcane chaos 2",
-            "matched": "chaos",
+            "matched": "arcane",
             "count": 1
         },
         {
@@ -8316,7 +8321,7 @@
         },
         {
             "name": "sunday mapping",
-            "matched": "map",
+            "matched": "mapping",
             "count": 7
         },
         {
@@ -8416,7 +8421,7 @@
         },
         {
             "name": "mapping 1",
-            "matched": "map",
+            "matched": "mapping",
             "count": 4
         },
         {
@@ -8571,7 +8576,7 @@
         },
         {
             "name": "chill mapping",
-            "matched": "map",
+            "matched": "mapping",
             "count": 2
         },
         {
@@ -8631,7 +8636,7 @@
         },
         {
             "name": "mapping 2",
-            "matched": "map",
+            "matched": "mapping",
             "count": 1
         },
         {
@@ -8641,7 +8646,7 @@
         },
         {
             "name": "mapping",
-            "matched": "map",
+            "matched": "mapping",
             "count": 1
         },
         {
@@ -8758,17 +8763,17 @@
         },
         {
             "name": "ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "help ubers",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         },
         {
             "name": "o uberservice 1",
-            "matched": "uber",
+            "matched": "ubers",
             "count": 1
         }
     ]
