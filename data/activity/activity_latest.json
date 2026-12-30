@@ -1,25 +1,29 @@
 {
-    "timestamp": "2026-12-30T02:04:00+00:00",
+    "timestamp": "2026-12-30T02:20:00+00:00",
     "difficulty": {
-        "2": 1,
-        "0": 1
-    },
-    "mode": {
+        "2": 2,
         "0": 2
     },
+    "mode": {
+        "0": 4
+    },
     "difficulty_mode": {
-        "2|0": 1,
-        "0|0": 1
+        "2|0": 2,
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 4
         }
     ],
     "top_games": [
         {
-            "name": "givestuuf 9",
+            "name": "help hell plz",
+            "count": 2
+        },
+        {
+            "name": "goreto",
             "count": 1
         },
         {
@@ -29,10 +33,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "givestuuf #",
+            "normalized": "help hell plz",
+            "count": 4,
+            "examples": [
+                "help hell plz"
+            ]
+        },
+        {
+            "normalized": "goreto",
             "count": 2,
             "examples": [
-                "givestuuf 9"
+                "goreto"
             ]
         },
         {
@@ -45,23 +56,28 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 8.67,
+        "unique_game_names": 4,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "2|0": 2,
+            "0|0": 2
         },
         "activities": {
-            "Other": 2
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 2,
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 3
+        }
     }
 }
