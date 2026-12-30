@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-30T19:16:00+00:00",
+    "timestamp": "2026-12-30T19:31:00+00:00",
     "difficulty": {
         "2": 1,
-        "0": 4
+        "0": 2
     },
     "mode": {
-        "0": 5
+        "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "0|0": 4
+        "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -23,11 +23,7 @@
     ],
     "top_games": [
         {
-            "name": "413241",
-            "count": 1
-        },
-        {
-            "name": "wikid klownz",
+            "name": "1432412",
             "count": 1
         },
         {
@@ -37,10 +33,6 @@
         {
             "name": "qqqqqqqqq",
             "count": 1
-        },
-        {
-            "name": "weqeqweqwewqe",
-            "count": 1
         }
     ],
     "unknown_games": [
@@ -48,14 +40,7 @@
             "normalized": "#",
             "count": 2,
             "examples": [
-                "413241"
-            ]
-        },
-        {
-            "normalized": "wikid klownz",
-            "count": 2,
-            "examples": [
-                "wikid klownz"
+                "1432412"
             ]
         },
         {
@@ -63,13 +48,6 @@
             "count": 2,
             "examples": [
                 "qqqqqqqqq"
-            ]
-        },
-        {
-            "normalized": "weqeqweqwewqe",
-            "count": 2,
-            "examples": [
-                "weqeqweqwewqe"
             ]
         }
     ],
@@ -83,19 +61,19 @@
         ]
     },
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 8.8,
-        "unique_game_names": 5,
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.67,
+        "unique_game_names": 3,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "0|0": 4
+            "0|0": 2
         },
         "activities": {
-            "Other": 4,
+            "Other": 2,
             "Misc. Public MF Runs": 1
         }
     },
