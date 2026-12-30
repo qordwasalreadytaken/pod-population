@@ -1,37 +1,33 @@
 {
-    "timestamp": "2026-12-30T10:46:00+00:00",
+    "timestamp": "2026-12-30T11:02:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 3,
         "0": 1
     },
     "mode": {
-        "0": 5
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 3,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 5
+            "count": 4
         }
     ],
     "top_games": [
         {
-            "name": "345234",
+            "name": "need freejah 02",
+            "count": 1
+        },
+        {
+            "name": "43413",
             "count": 1
         },
         {
             "name": "hell",
-            "count": 1
-        },
-        {
-            "name": "adfadsg",
-            "count": 1
-        },
-        {
-            "name": "111111112",
             "count": 1
         },
         {
@@ -41,11 +37,17 @@
     ],
     "unknown_games": [
         {
-            "normalized": "#",
-            "count": 4,
+            "normalized": "need freejah #",
+            "count": 2,
             "examples": [
-                "111111112",
-                "345234"
+                "need freejah 02"
+            ]
+        },
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "43413"
             ]
         },
         {
@@ -53,13 +55,6 @@
             "count": 2,
             "examples": [
                 "hell"
-            ]
-        },
-        {
-            "normalized": "adfadsg",
-            "count": 2,
-            "examples": [
-                "adfadsg"
             ]
         },
         {
@@ -72,27 +67,27 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 6.8,
-        "unique_game_names": 5,
-        "unique_game_starts": 3
+        "unique_names": 4,
+        "public_games": 4,
+        "average_name_length": 8.0,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
+            "2|0": 3,
             "0|0": 1
         },
         "activities": {
-            "Other": 5
+            "Other": 4
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 2
         },
         "activities": {
-            "Other": 3
+            "Other": 2
         }
     }
 }
