@@ -1,24 +1,20 @@
 {
-    "timestamp": "2026-12-30T18:46:00+00:00",
+    "timestamp": "2026-12-30T19:02:00+00:00",
     "difficulty": {
-        "1": 1,
+        "2": 1,
         "0": 4
     },
     "mode": {
         "0": 5
     },
     "difficulty_mode": {
-        "1|0": 1,
+        "2|0": 1,
         "0|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
-        },
-        {
-            "name": "Baal",
-            "count": 1
+            "count": 4
         },
         {
             "name": "Misc. Public MF Runs",
@@ -27,7 +23,7 @@
     ],
     "top_games": [
         {
-            "name": "nm baal",
+            "name": "qefa",
             "count": 1
         },
         {
@@ -48,6 +44,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "qefa",
+            "count": 2,
+            "examples": [
+                "qefa"
+            ]
+        },
         {
             "normalized": "wikid klownz",
             "count": 2,
@@ -71,13 +74,6 @@
         }
     ],
     "classified_games": {
-        "Baal": [
-            {
-                "name": "nm baal",
-                "matched": "baal",
-                "count": 1
-            }
-        ],
         "Misc. Public MF Runs": [
             {
                 "name": "gord",
@@ -89,27 +85,26 @@
     "interesting": {
         "unique_names": 5,
         "public_games": 5,
-        "average_name_length": 9.0,
+        "average_name_length": 8.4,
         "unique_game_names": 5,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "1|0": 1,
+            "2|0": 1,
             "0|0": 4
         },
         "activities": {
-            "Baal": 1,
-            "Other": 3,
+            "Other": 4,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Baal": 1
+            "Other": 1
         }
     }
 }
