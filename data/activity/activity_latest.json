@@ -1,20 +1,20 @@
 {
-    "timestamp": "2026-12-30T23:02:00+00:00",
+    "timestamp": "2026-12-30T23:16:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 3,
         "0": 2
     },
     "mode": {
-        "0": 6
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 3,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         },
         {
             "name": "Baal",
@@ -28,10 +28,6 @@
     "top_games": [
         {
             "name": "givemejah 19",
-            "count": 1
-        },
-        {
-            "name": "givemejah 18",
             "count": 1
         },
         {
@@ -54,9 +50,8 @@
     "unknown_games": [
         {
             "normalized": "givemejah #",
-            "count": 4,
+            "count": 2,
             "examples": [
-                "givemejah 18",
                 "givemejah 19"
             ]
         },
@@ -92,29 +87,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 10.83,
-        "unique_game_names": 6,
-        "unique_game_starts": 2
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 10.6,
+        "unique_game_names": 5,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
+            "2|0": 3,
             "0|0": 2
         },
         "activities": {
-            "Other": 4,
+            "Other": 3,
             "Baal": 1,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "0|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     }
 }
