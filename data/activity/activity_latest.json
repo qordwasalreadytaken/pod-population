@@ -1,9 +1,9 @@
 {
-    "timestamp": "2026-12-31T05:46:00+00:00",
+    "timestamp": "2026-12-31T06:04:00+00:00",
     "difficulty": {
-        "2": 1,
+        "2": 2,
         "1": 1,
-        "0": 2
+        "0": 1
     },
     "mode": {
         "1": 1,
@@ -11,37 +11,39 @@
     },
     "difficulty_mode": {
         "2|1": 1,
+        "2|0": 1,
         "1|0": 1,
-        "0|0": 2
+        "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "ukr",
-            "count": 2
-        },
         {
             "name": "dfd",
             "count": 1
         },
         {
+            "name": "n nosferatu",
+            "count": 1
+        },
+        {
             "name": "qqqqqqq",
+            "count": 1
+        },
+        {
+            "name": "ukr",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "ukr",
-            "count": 4,
-            "examples": [
-                "ukr"
-            ]
-        },
         {
             "normalized": "dfd",
             "count": 2,
@@ -55,32 +57,49 @@
             "examples": [
                 "qqqqqqq"
             ]
+        },
+        {
+            "normalized": "ukr",
+            "count": 2,
+            "examples": [
+                "ukr"
+            ]
         }
     ],
-    "classified_games": {},
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "n nosferatu",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
-        "unique_names": 3,
+        "unique_names": 4,
         "public_games": 4,
-        "average_name_length": 4.33,
+        "average_name_length": 6.0,
         "unique_game_names": 4,
-        "unique_game_starts": 2
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|1": 1,
+            "2|0": 1,
             "1|0": 1,
-            "0|0": 2
+            "0|0": 1
         },
         "activities": {
-            "Other": 4
+            "Other": 3,
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 2
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Trade": 1
         }
     }
 }
