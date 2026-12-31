@@ -659,22 +659,8 @@
         ]
     },
     {
-        "normalized": "hh",
-        "count": 50,
-        "examples": [
-            "hh"
-        ]
-    },
-    {
-        "normalized": "rodan",
-        "count": 50,
-        "examples": [
-            "rodan"
-        ]
-    },
-    {
         "normalized": "givemejah #",
-        "count": 50,
+        "count": 52,
         "examples": [
             "givemejah 04",
             "givemejah 10",
@@ -686,6 +672,20 @@
             "givemejah 17",
             "givemejah 18",
             "givemejah 19"
+        ]
+    },
+    {
+        "normalized": "hh",
+        "count": 50,
+        "examples": [
+            "hh"
+        ]
+    },
+    {
+        "normalized": "rodan",
+        "count": 50,
+        "examples": [
+            "rodan"
         ]
     },
     {
@@ -3900,6 +3900,13 @@
         ]
     },
     {
+        "normalized": "lo # sorc torc",
+        "count": 12,
+        "examples": [
+            "lo 4 sorc torc"
+        ]
+    },
+    {
         "normalized": "a#h",
         "count": 10,
         "examples": [
@@ -4516,13 +4523,6 @@
         "count": 10,
         "examples": [
             "help new player"
-        ]
-    },
-    {
-        "normalized": "lo # sorc torc",
-        "count": 10,
-        "examples": [
-            "lo 4 sorc torc"
         ]
     },
     {
