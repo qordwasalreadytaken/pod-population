@@ -1,31 +1,41 @@
 {
-    "timestamp": "2026-12-31T10:46:00+00:00",
+    "timestamp": "2026-12-31T11:02:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2,
+        "1": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 2,
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
+            "name": "Baal",
             "count": 1
         }
     ],
     "top_games": [
         {
             "name": "n nosferatu",
-            "count": 2
+            "count": 1
         },
         {
             "name": "341234",
+            "count": 1
+        },
+        {
+            "name": "nm baal",
             "count": 1
         }
     ],
@@ -35,7 +45,7 @@
             {
                 "name": "n nosferatu",
                 "matched": "n",
-                "count": 2
+                "count": 1
             }
         ],
         "Misc. Public MF Runs": [
@@ -44,30 +54,39 @@
                 "matched": "123",
                 "count": 1
             }
+        ],
+        "Baal": [
+            {
+                "name": "nm baal",
+                "matched": "baal",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 2,
+        "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.5,
+        "average_name_length": 8.0,
         "unique_game_names": 3,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 2,
+            "1|0": 1
         },
         "activities": {
-            "Trade": 2,
-            "Misc. Public MF Runs": 1
+            "Trade": 1,
+            "Misc. Public MF Runs": 1,
+            "Baal": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "1|0": 1
         },
         "activities": {
-            "Trade": 1
+            "Baal": 1
         }
     }
 }
