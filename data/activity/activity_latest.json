@@ -1,29 +1,17 @@
 {
-    "timestamp": "2026-12-31T17:32:00+00:00",
+    "timestamp": "2026-12-31T17:46:00+00:00",
     "difficulty": {
-        "2": 1,
-        "1": 1,
-        "0": 1
+        "2": 1
     },
     "mode": {
-        "0": 3
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Other",
-            "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
             "count": 1
         }
     ],
@@ -31,25 +19,9 @@
         {
             "name": "n 7ll nosferatu",
             "count": 1
-        },
-        {
-            "name": "newgame",
-            "count": 1
-        },
-        {
-            "name": "gord",
-            "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "newgame",
-            "count": 2,
-            "examples": [
-                "newgame"
-            ]
-        }
-    ],
+    "unknown_games": [],
     "classified_games": {
         "Trade": [
             {
@@ -57,32 +29,21 @@
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "gord",
-                "matched": "gord",
-                "count": 1
-            }
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.67,
-        "unique_game_names": 3,
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 15.0,
+        "unique_game_names": 1,
         "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "1|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
