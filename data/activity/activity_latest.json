@@ -1,73 +1,57 @@
 {
-    "timestamp": "2026-12-31T02:46:00+00:00",
+    "timestamp": "2026-12-31T03:03:00+00:00",
     "difficulty": {
-        "2": 1,
         "0": 1
     },
     "mode": {
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 1,
         "0|0": 1
     },
     "activities": [
         {
             "name": "Other",
             "count": 1
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "givemejah 24",
-            "count": 1
-        },
-        {
-            "name": "123qwe",
+            "name": "qqqqqqq",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "givemejah #",
+            "normalized": "qqqqqqq",
             "count": 2,
             "examples": [
-                "givemejah 24"
+                "qqqqqqq"
             ]
         }
     ],
-    "classified_games": {
-        "Misc. Public MF Runs": [
-            {
-                "name": "123qwe",
-                "matched": "123",
-                "count": 1
-            }
-        ]
-    },
+    "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.0,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 7.0,
+        "unique_game_names": 1,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
             "0|0": 1
         },
         "activities": {
-            "Other": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "0|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
