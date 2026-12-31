@@ -1,17 +1,15 @@
 {
-    "timestamp": "2026-12-31T09:03:00+00:00",
+    "timestamp": "2026-12-31T09:18:00+00:00",
     "difficulty": {
         "2": 1,
-        "1": 1,
-        "0": 1
+        "1": 2
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
         "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 2
     },
     "activities": [
         {
@@ -19,11 +17,11 @@
             "count": 1
         },
         {
-            "name": "Other",
+            "name": "Baal",
             "count": 1
         },
         {
-            "name": "Cows",
+            "name": "Other",
             "count": 1
         }
     ],
@@ -33,11 +31,11 @@
             "count": 1
         },
         {
-            "name": "qqqqqqq",
+            "name": "nm baal",
             "count": 1
         },
         {
-            "name": "cowz-1",
+            "name": "qqqqqqq",
             "count": 1
         }
     ],
@@ -58,10 +56,10 @@
                 "count": 1
             }
         ],
-        "Cows": [
+        "Baal": [
             {
-                "name": "cowz-1",
-                "matched": "cow",
+                "name": "nm baal",
+                "matched": "baal",
                 "count": 1
             }
         ]
@@ -69,24 +67,27 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.0,
+        "average_name_length": 8.33,
         "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "1|0": 1,
-            "0|0": 1
+            "1|0": 2
         },
         "activities": {
             "Trade": 1,
-            "Other": 1,
-            "Cows": 1
+            "Baal": 1,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "1|0": 1
+        },
+        "activities": {
+            "Baal": 1
+        }
     }
 }
