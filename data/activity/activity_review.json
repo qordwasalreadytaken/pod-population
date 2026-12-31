@@ -639,21 +639,8 @@
         ]
     },
     {
-        "normalized": "level grind #",
-        "count": 54,
-        "examples": [
-            "level grind 1",
-            "level grind 2",
-            "level grind 3",
-            "level grind 4",
-            "level grind 5",
-            "level grind 6",
-            "level grind 7"
-        ]
-    },
-    {
         "normalized": "givemejah #",
-        "count": 54,
+        "count": 56,
         "examples": [
             "givemejah 04",
             "givemejah 10",
@@ -665,6 +652,19 @@
             "givemejah 17",
             "givemejah 18",
             "givemejah 19"
+        ]
+    },
+    {
+        "normalized": "level grind #",
+        "count": 54,
+        "examples": [
+            "level grind 1",
+            "level grind 2",
+            "level grind 3",
+            "level grind 4",
+            "level grind 5",
+            "level grind 6",
+            "level grind 7"
         ]
     },
     {
@@ -2943,6 +2943,13 @@
         ]
     },
     {
+        "normalized": "lo # sorc torc",
+        "count": 16,
+        "examples": [
+            "lo 4 sorc torc"
+        ]
+    },
+    {
         "normalized": "kokoball",
         "count": 14,
         "examples": [
@@ -3337,13 +3344,6 @@
         "count": 14,
         "examples": [
             "anyone here"
-        ]
-    },
-    {
-        "normalized": "lo # sorc torc",
-        "count": 14,
-        "examples": [
-            "lo 4 sorc torc"
         ]
     },
     {
