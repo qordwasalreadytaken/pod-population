@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31T11:02:00+00:00",
+    "timestamp": "2026-12-31T11:16:00+00:00",
     "difficulty": {
         "2": 2,
         "1": 1
@@ -13,11 +13,11 @@
     },
     "activities": [
         {
-            "name": "Trade",
+            "name": "Other",
             "count": 1
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Trade",
             "count": 1
         },
         {
@@ -27,11 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "n nosferatu",
+            "name": "13413",
             "count": 1
         },
         {
-            "name": "341234",
+            "name": "n nosferatu",
             "count": 1
         },
         {
@@ -39,19 +39,20 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "13413"
+            ]
+        }
+    ],
     "classified_games": {
         "Trade": [
             {
                 "name": "n nosferatu",
                 "matched": "n",
-                "count": 1
-            }
-        ],
-        "Misc. Public MF Runs": [
-            {
-                "name": "341234",
-                "matched": "123",
                 "count": 1
             }
         ],
@@ -66,7 +67,7 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.0,
+        "average_name_length": 7.67,
         "unique_game_names": 3,
         "unique_game_starts": 1
     },
@@ -76,17 +77,17 @@
             "1|0": 1
         },
         "activities": {
+            "Other": 1,
             "Trade": 1,
-            "Misc. Public MF Runs": 1,
             "Baal": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "1|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Baal": 1
+            "Other": 1
         }
     }
 }
