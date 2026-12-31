@@ -1,33 +1,41 @@
 {
-    "timestamp": "2026-12-31T16:03:00+00:00",
+    "timestamp": "2026-12-31T16:17:00+00:00",
     "difficulty": {
         "2": 3,
-        "1": 1,
-        "0": 2
+        "1": 2,
+        "0": 3
     },
     "mode": {
-        "0": 6
+        "0": 8
     },
     "difficulty_mode": {
         "2|0": 3,
-        "1|0": 1,
-        "0|0": 2
+        "1|0": 2,
+        "0|0": 3
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
-        },
-        {
-            "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 6
         },
         {
             "name": "Trade",
             "count": 1
+        },
+        {
+            "name": "Misc. Public MF Runs",
+            "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "qqqqqqq",
+            "count": 2
+        },
+        {
+            "name": "rqq",
+            "count": 1
+        },
         {
             "name": "erqwer",
             "count": 1
@@ -37,23 +45,33 @@
             "count": 1
         },
         {
-            "name": "34123",
+            "name": "newgame",
             "count": 1
         },
         {
-            "name": "newgame",
+            "name": "turflek",
             "count": 1
         },
         {
             "name": "gord",
             "count": 1
-        },
-        {
-            "name": "qqqqqqq",
-            "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "qqqqqqq",
+            "count": 4,
+            "examples": [
+                "qqqqqqq"
+            ]
+        },
+        {
+            "normalized": "rqq",
+            "count": 2,
+            "examples": [
+                "rqq"
+            ]
+        },
         {
             "normalized": "erqwer",
             "count": 2,
@@ -69,10 +87,10 @@
             ]
         },
         {
-            "normalized": "qqqqqqq",
+            "normalized": "turflek",
             "count": 2,
             "examples": [
-                "qqqqqqq"
+                "turflek"
             ]
         }
     ],
@@ -86,11 +104,6 @@
         ],
         "Misc. Public MF Runs": [
             {
-                "name": "34123",
-                "matched": "123",
-                "count": 1
-            },
-            {
                 "name": "gord",
                 "matched": "gord",
                 "count": 1
@@ -98,34 +111,32 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 7.33,
-        "unique_game_names": 6,
-        "unique_game_starts": 5
+        "unique_names": 7,
+        "public_games": 8,
+        "average_name_length": 7.0,
+        "unique_game_names": 8,
+        "unique_game_starts": 4
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 3,
-            "1|0": 1,
-            "0|0": 2
+            "1|0": 2,
+            "0|0": 3
         },
         "activities": {
-            "Other": 3,
+            "Other": 6,
             "Trade": 1,
-            "Misc. Public MF Runs": 2
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
+            "2|0": 1,
             "1|0": 1,
             "0|0": 2
         },
         "activities": {
-            "Other": 3,
-            "Trade": 1,
-            "Misc. Public MF Runs": 1
+            "Other": 4
         }
     }
 }
