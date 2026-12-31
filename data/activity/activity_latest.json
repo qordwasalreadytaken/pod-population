@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31T12:21:00+00:00",
+    "timestamp": "2026-12-31T12:34:00+00:00",
     "difficulty": {
         "2": 1,
         "1": 1,
@@ -15,15 +15,11 @@
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
-        },
-        {
-            "name": "Baal",
-            "count": 1
-        },
-        {
             "name": "Other",
+            "count": 2
+        },
+        {
+            "name": "Trade",
             "count": 1
         }
     ],
@@ -33,7 +29,7 @@
             "count": 1
         },
         {
-            "name": "nm baal",
+            "name": "nm quests",
             "count": 1
         },
         {
@@ -42,6 +38,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "nm quests",
+            "count": 2,
+            "examples": [
+                "nm quests"
+            ]
+        },
         {
             "normalized": "qqqqqqq",
             "count": 2,
@@ -57,19 +60,12 @@
                 "matched": "n",
                 "count": 1
             }
-        ],
-        "Baal": [
-            {
-                "name": "nm baal",
-                "matched": "baal",
-                "count": 1
-            }
         ]
     },
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 8.33,
+        "average_name_length": 9.0,
         "unique_game_names": 3,
         "unique_game_starts": 1
     },
@@ -81,13 +77,12 @@
         },
         "activities": {
             "Trade": 1,
-            "Baal": 1,
-            "Other": 1
+            "Other": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "0|0": 1
+            "1|0": 1
         },
         "activities": {
             "Other": 1
