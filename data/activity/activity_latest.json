@@ -1,17 +1,21 @@
 {
-    "timestamp": "2026-12-31T11:16:00+00:00",
+    "timestamp": "2026-12-31T11:32:00+00:00",
     "difficulty": {
         "2": 2,
-        "1": 1
+        "1": 2
     },
     "mode": {
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
         "2|0": 2,
-        "1|0": 1
+        "1|0": 2
     },
     "activities": [
+        {
+            "name": "Baal",
+            "count": 2
+        },
         {
             "name": "Other",
             "count": 1
@@ -19,23 +23,19 @@
         {
             "name": "Trade",
             "count": 1
-        },
-        {
-            "name": "Baal",
-            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "13413",
+            "name": "nm baal",
+            "count": 2
+        },
+        {
+            "name": "4134",
             "count": 1
         },
         {
             "name": "n nosferatu",
-            "count": 1
-        },
-        {
-            "name": "nm baal",
             "count": 1
         }
     ],
@@ -44,7 +44,7 @@
             "normalized": "#",
             "count": 2,
             "examples": [
-                "13413"
+                "4134"
             ]
         }
     ],
@@ -60,34 +60,36 @@
             {
                 "name": "nm baal",
                 "matched": "baal",
-                "count": 1
+                "count": 2
             }
         ]
     },
     "interesting": {
         "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 7.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "public_games": 4,
+        "average_name_length": 7.33,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 2,
-            "1|0": 1
+            "1|0": 2
         },
         "activities": {
             "Other": 1,
             "Trade": 1,
-            "Baal": 1
+            "Baal": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 1,
+            "1|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 1,
+            "Baal": 1
         }
     }
 }
