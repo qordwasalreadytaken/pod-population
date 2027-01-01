@@ -1,22 +1,22 @@
 {
-    "timestamp": "2027-01-01T13:16:00+00:00",
+    "timestamp": "2027-01-01T13:32:00+00:00",
     "difficulty": {
-        "2": 5,
+        "2": 4,
         "1": 1
     },
     "mode": {
-        "1": 2,
+        "1": 1,
         "0": 4
     },
     "difficulty_mode": {
-        "2|1": 2,
+        "2|1": 1,
         "2|0": 3,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 3
         },
         {
             "name": "Baal",
@@ -30,7 +30,7 @@
     "top_games": [
         {
             "name": "keys",
-            "count": 2
+            "count": 1
         },
         {
             "name": "hell anc n baal",
@@ -52,7 +52,7 @@
     "unknown_games": [
         {
             "normalized": "keys",
-            "count": 4,
+            "count": 2,
             "examples": [
                 "keys"
             ]
@@ -90,31 +90,29 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 6,
+        "public_games": 5,
         "average_name_length": 9.2,
-        "unique_game_names": 6,
-        "unique_game_starts": 2
+        "unique_game_names": 5,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|1": 2,
+            "2|1": 1,
             "2|0": 3,
             "1|0": 1
         },
         "activities": {
-            "Other": 4,
+            "Other": 3,
             "Baal": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|1": 1,
-            "2|0": 1
+            "2|1": 1
         },
         "activities": {
-            "Other": 1,
-            "Baal": 1
+            "Other": 1
         }
     }
 }
