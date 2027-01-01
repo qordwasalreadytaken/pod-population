@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01T17:46:00+00:00",
+    "timestamp": "2027-01-01T18:03:00+00:00",
     "difficulty": {
         "2": 5,
         "1": 1,
@@ -29,8 +29,12 @@
     ],
     "top_games": [
         {
+            "name": "wuwuw",
+            "count": 1
+        },
+        {
             "name": "n token",
-            "count": 2
+            "count": 1
         },
         {
             "name": "qwerqr",
@@ -49,11 +53,11 @@
             "count": 1
         },
         {
-            "name": "raphael",
+            "name": "gord",
             "count": 1
         },
         {
-            "name": "gord",
+            "name": "raphael",
             "count": 1
         },
         {
@@ -101,9 +105,14 @@
     "classified_games": {
         "Trade": [
             {
+                "name": "wuwuw",
+                "matched": "wuw",
+                "count": 1
+            },
+            {
                 "name": "n token",
                 "matched": "n",
-                "count": 2
+                "count": 1
             }
         ],
         "Misc. Public MF Runs": [
@@ -120,9 +129,9 @@
         ]
     },
     "interesting": {
-        "unique_names": 8,
+        "unique_names": 9,
         "public_games": 9,
-        "average_name_length": 7.88,
+        "average_name_length": 7.56,
         "unique_game_names": 9,
         "unique_game_starts": 2
     },
@@ -140,11 +149,12 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
             "Trade": 1,
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
