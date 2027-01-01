@@ -1,22 +1,22 @@
 {
-    "timestamp": "2027-01-01T12:46:00+00:00",
+    "timestamp": "2027-01-01T13:02:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 4,
         "1": 1
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 4
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2,
+        "2|0": 3,
         "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 4
         },
         {
             "name": "Misc. Public MF Runs",
@@ -26,6 +26,10 @@
     "top_games": [
         {
             "name": "keys",
+            "count": 1
+        },
+        {
+            "name": "shweta",
             "count": 1
         },
         {
@@ -47,6 +51,13 @@
             "count": 2,
             "examples": [
                 "keys"
+            ]
+        },
+        {
+            "normalized": "shweta",
+            "count": 2,
+            "examples": [
+                "shweta"
             ]
         },
         {
@@ -74,25 +85,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 7.75,
-        "unique_game_names": 4,
-        "unique_game_starts": 0
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 7.4,
+        "unique_game_names": 5,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|1": 1,
-            "2|0": 2,
+            "2|0": 3,
             "1|0": 1
         },
         "activities": {
-            "Other": 3,
+            "Other": 4,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|1": 1,
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 2
+        }
     }
 }
