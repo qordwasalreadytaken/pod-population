@@ -1,22 +1,24 @@
 {
-    "timestamp": "2027-01-01T09:46:00+00:00",
+    "timestamp": "2027-01-01T10:02:00+00:00",
     "difficulty": {
-        "2": 6
+        "2": 6,
+        "0": 1
     },
     "mode": {
-        "0": 6
+        "0": 7
     },
     "difficulty_mode": {
-        "2|0": 6
+        "2|0": 6,
+        "0|0": 1
     },
     "activities": [
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Other",
             "count": 3
         },
         {
-            "name": "Other",
-            "count": 2
+            "name": "Misc. Public MF Runs",
+            "count": 3
         },
         {
             "name": "Chaos",
@@ -24,6 +26,14 @@
         }
     ],
     "top_games": [
+        {
+            "name": "13241240",
+            "count": 1
+        },
+        {
+            "name": "13241239",
+            "count": 1
+        },
         {
             "name": "412341",
             "count": 1
@@ -37,19 +47,22 @@
             "count": 1
         },
         {
-            "name": "13241238",
-            "count": 1
-        },
-        {
-            "name": "dfdsa",
-            "count": 1
-        },
-        {
             "name": "hell chaos",
+            "count": 1
+        },
+        {
+            "name": "zzz",
             "count": 1
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "13241240"
+            ]
+        },
         {
             "normalized": "n#ll nosferatu",
             "count": 2,
@@ -58,15 +71,20 @@
             ]
         },
         {
-            "normalized": "dfdsa",
+            "normalized": "zzz",
             "count": 2,
             "examples": [
-                "dfdsa"
+                "zzz"
             ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
+            {
+                "name": "13241239",
+                "matched": "123",
+                "count": 1
+            },
             {
                 "name": "412341",
                 "matched": "123",
@@ -75,11 +93,6 @@
             {
                 "name": "asddsa",
                 "matched": "asd",
-                "count": 1
-            },
-            {
-                "name": "13241238",
-                "matched": "123",
                 "count": 1
             }
         ],
@@ -92,29 +105,31 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 8.17,
-        "unique_game_names": 6,
-        "unique_game_starts": 4
+        "unique_names": 7,
+        "public_games": 7,
+        "average_name_length": 7.86,
+        "unique_game_names": 7,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 6
+            "2|0": 6,
+            "0|0": 1
         },
         "activities": {
+            "Other": 3,
             "Misc. Public MF Runs": 3,
-            "Other": 2,
             "Chaos": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 4
+            "2|0": 2,
+            "0|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 3,
-            "Other": 1
+            "Other": 2,
+            "Misc. Public MF Runs": 1
         }
     }
 }
