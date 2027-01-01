@@ -1,22 +1,22 @@
 {
-    "timestamp": "2027-01-01T18:46:00+00:00",
+    "timestamp": "2027-01-01T19:02:00+00:00",
     "difficulty": {
-        "2": 5,
+        "2": 2,
         "1": 1,
         "0": 2
     },
     "mode": {
-        "0": 8
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 5,
+        "2|0": 2,
         "1|0": 1,
         "0|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 5
+            "count": 2
         },
         {
             "name": "Misc. Public MF Runs",
@@ -29,23 +29,11 @@
     ],
     "top_games": [
         {
-            "name": "qtqtqt",
-            "count": 1
-        },
-        {
-            "name": "chig",
-            "count": 1
-        },
-        {
             "name": "n token",
             "count": 1
         },
         {
-            "name": "qyqyqy",
-            "count": 1
-        },
-        {
-            "name": "still no reset",
+            "name": "chig",
             "count": 1
         },
         {
@@ -63,31 +51,10 @@
     ],
     "unknown_games": [
         {
-            "normalized": "qtqtqt",
-            "count": 2,
-            "examples": [
-                "qtqtqt"
-            ]
-        },
-        {
             "normalized": "chig",
             "count": 2,
             "examples": [
                 "chig"
-            ]
-        },
-        {
-            "normalized": "qyqyqy",
-            "count": 2,
-            "examples": [
-                "qyqyqy"
-            ]
-        },
-        {
-            "normalized": "still no reset",
-            "count": 2,
-            "examples": [
-                "still no reset"
             ]
         },
         {
@@ -120,33 +87,30 @@
         ]
     },
     "interesting": {
-        "unique_names": 8,
-        "public_games": 8,
-        "average_name_length": 6.88,
-        "unique_game_names": 8,
-        "unique_game_starts": 6
+        "unique_names": 5,
+        "public_games": 5,
+        "average_name_length": 5.8,
+        "unique_game_names": 5,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 5,
+            "2|0": 2,
             "1|0": 1,
             "0|0": 2
         },
         "activities": {
-            "Other": 5,
             "Trade": 1,
+            "Other": 2,
             "Misc. Public MF Runs": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
-            "0|0": 2
+            "2|0": 1
         },
         "activities": {
-            "Other": 3,
-            "Trade": 1,
-            "Misc. Public MF Runs": 2
+            "Trade": 1
         }
     }
 }
