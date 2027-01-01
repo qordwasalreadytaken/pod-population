@@ -1,23 +1,33 @@
 {
-    "timestamp": "2027-01-01T02:04:00+00:00",
+    "timestamp": "2027-01-01T02:21:00+00:00",
     "difficulty": {
-        "2": 1
+        "2": 1,
+        "1": 1
     },
     "mode": {
-        "0": 1
+        "0": 2
     },
     "difficulty_mode": {
-        "2|0": 1
+        "2|0": 1,
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Misc. Public MF Runs",
+            "count": 1
+        },
+        {
+            "name": "Baal",
             "count": 1
         }
     ],
     "top_games": [
         {
             "name": "31231",
+            "count": 1
+        },
+        {
+            "name": "nm baal 1",
             "count": 1
         }
     ],
@@ -29,29 +39,38 @@
                 "matched": "123",
                 "count": 1
             }
+        ],
+        "Baal": [
+            {
+                "name": "nm baal 1",
+                "matched": "baal",
+                "count": 1
+            }
         ]
     },
     "interesting": {
-        "unique_names": 1,
-        "public_games": 1,
-        "average_name_length": 5.0,
-        "unique_game_names": 1,
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 7.0,
+        "unique_game_names": 2,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 1,
+            "1|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Misc. Public MF Runs": 1,
+            "Baal": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "1|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Baal": 1
         }
     }
 }
