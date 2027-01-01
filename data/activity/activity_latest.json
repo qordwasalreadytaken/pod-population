@@ -1,22 +1,20 @@
 {
-    "timestamp": "2027-01-01T05:03:00+00:00",
+    "timestamp": "2027-01-01T05:17:00+00:00",
     "difficulty": {
         "2": 1,
-        "1": 1,
-        "0": 1
+        "1": 1
     },
     "mode": {
-        "0": 3
+        "0": 2
     },
     "difficulty_mode": {
         "2|0": 1,
-        "1|0": 1,
-        "0|0": 1
+        "1|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
@@ -25,15 +23,11 @@
     ],
     "top_games": [
         {
-            "name": "434234",
+            "name": "34341",
             "count": 1
         },
         {
             "name": "13241235",
-            "count": 1
-        },
-        {
-            "name": "wikid klownz",
             "count": 1
         }
     ],
@@ -42,14 +36,7 @@
             "normalized": "#",
             "count": 2,
             "examples": [
-                "434234"
-            ]
-        },
-        {
-            "normalized": "wikid klownz",
-            "count": 2,
-            "examples": [
-                "wikid klownz"
+                "34341"
             ]
         }
     ],
@@ -63,30 +50,28 @@
         ]
     },
     "interesting": {
-        "unique_names": 3,
-        "public_games": 3,
-        "average_name_length": 8.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 2
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 6.5,
+        "unique_game_names": 2,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1,
-            "1|0": 1,
-            "0|0": 1
+            "1|0": 1
         },
         "activities": {
-            "Other": 2,
+            "Other": 1,
             "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1,
-            "0|0": 1
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     }
 }
