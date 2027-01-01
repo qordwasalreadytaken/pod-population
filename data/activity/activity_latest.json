@@ -1,24 +1,24 @@
 {
-    "timestamp": "2027-01-01T10:32:00+00:00",
+    "timestamp": "2027-01-01T10:46:00+00:00",
     "difficulty": {
-        "2": 5,
+        "2": 6,
         "0": 1
     },
     "mode": {
-        "0": 6
+        "0": 7
     },
     "difficulty_mode": {
-        "2|0": 5,
+        "2|0": 6,
         "0|0": 1
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Misc. Public MF Runs",
             "count": 3
         },
         {
-            "name": "Misc. Public MF Runs",
-            "count": 2
+            "name": "Other",
+            "count": 3
         },
         {
             "name": "Chaos",
@@ -27,7 +27,11 @@
     ],
     "top_games": [
         {
-            "name": "13241247",
+            "name": "12341234",
+            "count": 1
+        },
+        {
+            "name": "13241248",
             "count": 1
         },
         {
@@ -56,7 +60,7 @@
             "normalized": "#",
             "count": 2,
             "examples": [
-                "13241247"
+                "13241248"
             ]
         },
         {
@@ -77,6 +81,11 @@
     "classified_games": {
         "Misc. Public MF Runs": [
             {
+                "name": "12341234",
+                "matched": "123",
+                "count": 1
+            },
+            {
                 "name": "412341",
                 "matched": "123",
                 "count": 1
@@ -96,28 +105,29 @@
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 7.83,
-        "unique_game_names": 6,
-        "unique_game_starts": 1
+        "unique_names": 7,
+        "public_games": 7,
+        "average_name_length": 7.86,
+        "unique_game_names": 7,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 5,
+            "2|0": 6,
             "0|0": 1
         },
         "activities": {
+            "Misc. Public MF Runs": 3,
             "Other": 3,
-            "Misc. Public MF Runs": 2,
             "Chaos": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 2
         },
         "activities": {
+            "Misc. Public MF Runs": 1,
             "Other": 1
         }
     }
