@@ -1,125 +1,71 @@
 {
-    "timestamp": "2027-01-01T14:32:00+00:00",
+    "timestamp": "2027-01-01T14:46:00+00:00",
     "difficulty": {
-        "2": 5,
-        "1": 1
+        "2": 2
     },
     "mode": {
-        "1": 1,
-        "0": 5
+        "0": 2
     },
     "difficulty_mode": {
-        "2|1": 1,
-        "2|0": 4,
-        "1|0": 1
+        "2|0": 2
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 1
         },
         {
             "name": "Misc. Public MF Runs",
-            "count": 2
-        },
-        {
-            "name": "Maps",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "keys",
+            "name": "hrruj",
             "count": 1
         },
         {
-            "name": "1232316",
-            "count": 1
-        },
-        {
-            "name": "map",
-            "count": 1
-        },
-        {
-            "name": "n7ll nosferatu",
-            "count": 1
-        },
-        {
-            "name": "412341",
-            "count": 1
-        },
-        {
-            "name": "newgame",
+            "name": "1232319",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "keys",
+            "normalized": "hrruj",
             "count": 2,
             "examples": [
-                "keys"
-            ]
-        },
-        {
-            "normalized": "n#ll nosferatu",
-            "count": 2,
-            "examples": [
-                "n7ll nosferatu"
-            ]
-        },
-        {
-            "normalized": "newgame",
-            "count": 2,
-            "examples": [
-                "newgame"
+                "hrruj"
             ]
         }
     ],
     "classified_games": {
         "Misc. Public MF Runs": [
             {
-                "name": "1232316",
+                "name": "1232319",
                 "matched": "123",
-                "count": 1
-            },
-            {
-                "name": "412341",
-                "matched": "123",
-                "count": 1
-            }
-        ],
-        "Maps": [
-            {
-                "name": "map",
-                "matched": "map",
                 "count": 1
             }
         ]
     },
     "interesting": {
-        "unique_names": 6,
-        "public_games": 6,
-        "average_name_length": 6.83,
-        "unique_game_names": 6,
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 6.0,
+        "unique_game_names": 2,
         "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|1": 1,
-            "2|0": 4,
-            "1|0": 1
+            "2|0": 2
         },
         "activities": {
-            "Other": 3,
-            "Misc. Public MF Runs": 2,
-            "Maps": 1
+            "Other": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|1": 1,
-            "2|0": 1
+            "2|0": 2
         },
         "activities": {
             "Other": 1,
