@@ -1,23 +1,19 @@
 {
-    "timestamp": "2027-01-01T19:46:00+00:00",
+    "timestamp": "2027-01-01T20:02:00+00:00",
     "difficulty": {
-        "2": 3,
+        "2": 2,
         "1": 2,
         "0": 1
     },
     "mode": {
-        "0": 6
+        "0": 5
     },
     "difficulty_mode": {
-        "2|0": 3,
+        "2|0": 2,
         "1|0": 2,
         "0|0": 1
     },
     "activities": [
-        {
-            "name": "Trade",
-            "count": 2
-        },
         {
             "name": "Other",
             "count": 2
@@ -25,12 +21,16 @@
         {
             "name": "Misc. Public MF Runs",
             "count": 2
+        },
+        {
+            "name": "Trade",
+            "count": 1
         }
     ],
     "top_games": [
         {
             "name": "n token",
-            "count": 2
+            "count": 1
         },
         {
             "name": "chig",
@@ -70,7 +70,7 @@
             {
                 "name": "n token",
                 "matched": "n",
-                "count": 2
+                "count": 1
             }
         ],
         "Misc. Public MF Runs": [
@@ -88,19 +88,19 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 6,
+        "public_games": 5,
         "average_name_length": 5.8,
-        "unique_game_names": 6,
+        "unique_game_names": 5,
         "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3,
+            "2|0": 2,
             "1|0": 2,
             "0|0": 1
         },
         "activities": {
-            "Trade": 2,
+            "Trade": 1,
             "Other": 2,
             "Misc. Public MF Runs": 2
         }
