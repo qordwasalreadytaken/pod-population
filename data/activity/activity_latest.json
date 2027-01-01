@@ -1,15 +1,15 @@
 {
-    "timestamp": "2027-01-01T13:02:00+00:00",
+    "timestamp": "2027-01-01T13:16:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 5,
         "1": 1
     },
     "mode": {
-        "1": 1,
+        "1": 2,
         "0": 4
     },
     "difficulty_mode": {
-        "2|1": 1,
+        "2|1": 2,
         "2|0": 3,
         "1|0": 1
     },
@@ -19,6 +19,10 @@
             "count": 4
         },
         {
+            "name": "Baal",
+            "count": 1
+        },
+        {
             "name": "Misc. Public MF Runs",
             "count": 1
         }
@@ -26,10 +30,10 @@
     "top_games": [
         {
             "name": "keys",
-            "count": 1
+            "count": 2
         },
         {
-            "name": "shweta",
+            "name": "hell anc n baal",
             "count": 1
         },
         {
@@ -48,16 +52,9 @@
     "unknown_games": [
         {
             "normalized": "keys",
-            "count": 2,
+            "count": 4,
             "examples": [
                 "keys"
-            ]
-        },
-        {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
             ]
         },
         {
@@ -76,6 +73,13 @@
         }
     ],
     "classified_games": {
+        "Baal": [
+            {
+                "name": "hell anc n baal",
+                "matched": "baal",
+                "count": 1
+            }
+        ],
         "Misc. Public MF Runs": [
             {
                 "name": "412341",
@@ -86,19 +90,20 @@
     },
     "interesting": {
         "unique_names": 5,
-        "public_games": 5,
-        "average_name_length": 7.4,
-        "unique_game_names": 5,
+        "public_games": 6,
+        "average_name_length": 9.2,
+        "unique_game_names": 6,
         "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|1": 1,
+            "2|1": 2,
             "2|0": 3,
             "1|0": 1
         },
         "activities": {
             "Other": 4,
+            "Baal": 1,
             "Misc. Public MF Runs": 1
         }
     },
@@ -108,7 +113,8 @@
             "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1,
+            "Baal": 1
         }
     }
 }
