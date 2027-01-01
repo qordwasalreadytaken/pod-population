@@ -1,15 +1,15 @@
 {
-    "timestamp": "2027-01-01T17:31:00+00:00",
+    "timestamp": "2027-01-01T17:46:00+00:00",
     "difficulty": {
-        "2": 4,
+        "2": 5,
         "1": 1,
         "0": 3
     },
     "mode": {
-        "0": 8
+        "0": 9
     },
     "difficulty_mode": {
-        "2|0": 4,
+        "2|0": 5,
         "1|0": 1,
         "0|0": 3
     },
@@ -19,17 +19,21 @@
             "count": 5
         },
         {
-            "name": "Misc. Public MF Runs",
+            "name": "Trade",
             "count": 2
         },
         {
-            "name": "Trade",
-            "count": 1
+            "name": "Misc. Public MF Runs",
+            "count": 2
         }
     ],
     "top_games": [
         {
             "name": "n token",
+            "count": 2
+        },
+        {
+            "name": "qwerqr",
             "count": 1
         },
         {
@@ -38,10 +42,6 @@
         },
         {
             "name": "need sorc t",
-            "count": 1
-        },
-        {
-            "name": "n7ll nosferatu",
             "count": 1
         },
         {
@@ -63,6 +63,13 @@
     ],
     "unknown_games": [
         {
+            "normalized": "qwerqr",
+            "count": 2,
+            "examples": [
+                "qwerqr"
+            ]
+        },
+        {
             "normalized": "still no reset",
             "count": 2,
             "examples": [
@@ -74,13 +81,6 @@
             "count": 2,
             "examples": [
                 "need sorc t"
-            ]
-        },
-        {
-            "normalized": "n#ll nosferatu",
-            "count": 2,
-            "examples": [
-                "n7ll nosferatu"
             ]
         },
         {
@@ -103,7 +103,7 @@
             {
                 "name": "n token",
                 "matched": "n",
-                "count": 1
+                "count": 2
             }
         ],
         "Misc. Public MF Runs": [
@@ -121,32 +121,30 @@
     },
     "interesting": {
         "unique_names": 8,
-        "public_games": 8,
-        "average_name_length": 8.88,
-        "unique_game_names": 8,
-        "unique_game_starts": 4
+        "public_games": 9,
+        "average_name_length": 7.88,
+        "unique_game_names": 9,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4,
+            "2|0": 5,
             "1|0": 1,
             "0|0": 3
         },
         "activities": {
-            "Trade": 1,
+            "Trade": 2,
             "Other": 5,
             "Misc. Public MF Runs": 2
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2,
-            "0|0": 2
+            "2|0": 2
         },
         "activities": {
             "Trade": 1,
-            "Other": 2,
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     }
 }
