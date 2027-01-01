@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01T06:49:00+00:00",
+    "timestamp": "2027-01-01T07:03:00+00:00",
     "difficulty": {
         "2": 2
     },
@@ -11,13 +11,17 @@
     },
     "activities": [
         {
+            "name": "Other",
+            "count": 1
+        },
+        {
             "name": "Misc. Public MF Runs",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "341234",
+            "name": "245243",
             "count": 1
         },
         {
@@ -25,14 +29,17 @@
             "count": 1
         }
     ],
-    "unknown_games": [],
+    "unknown_games": [
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "245243"
+            ]
+        }
+    ],
     "classified_games": {
         "Misc. Public MF Runs": [
-            {
-                "name": "341234",
-                "matched": "123",
-                "count": 1
-            },
             {
                 "name": "13241236",
                 "matched": "123",
@@ -52,7 +59,8 @@
             "2|0": 2
         },
         "activities": {
-            "Misc. Public MF Runs": 2
+            "Other": 1,
+            "Misc. Public MF Runs": 1
         }
     },
     "unique_game_start_breakdown": {
@@ -60,7 +68,7 @@
             "2|0": 1
         },
         "activities": {
-            "Misc. Public MF Runs": 1
+            "Other": 1
         }
     }
 }
