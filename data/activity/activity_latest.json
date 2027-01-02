@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-02T05:16:00+00:00",
+    "timestamp": "2027-01-02T05:32:00+00:00",
     "difficulty": {
         "2": 2,
         "0": 1
@@ -25,7 +25,7 @@
             "count": 1
         },
         {
-            "name": "qtqtqt",
+            "name": "qwetqwt",
             "count": 1
         },
         {
@@ -42,10 +42,10 @@
             ]
         },
         {
-            "normalized": "qtqtqt",
+            "normalized": "qwetqwt",
             "count": 2,
             "examples": [
-                "qtqtqt"
+                "qwetqwt"
             ]
         },
         {
@@ -60,9 +60,9 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 9.0,
+        "average_name_length": 9.33,
         "unique_game_names": 3,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
@@ -75,7 +75,11 @@
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
