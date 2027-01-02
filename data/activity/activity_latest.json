@@ -1,38 +1,27 @@
 {
-    "timestamp": "2027-01-02T01:03:00+00:00",
+    "timestamp": "2027-01-02T01:16:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 1
     },
     "mode": {
-        "0": 2
+        "0": 1
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 2
+            "count": 1
         }
     ],
     "top_games": [
-        {
-            "name": "qwerqwr",
-            "count": 1
-        },
         {
             "name": "chig",
             "count": 1
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "qwerqwr",
-            "count": 2,
-            "examples": [
-                "qwerqwr"
-            ]
-        },
         {
             "normalized": "chig",
             "count": 2,
@@ -43,22 +32,26 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 5.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 1,
+        "public_games": 1,
+        "average_name_length": 4.0,
+        "unique_game_names": 1,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Other": 1
+        }
     }
 }
