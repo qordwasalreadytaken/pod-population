@@ -1,29 +1,29 @@
 {
-    "timestamp": "2027-01-02T07:16:00+00:00",
+    "timestamp": "2027-01-02T07:32:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 5
     },
     "mode": {
         "1": 1,
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 2
+        "2|0": 4
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 5
         }
     ],
     "top_games": [
         {
-            "name": "happy new yr",
-            "count": 1
+            "name": "shweta",
+            "count": 3
         },
         {
-            "name": "shweta",
+            "name": "happy new yr",
             "count": 1
         },
         {
@@ -33,17 +33,17 @@
     ],
     "unknown_games": [
         {
+            "normalized": "shweta",
+            "count": 6,
+            "examples": [
+                "shweta"
+            ]
+        },
+        {
             "normalized": "happy new yr",
             "count": 2,
             "examples": [
                 "happy new yr"
-            ]
-        },
-        {
-            "normalized": "shweta",
-            "count": 2,
-            "examples": [
-                "shweta"
             ]
         },
         {
@@ -57,26 +57,26 @@
     "classified_games": {},
     "interesting": {
         "unique_names": 3,
-        "public_games": 3,
+        "public_games": 5,
         "average_name_length": 10.67,
-        "unique_game_names": 3,
-        "unique_game_starts": 1
+        "unique_game_names": 5,
+        "unique_game_starts": 3
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|1": 1,
-            "2|0": 2
+            "2|0": 4
         },
         "activities": {
-            "Other": 3
+            "Other": 5
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 1
+            "2|0": 3
         },
         "activities": {
-            "Other": 1
+            "Other": 3
         }
     }
 }
