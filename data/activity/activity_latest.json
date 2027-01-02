@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-02T13:17:00+00:00",
+    "timestamp": "2027-01-02T13:31:00+00:00",
     "difficulty": {
         "2": 1
     },
@@ -11,43 +11,47 @@
     },
     "activities": [
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "fear",
+            "name": "o vex n istgul",
             "count": 1
         }
     ],
-    "unknown_games": [
-        {
-            "normalized": "fear",
-            "count": 2,
-            "examples": [
-                "fear"
-            ]
-        }
-    ],
-    "classified_games": {},
+    "unknown_games": [],
+    "classified_games": {
+        "Trade": [
+            {
+                "name": "o vex n istgul",
+                "matched": "n",
+                "count": 1
+            }
+        ]
+    },
     "interesting": {
         "unique_names": 1,
         "public_games": 1,
-        "average_name_length": 4.0,
+        "average_name_length": 14.0,
         "unique_game_names": 1,
-        "unique_game_starts": 0
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
+        "difficulty_mode": {
+            "2|0": 1
+        },
+        "activities": {
+            "Trade": 1
+        }
     }
 }
