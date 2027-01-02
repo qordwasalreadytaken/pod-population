@@ -1,13 +1,15 @@
 {
-    "timestamp": "2027-01-02T03:32:00+00:00",
+    "timestamp": "2027-01-02T03:46:00+00:00",
     "difficulty": {
-        "2": 3
+        "2": 2,
+        "0": 1
     },
     "mode": {
         "0": 3
     },
     "difficulty_mode": {
-        "2|0": 3
+        "2|0": 2,
+        "0|0": 1
     },
     "activities": [
         {
@@ -17,38 +19,38 @@
     ],
     "top_games": [
         {
-            "name": "qyqyqy",
-            "count": 1
-        },
-        {
-            "name": "qwetqt",
-            "count": 1
-        },
-        {
             "name": "qwerqwer",
+            "count": 1
+        },
+        {
+            "name": "qreqrwer",
+            "count": 1
+        },
+        {
+            "name": "124213412",
             "count": 1
         }
     ],
     "unknown_games": [
         {
-            "normalized": "qyqyqy",
-            "count": 2,
-            "examples": [
-                "qyqyqy"
-            ]
-        },
-        {
-            "normalized": "qwetqt",
-            "count": 2,
-            "examples": [
-                "qwetqt"
-            ]
-        },
-        {
             "normalized": "qwerqwer",
             "count": 2,
             "examples": [
                 "qwerqwer"
+            ]
+        },
+        {
+            "normalized": "qreqrwer",
+            "count": 2,
+            "examples": [
+                "qreqrwer"
+            ]
+        },
+        {
+            "normalized": "#",
+            "count": 2,
+            "examples": [
+                "124213412"
             ]
         }
     ],
@@ -56,13 +58,14 @@
     "interesting": {
         "unique_names": 3,
         "public_games": 3,
-        "average_name_length": 6.67,
+        "average_name_length": 8.33,
         "unique_game_names": 3,
         "unique_game_starts": 2
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 3
+            "2|0": 2,
+            "0|0": 1
         },
         "activities": {
             "Other": 3
@@ -70,7 +73,8 @@
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 1,
+            "0|0": 1
         },
         "activities": {
             "Other": 2
