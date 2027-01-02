@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-02T10:31:00+00:00",
+    "timestamp": "2027-01-02T10:46:00+00:00",
     "difficulty": {
         "2": 3
     },
@@ -11,17 +11,21 @@
     },
     "activities": [
         {
-            "name": "Other",
-            "count": 2
+            "name": "Misc. Public MF Runs",
+            "count": 1
         },
         {
             "name": "Trade",
+            "count": 1
+        },
+        {
+            "name": "Other",
             "count": 1
         }
     ],
     "top_games": [
         {
-            "name": "2341324",
+            "name": "2341234",
             "count": 1
         },
         {
@@ -35,13 +39,6 @@
     ],
     "unknown_games": [
         {
-            "normalized": "#",
-            "count": 2,
-            "examples": [
-                "2341324"
-            ]
-        },
-        {
             "normalized": "adssd",
             "count": 2,
             "examples": [
@@ -50,6 +47,13 @@
         }
     ],
     "classified_games": {
+        "Misc. Public MF Runs": [
+            {
+                "name": "2341234",
+                "matched": "123",
+                "count": 1
+            }
+        ],
         "Trade": [
             {
                 "name": "n trires boots",
@@ -70,8 +74,9 @@
             "2|0": 3
         },
         "activities": {
-            "Other": 2,
-            "Trade": 1
+            "Misc. Public MF Runs": 1,
+            "Trade": 1,
+            "Other": 1
         }
     },
     "unique_game_start_breakdown": {
@@ -79,7 +84,7 @@
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Misc. Public MF Runs": 1
         }
     }
 }
