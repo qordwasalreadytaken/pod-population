@@ -1,18 +1,18 @@
 {
-    "timestamp": "2027-01-02T00:32:00+00:00",
+    "timestamp": "2027-01-02T00:50:00+00:00",
     "difficulty": {
-        "2": 4
+        "2": 3
     },
     "mode": {
-        "0": 4
+        "0": 3
     },
     "difficulty_mode": {
-        "2|0": 4
+        "2|0": 3
     },
     "activities": [
         {
             "name": "Other",
-            "count": 3
+            "count": 2
         },
         {
             "name": "Trade",
@@ -21,11 +21,7 @@
     ],
     "top_games": [
         {
-            "name": "givemejah 3",
-            "count": 1
-        },
-        {
-            "name": "givemejah 2",
+            "name": "qwerqwr",
             "count": 1
         },
         {
@@ -39,11 +35,10 @@
     ],
     "unknown_games": [
         {
-            "normalized": "givemejah #",
-            "count": 4,
+            "normalized": "qwerqwr",
+            "count": 2,
             "examples": [
-                "givemejah 2",
-                "givemejah 3"
+                "qwerqwr"
             ]
         },
         {
@@ -64,27 +59,27 @@
         ]
     },
     "interesting": {
-        "unique_names": 4,
-        "public_games": 4,
-        "average_name_length": 8.25,
-        "unique_game_names": 4,
-        "unique_game_starts": 2
+        "unique_names": 3,
+        "public_games": 3,
+        "average_name_length": 6.0,
+        "unique_game_names": 3,
+        "unique_game_starts": 1
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
-            "2|0": 4
+            "2|0": 3
         },
         "activities": {
-            "Other": 3,
+            "Other": 2,
             "Trade": 1
         }
     },
     "unique_game_start_breakdown": {
         "difficulty_mode": {
-            "2|0": 2
+            "2|0": 1
         },
         "activities": {
-            "Other": 2
+            "Other": 1
         }
     }
 }
