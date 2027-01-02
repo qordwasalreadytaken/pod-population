@@ -1,25 +1,29 @@
 {
-    "timestamp": "2027-01-02T11:16:00+00:00",
+    "timestamp": "2027-01-02T11:31:00+00:00",
     "difficulty": {
-        "2": 2
+        "2": 4
     },
     "mode": {
-        "0": 2
+        "0": 4
     },
     "difficulty_mode": {
-        "2|0": 2
+        "2|0": 4
     },
     "activities": [
         {
-            "name": "Trade",
-            "count": 1
+            "name": "Other",
+            "count": 3
         },
         {
-            "name": "Other",
+            "name": "Trade",
             "count": 1
         }
     ],
     "top_games": [
+        {
+            "name": "jhkjhkj",
+            "count": 2
+        },
         {
             "name": "n trires boots",
             "count": 1
@@ -30,6 +34,13 @@
         }
     ],
     "unknown_games": [
+        {
+            "normalized": "jhkjhkj",
+            "count": 4,
+            "examples": [
+                "jhkjhkj"
+            ]
+        },
         {
             "normalized": "adssd",
             "count": 2,
@@ -48,23 +59,27 @@
         ]
     },
     "interesting": {
-        "unique_names": 2,
-        "public_games": 2,
-        "average_name_length": 9.5,
-        "unique_game_names": 2,
-        "unique_game_starts": 0
+        "unique_names": 3,
+        "public_games": 4,
+        "average_name_length": 8.67,
+        "unique_game_names": 4,
+        "unique_game_starts": 2
     },
     "unique_game_breakdown": {
+        "difficulty_mode": {
+            "2|0": 4
+        },
+        "activities": {
+            "Other": 3,
+            "Trade": 1
+        }
+    },
+    "unique_game_start_breakdown": {
         "difficulty_mode": {
             "2|0": 2
         },
         "activities": {
-            "Trade": 1,
-            "Other": 1
+            "Other": 2
         }
-    },
-    "unique_game_start_breakdown": {
-        "difficulty_mode": {},
-        "activities": {}
     }
 }
