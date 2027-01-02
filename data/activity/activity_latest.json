@@ -1,27 +1,23 @@
 {
-    "timestamp": "2027-01-02T07:46:00+00:00",
+    "timestamp": "2027-01-02T08:03:00+00:00",
     "difficulty": {
-        "2": 4
+        "2": 2
     },
     "mode": {
         "1": 1,
-        "0": 3
+        "0": 1
     },
     "difficulty_mode": {
         "2|1": 1,
-        "2|0": 3
+        "2|0": 1
     },
     "activities": [
         {
             "name": "Other",
-            "count": 4
+            "count": 2
         }
     ],
     "top_games": [
-        {
-            "name": "shweta",
-            "count": 2
-        },
         {
             "name": "happy new yr",
             "count": 1
@@ -32,13 +28,6 @@
         }
     ],
     "unknown_games": [
-        {
-            "normalized": "shweta",
-            "count": 4,
-            "examples": [
-                "shweta"
-            ]
-        },
         {
             "normalized": "happy new yr",
             "count": 2,
@@ -56,27 +45,23 @@
     ],
     "classified_games": {},
     "interesting": {
-        "unique_names": 3,
-        "public_games": 4,
-        "average_name_length": 10.67,
-        "unique_game_names": 4,
-        "unique_game_starts": 1
+        "unique_names": 2,
+        "public_games": 2,
+        "average_name_length": 13.0,
+        "unique_game_names": 2,
+        "unique_game_starts": 0
     },
     "unique_game_breakdown": {
         "difficulty_mode": {
             "2|1": 1,
-            "2|0": 3
-        },
-        "activities": {
-            "Other": 4
-        }
-    },
-    "unique_game_start_breakdown": {
-        "difficulty_mode": {
             "2|0": 1
         },
         "activities": {
-            "Other": 1
+            "Other": 2
         }
+    },
+    "unique_game_start_breakdown": {
+        "difficulty_mode": {},
+        "activities": {}
     }
 }
